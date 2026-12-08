@@ -1,1 +1,1 @@
-Un sentier sec et très fréquenté qui s'étend vers le Sud depuis Isthmus, traverse les **Humpbacks** et mène aux **Cités** au-delà. De petites fermes et des exploitations indépendantes sont éparpillées le long du chemin. Un petit sentier bifurque vers **Dunston** et le **Chemin du Lac Est**.
+Un sentier sec et très fréquenté qui s'étend vers le Sud depuis Isthmus, traverse les **Bosses** et mène aux **Cités** au-delà. De petites fermes et des exploitations indépendantes sont éparpillées le long du chemin. Un petit sentier bifurque vers **Dunston** et le **Chemin du Lac Est**.

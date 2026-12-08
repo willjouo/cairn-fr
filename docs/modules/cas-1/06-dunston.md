@@ -16,7 +16,7 @@ Un taudis d'une seule pièce contenant une glacière, un lit moisi et un petit p
 - **Glacière** : Vide, et de toute évidence inutilisée depuis longtemps.
 - **Lit** : De longs poils d'animaux couvrent les draps tachés de sueur.
 - **Poêle** : Une petite boîte est enfouie sous les cendres. Elle contient 130 po et un pendentif d'Immergé valant 25 po. Le pendentif appartenait à Aldra.
-- **Roseaux** : Fasha les a rapportés des Bas-Fonds après avoir abandonné le corps d'Aldra à **Bone Sump**.
+- **Roseaux** : Fasha les a rapportés des Bas-Fonds après avoir abandonné le corps d'Aldra au **Puisard aux Os**.
 
 ### Maison abandonnée
 

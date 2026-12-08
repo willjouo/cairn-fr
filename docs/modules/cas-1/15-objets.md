@@ -25,4 +25,4 @@ Très chaud et très résistant aux intempéries. Tenu au clair de lune, il peut
 
 ## Dague courbée (d6)
 
-Utilisée par les surveillants pour contrôler leurs « animaux de compagnie » indisciplinés. Utilisée contre un **Suraru Imperator**, ses dégâts sont renforcés. Sert de clé pour ouvrir la porte de **T10a**.
+Utilisée par les surveillants pour contrôler leurs « animaux de compagnie » indisciplinés. Utilisée contre un **Impérateur Suraru**, ses dégâts sont renforcés. Sert de clé pour ouvrir la porte de **T10a**.

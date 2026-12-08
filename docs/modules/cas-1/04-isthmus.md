@@ -61,9 +61,9 @@ Le sol est jonché de copeaux de bois et de plumes. Un grand **billot** ensangla
 Huit fenêtres (deux dans chaque direction cardinale) sont ornées de beaux rideaux. Un lit à baldaquin occupe l'angle nord-est de la pièce, et un magnifique bureau en bois est installé sous un tableau ouvragé représentant Rivulus. On y accède par l'escalier de l'angle sud-ouest.
 
 - **Vues depuis les fenêtres** :
-  - **Nord** : La maison de Giva et une vue sur la **Stone Forest**.
+  - **Nord** : La maison de Giva et une vue sur la **Forêt-de-Pierre**.
   - **Ouest** : Le Stuffed Inn, y compris la sortie de la cave.
-  - **Est** : Une vue sur le Lac Est et, au-delà, White Tower Fens.
+  - **Est** : Une vue sur le Lac Est et, au-delà, sur les Marais de la Tour Blanche.
   - **Sud** : La place du village et une vue sur le Farming Path.
 - **Lit** : Un lit ordinaire. En dessous se trouve une petite dague (d6) à la garde en or, valant 20 po.
 - **Bureau** : Quelques papiers et de quoi écrire. Comporte un unique tiroir (verrouillé).

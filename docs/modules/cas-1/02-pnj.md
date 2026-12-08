@@ -13,14 +13,14 @@ Un fermier de Dunston, autrefois faible et malpoli, qui se délecte désormais d
 
 14 FOR, 13 DEX, 5 VOL, poings (d8+d8), couteau-serpette (d6)
 
-- Si nécessaire, il fuira vers **White Tower Fens**, en espérant que ses poursuivants déclenchent les pièges qu'il y a posés.
-- S'il en a l'occasion, il traînera tout adversaire vaincu jusqu'au [Temple of the Fungal Lizards](./13-temple-des-lezards-fongiques.md) pour qu'il y soit sacrifié.
+- Si nécessaire, il fuira vers les **marais de la Tour Blanche**, en espérant que ses poursuivants déclenchent les pièges qu'il y a posés.
+- S'il en a l'occasion, il traînera tout adversaire vaincu jusqu'au [Temple des Lézards Fongiques](./13-temple-des-lezards-fongiques.md) pour qu'il y soit sacrifié.
 
 ## Aldra
 
 Un boucher costaud et apprécié, fervent Immergé et mari de Flavia. Ensemble, ils tenaient la boucherie.
 
-- La nuit de son meurtre, Aldra travaillait à son bureau lorsqu'il a vu le bourgmestre sortir de grands sacs par la [trappe de la cave](./04-isthmus.md#cave). Il s'est éclipsé sans bruit, en prenant soin de ne pas réveiller sa femme, et a suivi le bourgmestre. Plus tard dans la nuit, Fasha a traîné le corps inerte d'Aldra jusqu'à Bone Sump et l'a assassiné pour nourrir [Vuk](./13-temple-des-lezards-fongiques.md#vuk).
+- La nuit de son meurtre, Aldra travaillait à son bureau lorsqu'il a vu le bourgmestre sortir de grands sacs par la [trappe de la cave](./04-isthmus.md#cave). Il s'est éclipsé sans bruit, en prenant soin de ne pas réveiller sa femme, et a suivi le bourgmestre. Plus tard dans la nuit, Fasha a traîné le corps inerte d'Aldra jusqu'au Puisard aux Os et l'a assassiné pour nourrir [Vuk](./13-temple-des-lezards-fongiques.md#vuk).
 
 ## Flavia
 
@@ -57,7 +57,7 @@ Un adolescent sarcastique et dégingandé. Giva est sa grand-tante. Travaille l'
 
 ## Annafranax
 
-Une demi-sorcière âgée, qui a élu domicile au plus profond de la Stone Forest. Elle compte sur l'illusion et l'intelligence pour survivre et se moque éperdument de la morale ordinaire. Elle s'intéresse à l'exploration des [Racines](./16-lore.md#les-racines), principalement pour y trouver de nouveaux remèdes et une magie perdue. Elle se nourrit surtout de champignons, ainsi que de l'occasionnel voyageur malpoli.
+Une demi-sorcière âgée, qui a élu domicile au plus profond de la Forêt-de-Pierre. Elle compte sur l'illusion et l'intelligence pour survivre et se moque éperdument de la morale ordinaire. Elle s'intéresse à l'exploration des [Racines](./16-lore.md#les-racines), principalement pour y trouver de nouveaux remèdes et une magie perdue. Elle se nourrit surtout de champignons, ainsi que de l'occasionnel voyageur malpoli.
 
 9 PV, 11 FOR, 14 DEX, 17 VOL
 
@@ -65,4 +65,4 @@ Une demi-sorcière âgée, qui a élu domicile au plus profond de la Stone Fores
 - Elle revient à Deadmill deux jours après le début de l'aventure, dans la soirée. Bien qu'elle soit un être immensément puissant, elle est aussi très âgée et cherchera autant que possible à éviter le combat.
 - Elle connaît presque parfaitement la forêt et son histoire, et peut proposer au groupe des remèdes à presque tous les maux. Elle tient toujours parole.
 - Elle porte quatre des [Livres de sorts](/second-edition/wardens-guide/spellbooks/) suivants : _Animate Object, Arcane Eye, Auditory Illusion, Beast Form, Befuddle, Haste, Pacify, Push/Pull, Read Mind, Thicket, True Sight, Visual Illusion._
-- Si elle est tuée, tous les oiseaux de la Stone Forest attaqueront son meurtrier jusqu'à ce qu'il meure ou qu'il ait fui la forêt.
+- Si elle est tuée, tous les oiseaux de la Forêt-de-Pierre attaqueront son meurtrier jusqu'à ce qu'il meure ou qu'il ait fui la forêt.

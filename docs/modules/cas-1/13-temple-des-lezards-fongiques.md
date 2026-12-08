@@ -89,17 +89,17 @@ Cette salle **sent** légèrement l'ozone. Elle est complètement nue, à l'exce
 La salle sent l'abattoir, et des traînées de **sang et de viscères** maculent le sol. Une énorme **chambre fongique** pousse dans l'angle **sud-ouest**. Il y a deux **Surarus** ici.
 
 - **Carnage** : Les restes de toutes les victimes précédentes de Fasha (à l'exception d'Aldra) sont ici. Il manque le cœur de chaque corps, comme en témoigne une profonde plaie à la poitrine. Selon le jour (voir p. 3), il peut y avoir une victime encore en vie, ligotée et inconsciente.
-- **Surarus** : Ils dorment, mangent et déposent de gros morceaux de chair en tas près de l'**excroissance fongique**. Si l'un d'eux est tué, les autres tenteront de réveiller l'**Imperator** en lacérant le sac.
-- **Excroissance** : Un **Suraru Imperator**. La sortie **Ouest** vers **[T8](#t8-salle-de-preparation)** est entièrement bloquée par l'excroissance.
+- **Surarus** : Ils dorment, mangent et déposent de gros morceaux de chair en tas près de l'**excroissance fongique**. Si l'un d'eux est tué, les autres tenteront de réveiller l'**Impérateur** en lacérant le sac.
+- **Excroissance** : Un **Impérateur Suraru**. La sortie **Ouest** vers **[T8](#t8-salle-de-preparation)** est entièrement bloquée par l'excroissance.
 
 ### Suraru
 
 6 PV, 1 Armure, 14 FOR, 12 DEX, 5 VOL, griffes (d6+d6) ou crocs (d8)
 
-- Reptiliens bipèdes, nés de grandes excroissances fongiques qu'ils propagent et cultivent. Ils ont une vision parfaite même dans l'obscurité totale et sont farouchement loyaux envers leur **Imperator**.
-- Si leur Imperator meurt, ils fuient systématiquement afin de préparer un nouveau sac de reproduction.
+- Reptiliens bipèdes, nés de grandes excroissances fongiques qu'ils propagent et cultivent. Ils ont une vision parfaite même dans l'obscurité totale et sont farouchement loyaux envers leur **Impérateur**.
+- Si leur Impérateur meurt, ils fuient systématiquement afin de préparer un nouveau sac de reproduction.
 
-### Suraru Imperator
+### Impérateur Suraru
 
 10 PV, 1 Armure, 16 FOR, 12 DEX, 11 VOL, griffes (d8+d8) ou morsure venimeuse (d6, zone)
 
