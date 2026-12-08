@@ -15,7 +15,7 @@ Une lourde barre de tungstène, gravée de symboles. Lorsqu'on la porte sur soi,
 
 ## Étincelle d'Écho
 
-Une relique qui ne s'active que lorsque quelqu'un meurt en sa présence, le ramenant dans le temps environ 30 secondes avant sa mort. Il ne conserve aucun souvenir de sa mort mais est par ailleurs inchangé. Une charge.
+Une Relique qui ne s'active que lorsque quelqu'un meurt en sa présence, le ramenant dans le temps environ 30 secondes avant sa mort. Il ne conserve aucun souvenir de sa mort mais est par ailleurs inchangé. Une charge.
 
 - **Recharge** : L'écraser sous le poids d'un éléphant.
 
