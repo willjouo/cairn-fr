@@ -1,10 +1,10 @@
 ## Bourgmestre Trellis
 
-Un personnage charismatique, apprécié de tous et d'une beauté rude. Parle avec une nonchalance affectée et oublie sans cesse les noms. Propriétaire du Stuffed Inn, il a récemment été élu pour gérer les affaires du village.
+Un personnage charismatique, apprécié de tous et d'une beauté rude. Parle avec une nonchalance affectée et oublie sans cesse les noms. Propriétaire de l'Auberge du Ventre Repu, il a récemment été élu pour gérer les affaires du village.
 
 - Se tient autant que possible à l'écart des PJ, mais œuvrera contre eux s'ils montrent de l'intérêt pour Aldra.
 - Il sait que Jandy n'est jamais venu récupérer la dîme, mais renverra toute question sur les affaires de l'homme vers Drum, qui travaille à l'auberge où Jandy logeait.
-- Le **registre officiel de la dîme** du bureau du bourgmestre est un faux. Le véritable registre est conservé dans la **cave** du **Stuffed Inn**. Ses crimes peuvent également être mis au jour en comparant ce livre avec le propre [registre de la dîme](./09-moulin-mort.md#1-interieur) de Jandy.
+- Le **registre officiel de la dîme** du bureau du bourgmestre est un faux. Le véritable registre est conservé dans la **cave** de l'**Auberge du Ventre Repu**. Ses crimes peuvent également être mis au jour en comparant ce livre avec le propre [registre de la dîme](./09-moulin-mort.md#1-interieur) de Jandy.
 - Si sa vie est menacée, il avouera avoir détourné une partie de la dîme, mais n'admettra pas le meurtre d'Aldra.
 
 ## Fasha
@@ -35,7 +35,7 @@ Un boucher costaud et apprécié, fervent Immergé et mari de Flavia. Ensemble, 
 
 Un Scribe d'âge mûr, à l'allure négligée, et collecteur de dîme pour les Cités. Il se rendait régulièrement à Isthmus pour collecter la dîme auprès du bourgmestre Trellis. Il voyage librement avec son cheval et sa charrette, car aucun bandit n'oserait s'en prendre à quelqu'un portant la livrée des Cités.
 
-- Il loue toujours la même chambre au Stuffed Inn, mais devait partir le jour même de sa visite au Moulin-Mort. Son cheval et sa charrette sont pourtant toujours aux écuries du village.
+- Il loue toujours la même chambre à l'Auberge du Ventre Repu, mais devait partir le jour même de sa visite au Moulin-Mort. Son cheval et sa charrette sont pourtant toujours aux écuries du village.
 - Ami de Giva, qu'il a interrogée pour un ouvrage sur le passé de la région.
 - S'il est sauvé, il dira que ses derniers souvenirs sont d'être entré dans le bâtiment par l'entrée Ouest. Remarquant les belles pales du moulin par la fenêtre Est, il est sorti par la porte Sud pour aller voir de plus près. Sans remarquer les sables mouvants, il y est tombé, est mort, puis est revenu à la vie à l'intérieur du moulin.
 - Conserve un registre des dîmes dans sa sacoche.
@@ -48,7 +48,7 @@ La doyenne d'Isthmus. Grincheuse même dans ses meilleurs jours, elle n'aime pas
 
 ## Drum
 
-Un adolescent sarcastique et dégingandé. Giva est sa grand-tante. Travaille l'après-midi et le soir au Stuffed Inn.
+Un adolescent sarcastique et dégingandé. Giva est sa grand-tante. Travaille l'après-midi et le soir à l'Auberge du Ventre Repu.
 
 - Il pense que son seul moyen de quitter Isthmus est d'économiser autant d'or que possible. Il trouve que le bourgmestre Trellis est un imposteur.
 - Si on l'interroge sur Jandy, il fera remarquer que le cheval et la charrette de l'homme sont toujours aux écuries.

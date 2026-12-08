@@ -1,4 +1,4 @@
-Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce aux profits de la pêche dans le **Lac Ouest**. Moins d'une trentaine de familles y résident. Le marché du village se tient chaque jour de 8 h à 14 h et propose un choix correct de marchandises et de provisions, dont tous les objets à moins de 10 po. (Voir [Marketplace](/second-edition/players-guide/marketplace/) dans le Player's Guide de la 2e.) Parmi les spécialités culinaires locales figurent le cabillaud frit, les cuisses de grenouilles rôties et la tarte chaude aux baies de ragoût. Le matériel de pêche (15 po), les chaussures de tourbière (10 po la paire) et les vêtements imperméables (15 po) sont des articles très demandés.
+Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce aux profits de la pêche dans le **Lac Ouest**. Moins d'une trentaine de familles y résident. Le marché du village se tient chaque jour de 8 h à 14 h et propose un choix correct de marchandises et de provisions, dont tous les objets à moins de 10 po. (Voir [Marché](/second-edition/players-guide/marketplace/) dans le Guide du Joueur de la 2e.) Parmi les spécialités culinaires locales figurent le cabillaud frit, les cuisses de grenouilles rôties et la tarte chaude aux baies de ragoût. Le matériel de pêche (15 po), les chaussures de tourbière (10 po la paire) et les vêtements imperméables (15 po) sont des articles très demandés.
 
 ![Carte Isthmus](./cas-1/04-isthmus.webp)
 
@@ -12,7 +12,7 @@ Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des riv
 
 Un consortium de marchands, d'érudits et de puissants, l'Ordre s'appuie sur sa fortune considérable et sur un vaste réseau d'espions pour parvenir à ses fins. Il se consacre principalement à la découverte, l'identification et la régulation des Reliques. Ces dernières années, il s'est intéressé aux Racines, qu'il considère comme l'origine de la plupart des Reliques, et il paie grassement toute information concernant les Portails.
 
-## The Stuffed Inn
+## Auberge du Ventre Repu
 
 La seule taverne d'Isthmus, et le seul endroit où les voyageurs peuvent se reposer en sécurité. Une nuit en chambre commune coûte 10 po, soupe à l'oignon et bière légère comprises. Les écuries attenantes offrent un hébergement sommaire pour 5 po la nuit. L'auberge appartient au bourgmestre Trellis, mais l'essentiel du vrai travail est assuré par Drum et un cuisinier du village.
 
@@ -31,7 +31,7 @@ La salle de la taverne est petite, avec seulement trois tables disposées perpen
 
 #### Le bureau du bourgmestre
 
-Une pièce humide et inconfortable au fond du **Stuffed Inn**. Vide, à l'exception d'un **unique bureau** et d'une **porte de cave** verrouillée. Sur le bureau se trouve un petit **livre**.
+Une pièce humide et inconfortable au fond de **l'Auberge du Ventre Repu**. Vide, à l'exception d'un **unique bureau** et d'une **porte de cave** verrouillée. Sur le bureau se trouve un petit **livre**.
 
 - **Bureau** : Un seul tiroir. À l'intérieur se trouve un petit livre noir. Il s'agit d'un faux registre de la dîme ; le comparer au véritable registre de la cave ou à son jumeau dans [la sacoche de Jandy](./09-moulin-mort.md#1-interieur) permet de prouver que le bourgmestre détourne une partie de la dîme due aux Cités.
 - **Porte de la cave** : Verrouillée. Le bourgmestre Trellis et Drum en ont tous deux la clé.
@@ -48,7 +48,7 @@ Un petit espace humide rempli de diverses **caisses**. L'air est chargé d'une o
 
 ## La boucherie
 
-Un bâtiment rustique à un étage, attenant au Stuffed Inn. Un poulet sans tête est peint sur l'entrée nord. Le rez-de-chaussée n'a pas de fenêtres, mais l'étage en compte deux sur chacun des quatre côtés du bâtiment. Une ruelle sépare la boucherie de l'aile est du Stuffed Inn.
+Un bâtiment rustique à un étage, attenant à l'Auberge du Ventre Repu. Un poulet sans tête est peint sur l'entrée nord. Le rez-de-chaussée n'a pas de fenêtres, mais l'étage en compte deux sur chacun des quatre côtés du bâtiment. Une ruelle sépare la boucherie de l'aile est de l'Auberge du Ventre Repu.
 
 ### Rez-de-chaussée
 
@@ -62,12 +62,12 @@ Huit fenêtres (deux dans chaque direction cardinale) sont ornées de beaux ride
 
 - **Vues depuis les fenêtres** :
   - **Nord** : La maison de Giva et une vue sur la **Forêt-de-Pierre**.
-  - **Ouest** : Le Stuffed Inn, y compris la sortie de la cave.
+  - **Ouest** : L'Auberge du Ventre Repu, y compris la sortie de la cave.
   - **Est** : Une vue sur le Lac Est et, au-delà, sur les Marais de la Tour Blanche.
   - **Sud** : La place du village et une vue sur le Chemin du Fermier.
 - **Lit** : Un lit ordinaire. En dessous se trouve une petite dague (d6) à la garde en or, valant 20 po.
 - **Bureau** : Quelques papiers et de quoi écrire. Comporte un unique tiroir (verrouillé).
-  - Assis au bureau, on a une vue dégagée sur la ruelle entre le Stuffed Inn et la boucherie, y compris sur la sortie de la cave qui s'y trouve.
+  - Assis au bureau, on a une vue dégagée sur la ruelle entre l'Auberge du Ventre Repu et la boucherie, y compris sur la sortie de la cave qui s'y trouve.
   - Flavia garde la clé du tiroir sur une chaîne autour de son cou. À l'intérieur se trouvent un registre des ventes et 870 po. Le registre est à moitié rempli, tel que Flavia l'a trouvé sur le bureau la nuit de la disparition d'Aldra.
 - **Tableau** : Une créature humanoïde (**Rivulus**) s'élevant des eaux. Elle porte une robe blanche frappée de trois traits ondulés sur le devant. Flavia dira qu'il a été acheté il y a seulement quelques mois, à grands frais. Vaut 400 po.
 

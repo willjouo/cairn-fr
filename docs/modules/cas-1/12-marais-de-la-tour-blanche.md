@@ -2,7 +2,7 @@ Un petit bois, à l'Est des Bas-Fonds. Il doit son nom à sa tour blanche en rui
 
 ![Carte](./cas-1/12-marais-de-la-tour-blanche.webp)
 
-## 1. Whistlewood
+## 1. Fil siffleur
 
 Un fil presque invisible traverse le chemin, tendu entre deux arbres. S'il est rompu, il émet un son aigu que seuls les animaux peuvent entendre.
 

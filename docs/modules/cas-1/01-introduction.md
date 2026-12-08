@@ -2,18 +2,18 @@
 
 _Trouble aux Lacs-Jumeaux_ est la première d'une série d'aventures indépendantes pour le jeu d'aventure Cairn 2e. L'aventure s'articule autour de deux mystères centraux que le groupe devra résoudre. Elle comprend divers PNJ et antagonistes, ainsi que plusieurs lieux à explorer. Cette aventure convient aussi bien aux joueurs débutants qu'aux vétérans, et fonctionne particulièrement bien avec des personnages qui cherchent encore leur place dans un monde sauvage et potentiellement dangereux. Bien que la région et ses habitants fassent partie de l'univers plus vaste de **Vald**, ils peuvent facilement être intégrés à n'importe quel univers de low fantasy de votre choix.
 
-**Cairn Adventure Series 1**
+**Série d'Aventures de Cairn 1**
 Un module d'aventure pour Cairn 2e par Yochai Gal
 
 **Crédits :** Écrit par Yochai Gal, avec une relecture de Derek B. et l'aide éditoriale de Yossi Krausz, mise en page et cartes des lieux par Adam Hensley. Illustration de couverture et carte de la région par Ari-Matti Toivonen.
 
-Produit par Cairn Press.
+Produit par _Cairn Press_.
 
 Le texte de cette œuvre est placé sous licence [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
 
 ## À propos des règles et des procédures
 
-Le contenu de ce module s'appuie fortement sur les règles et procédures présentées dans le _Cairn 2e Player's Guide_, en particulier les Backgrounds de base (p. 19) et les procédures d'exploration de donjon (p. 71). En revanche, étant donné les distances relativement courtes entre les différents lieux de cette aventure, les procédures de voyage en milieu sauvage (p. 75) ne seront probablement pas d'une grande utilité. Le Warden devrait plutôt tirer parti des différentes tables de rencontres aléatoires présentées dans ce texte.
+Le contenu de ce module s'appuie fortement sur les règles et procédures présentées dans le _Guide du Joueur de Cairn 2e_, en particulier les Historiques de base (p. 19) et les procédures d'exploration de donjon (p. 71). En revanche, étant donné les distances relativement courtes entre les différents lieux de cette aventure, les procédures de voyage en milieu sauvage (p. 75) ne seront probablement pas d'une grande utilité. Le Maître du Jeu devrait plutôt tirer parti des différentes tables de rencontres aléatoires présentées dans ce texte.
 
 ## Mise en place de l'aventure
 
@@ -22,7 +22,7 @@ Il y a deux semaines, **Aldra**, le boucher bien-aimé d'Isthmus, a soudainement
 ## Accroches
 
 - Les [Immergés](./16-lore.md#immerges) ont accepté de verser au groupe la somme de 750 po pour découvrir ce qu'il est advenu d'Aldra. Une prime de 250 po sera versée si le corps de l'homme est retrouvé et rendu à un acolyte Immergé afin qu'il reçoive une sépulture convenable. Les personnages doivent rencontrer Flavia à la boucherie d'Isthmus avant de commencer leurs recherches.
-- Les Cités offrent 200 po par personne à quiconque aidera à retrouver Jandy, un collecteur de dîme qui aurait dû revenir il y a plusieurs jours avec la dernière dîme. Le groupe ne sera récompensé que si la dîme est restituée intacte et complète. Les personnages doivent rencontrer le bourgmestre Trellis au Stuffed Inn avant de commencer leurs recherches.
+- Les Cités offrent 200 po par personne à quiconque aidera à retrouver Jandy, un collecteur de dîme qui aurait dû revenir il y a plusieurs jours avec la dernière dîme. Le groupe ne sera récompensé que si la dîme est restituée intacte et complète. Les personnages doivent rencontrer le bourgmestre Trellis à l'Auberge du Ventre Repu avant de commencer leurs recherches.
 
 ## Que se passe-t-il vraiment ?
 
