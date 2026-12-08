@@ -1,4 +1,4 @@
-Un petit bois, à l'Est des Bas-Fonds. Il doit son nom à sa tour blanche en ruine, noyée dans les brumes de la tourbière voisine. On y entre par le **Chemin du Lac Est**, à l'embranchement vers la **Route du Vieux Moulin**.
+Un petit bois, à l'est des Bas-Fonds. Il doit son nom à sa tour blanche en ruine, noyée dans les brumes de la tourbière voisine. On y entre par le **Chemin du Lac Est**, à l'embranchement vers la **Route du Vieux Moulin**.
 
 ![Carte](./cas-1/12-marais-de-la-tour-blanche.webp)
 

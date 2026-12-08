@@ -48,7 +48,7 @@ Des couloirs gris et dénudés reliant **[T2](#t2-columbarium)** à **[T6](#t6-e
 
 ## T5. Salle des glyphes
 
-Le mur Est déborde de **gravures** complexes.
+Le mur à l'est déborde de **gravures** complexes.
 
 - **Gravures** (dans l'ordre, de haut en bas) :
   - Des silhouettes humanoïdes se tiennent sur une tour et désignent un objet qui tombe du ciel. Il ressemble à un énorme scarabée.
@@ -67,14 +67,14 @@ Au centre de cette salle carrée se trouve un **puits** carré, à hauteur de ta
 
 ## T7. Salle des lumières
 
-Cette salle **sent** l'ozone. À la sortie est, un petit **pavé** est installé dans le mur à hauteur d'épaule. Un **panneau** en forme de losange est encastré dans le mur **Nord**. Sur le mur ouest, deux grandes **rainures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre. La disposition de la salle offre une vue dégagée sur **[T8](#t8-salle-de-preparation)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
+Cette salle **sent** l'ozone. À la sortie est, un petit **pavé** est installé dans le mur à hauteur d'épaule. Un **panneau** en forme de losange est encastré dans le mur **nord**. Sur le mur ouest, deux grandes **rainures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre. La disposition de la salle offre une vue dégagée sur **[T8](#t8-salle-de-preparation)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
 
 - **Odeur** : Il y a un champ de force invisible entre **[T7](#t7-salle-des-lumieres)** et **[T8](#t8-salle-de-preparation)**. Il ne provoque qu'une légère décharge au contact, mais ne peut être franchi par aucun moyen ordinaire.
 - **Pavé** : Commande le champ de force entre **[T7](#t7-salle-des-lumieres)** et **[T8](#t8-salle-de-preparation)**. Il n'existe aucun autre moyen de le désactiver, hormis débrancher le panneau de commande.
 - **Panneau** : Un cadran sur le panneau commande les appliques lumineuses de chaque salle.
   - S'il est tourné au maximum de luminosité, les ampoules en forme de losange **de toutes les salles** explosent au bout d'**un cycle de donjon** (d4 dégâts de FOR à toute personne à proximité). Trois gazouillis immédiats de chaque applique sont le seul avertissement. Tous les **Surarus** à proximité se rendent directement en T7 immédiatement après.
   - Il peut être retiré, mais toutes les appliques murales ainsi que le **champ de force** seront définitivement désactivés. Le panneau aurait une grande valeur pour un Aurifex ou d'autres historiques similaires (500 po).
-  - Un petit interrupteur situé sous le panneau active une **porte secrète vers [T4](#t4-tunnel-de-maintenance)** dans le mur **Ouest**.
+  - Un petit interrupteur situé sous le panneau active une **porte secrète vers [T4](#t4-tunnel-de-maintenance)** dans le mur **ouest**.
 - **Rainures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Comme leurs semblables de **T2** et **T6**, les rainures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
 
 ## T8. Salle de préparation
@@ -90,7 +90,7 @@ La salle sent l'abattoir, et des traînées de **sang et de viscères** maculent
 
 - **Carnage** : Les restes de toutes les victimes précédentes de Fasha (à l'exception d'Aldra) sont ici. Il manque le cœur de chaque corps, comme en témoigne une profonde plaie à la poitrine. Selon le jour (voir le [Calendrier](./01-introduction.md#calendrier-des-victimes)), il peut y avoir une victime encore en vie, ligotée et inconsciente.
 - **Surarus** : Ils dorment, mangent et déposent de gros morceaux de chair en tas près de l'**excroissance fongique**. Si l'un d'eux est tué, les autres tenteront de réveiller l'**Impérateur** en lacérant le sac.
-- **Excroissance** : Un **Impérateur Suraru**. La sortie **Ouest** vers **[T8](#t8-salle-de-preparation)** est entièrement bloquée par l'excroissance.
+- **Excroissance** : Un **Impérateur Suraru**. La sortie **ouest** vers **[T8](#t8-salle-de-preparation)** est entièrement bloquée par l'excroissance.
 
 ### Suraru
 

@@ -4,7 +4,7 @@ Un mince cercle de maisons délabrées, bâties loin les unes des autres. C'éta
 
 ## La ferme de Fasha
 
-À l'extrémité Ouest du cercle se dresse une **ferme** frêle et décrépite. Elle est bordée d'un enclos en ruine d'un côté et de **champs desséchés** de l'autre.
+À l'extrémité ouest du cercle se dresse une **ferme** frêle et décrépite. Elle est bordée d'un enclos en ruine d'un côté et de **champs desséchés** de l'autre.
 
 - **Enclos** : Trois **moutons** paissent dans un enclos à moitié effondré, leurs abreuvoirs presque vides.
 - **Champs** : Cultures pourrissantes et terre non irriguée. On dirait que personne ne s'en est occupé depuis des mois.

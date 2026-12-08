@@ -37,7 +37,7 @@ Un Scribe d'âge mûr, à l'allure négligée, et collecteur de dîme pour les C
 
 - Il loue toujours la même chambre à l'Auberge du Ventre Repu, mais devait partir le jour même de sa visite à Moulin-Mort. Son cheval et sa charrette sont pourtant toujours aux écuries du village.
 - Ami de Giva, qu'il a interrogée pour un ouvrage sur le passé de la région.
-- S'il est sauvé, il dira que ses derniers souvenirs sont d'être entré dans le bâtiment par l'entrée Ouest. Remarquant les belles pales du moulin par la fenêtre Est, il est sorti par la porte Sud pour aller voir de plus près. Sans remarquer les sables mouvants, il y est tombé, est mort, puis est revenu à la vie à l'intérieur du moulin.
+- S'il est sauvé, il dira que ses derniers souvenirs sont d'être entré dans le bâtiment par l'entrée ouest. Remarquant les belles pales du moulin par la fenêtre est, il est sorti par la porte sud pour aller voir de plus près. Sans remarquer les sables mouvants, il y est tombé, est mort, puis est revenu à la vie à l'intérieur du moulin.
 - Conserve un registre des dîmes dans sa sacoche.
 
 ## Giva
@@ -53,7 +53,7 @@ Un adolescent sarcastique et dégingandé. Giva est sa grand-tante. Travaille l'
 - Il pense que son seul moyen de quitter Isthmus est d'économiser autant d'or que possible. Il trouve que le bourgmestre Trellis est un imposteur.
 - Si on l'interroge sur Jandy, il fera remarquer que le cheval et la charrette de l'homme sont toujours aux écuries.
 - Il a été témoin de quelque chose d'étrange à Moulin-Mort et est prêt à en parler, moyennant finance (15 po).
-  - Il racontera aux PJ qu'il y a quelques nuits, il a participé à un jeu où les adolescents du coin rivalisent pour savoir qui restera le plus longtemps sur la Route du Vieux Moulin, dos tourné à l'entrée Ouest du moulin. Il a été le dernier à tenir, n'abandonnant que lorsqu'il a entendu un « pop » derrière lui. Il s'est retourné et a vu un homme sortir par l'entrée Sud du moulin, juste avant d'être englouti par le sol devant lui. L'homme lui semblait vaguement familier, et n'était certainement pas du coin.
+  - Il racontera aux PJ qu'il y a quelques nuits, il a participé à un jeu où les adolescents du coin rivalisent pour savoir qui restera le plus longtemps sur la Route du Vieux Moulin, dos tourné à l'entrée ouest du moulin. Il a été le dernier à tenir, n'abandonnant que lorsqu'il a entendu un « pop » derrière lui. Il s'est retourné et a vu un homme sortir par l'entrée sud du moulin, juste avant d'être englouti par le sol devant lui. L'homme lui semblait vaguement familier, et n'était certainement pas du coin.
 
 ## Annafranax
 

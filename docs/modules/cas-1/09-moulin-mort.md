@@ -4,7 +4,7 @@ En bordure de la forêt se trouve un vieux moulin à grain, dissimulé derrière
 
 - **Sol** : Le bâtiment s'enfonce lentement dans la terre, et une partie du sol se comporte comme des sables mouvants.
   - L'entrée sud est dangereuse. Jet de sauvegarde de DEX pour s'en sortir. Un échec fait s'enfoncer la victime encore davantage (3 tentatives maximum).
-- **Pales** : Presque entièrement invisibles depuis le côté Sud, à l'exception de l'extrémité d'une pale peinte d'un blanc éclatant, nullement délavé. Voir (2).
+- **Pales** : Presque entièrement invisibles depuis le côté sud, à l'exception de l'extrémité d'une pale peinte d'un blanc éclatant, nullement délavé. Voir (2).
 - **Homme** : Pris dans une boucle temporelle.
   - Toutes les 30 secondes, la porte du moulin s'ouvre et un homme (Jandy) en sort. Il jette un rapide coup d'œil en arrière, comme s'il avait entendu quelque chose. Finalement, il hausse les épaules, se retourne et tombe dans les sables mouvants, où il trouve la mort. Le bruit qu'il entend est en réalité l'appareil qui se recharge après la boucle précédente.
   - La boucle peut être brisée : soit en sauvant **Jandy**, soit en dégageant la Relique de sous la pierre et en l'éloignant un peu.
@@ -19,7 +19,7 @@ Une grande **meule** occupe la majeure partie de la pièce, reliée à une **mac
 - **Sacoche** : Appartient à Jandy. Contient une dague (d6), un **carnet**, un **registre de la dîme**, des Rations (2 utilisations restantes), une Torche (3 utilisations) et 23 po.
   - **Carnet** : Contient une petite histoire de la région, ainsi que des extraits d'entretiens avec **Giva**. Il y a une section intitulée « Le commerce du bois, une histoire ».
   - **Registre de la dîme** : Il existe une divergence entre cet exemplaire et son jumeau dans la cave de l'Auberge du Ventre Repu.
-- **Enfoncement** : Le côté Sud du bâtiment s'est enfoncé à moitié dans le sol. Si plus de trois personnes (Jandy compris) se trouvent en même temps dans le moulin, il s'enfonce entièrement dans la terre (jet de sauvegarde de DEX pour s'échapper ou pour accomplir quoi que ce soit de notable).
+- **Enfoncement** : Le côté sud du bâtiment s'est enfoncé à moitié dans le sol. Si plus de trois personnes (Jandy compris) se trouvent en même temps dans le moulin, il s'enfonce entièrement dans la terre (jet de sauvegarde de DEX pour s'échapper ou pour accomplir quoi que ce soit de notable).
 
 ## 2. La roue à aubes
 
