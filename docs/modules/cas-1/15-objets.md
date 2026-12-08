@@ -21,7 +21,7 @@ Une relique qui ne s'active que lorsque quelqu'un meurt en sa présence, le rame
 
 ## Étoffe de Lune
 
-Très chaud et très résistant aux intempéries. Tenu au clair de lune, il peut être tissé en n'importe quelle forme, grandissant d'une trentaine de centimètres par heure. Petit objet.
+Très chaude et très résistante aux intempéries. Tenu au clair de lune, elle peut être tissée en n'importe quelle forme, grandissant d'une trentaine de centimètres par heure. Petit objet.
 
 ## Dague courbée (d6)
 

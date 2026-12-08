@@ -1,4 +1,4 @@
-![[13-temple-des-lezards-fongiques.webp]]
+![Carte du Temple](./cas-1/13-temple-des-lezards-fongiques.webp)
 
 ## Informations générales
 
@@ -21,13 +21,13 @@ De petites alcôves ont été creusées dans les murs **est** et **ouest**, chac
 Un couloir étroit divise la salle, avec des alcôves aménagées de chaque côté. Côté nord s'empilent des **papiers**, et côté sud des rangées de **poteries** ébréchées. Sur le mur sud-ouest, deux grandes **jointures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre.
 
 - **Papiers** : Des parchemins flétris et inutilisables et des fragments de coquilles d'œufs sont entassés pêle-mêle.
-  - Enfoui sous les débris se trouve un petit tube en cuir écailleux. À l'intérieur est fourré un **Watersnatch**.
+  - Enfoui sous les débris se trouve un petit tube en cuir écailleux. À l'intérieur est fourré un **Attrape-Eau**.
 - **Poteries** : D'anciennes urnes sont empilées. Il faut au moins deux tours pour toutes les fouiller. (Les personnages peuvent se répartir le travail.)
   - Un pot de la première rangée contient les restes momifiés d'une créature fragile ressemblant à un oiseau. Il n'a de valeur que pour des acheteurs spécialisés (150 po).
   - Au fond se trouve une urne quelconque, solidement fixée à l'alcôve. Dévisser son couvercle ouvre la **trappe vers [T4](#t4-tunnel-de-maintenance)**, mais produit un bruit très fort. (Lancez sur la table des Événements de donjon.)
 - **Jointures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Les jointures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
 
-### Watersnatch
+### Attrape-Eau
 
 - Un objet cylindrique capable d'absorber jusqu'à une charretée d'eau (environ 4 000 litres). 1 charge.
 - **Recharge** : Le tenir à l'écart de toute humidité pendant un mois et un jour.
@@ -44,7 +44,7 @@ D'énormes excroissances **fongiques** jaillissent de trois sacs éparpillés su
 
 Des couloirs gris et dénudés reliant **[T2](#t2-columbarium)** à **[T6](#t6-evacuation-des-dechets)** et **[T7](#t7-salle-des-lumieres)**. Des barres en forme de U dépassent à l'extrémité de chaque couloir. En les tournant, on peut ouvrir une trappe vers chacune de ces salles. Dans le couloir central, une longue **étoffe** est recouverte de gravats.
 
-- **Étoffe** : Parmi les débris se trouve le squelette très bien conservé d'un grand humanoïde semblable à un oiseau, portant une petite crête rouge sur la tête. Sa gorge est déchirée, et il est enveloppé dans du **[Moon Cloth](./15-objets.md#etoffe-de-lune)**. Il porte une petite **[Dague courbée (d6)](./15-objets.md#dague-courbee-d6)** ornée d'un joyau rouge.
+- **Étoffe** : Parmi les débris se trouve le squelette très bien conservé d'un grand humanoïde semblable à un oiseau, portant une petite crête rouge sur la tête. Sa gorge est déchirée, et il est enveloppé dans une **[Étoffe de Lune](./15-objets.md#etoffe-de-lune)**. Il porte une petite **[Dague courbée (d6)](./15-objets.md#dague-courbee-d6)** ornée d'un joyau rouge.
 
 ## T5. Salle des glyphes
 
@@ -110,7 +110,7 @@ La salle sent l'abattoir, et des traînées de **sang et de viscères** maculent
 
 Un court couloir relie **[T9](#t9-chambre-de-culte)** à une grande porte métallique. Une unique fente en forme de crochet est taillée sur le côté droit, et une petite **fenêtre** est aménagée dans la porte à près de deux mètres du sol. À côté de la porte se trouve une **poignée** métallique (à gauche, face à la porte).
 
-- **Porte** : Ne s'ouvre normalement qu'en insérant la **Dague courbe** de **[T4](#t4-tunnel-de-maintenance)** dans la fente.
+- **Porte** : Ne s'ouvre normalement qu'en insérant la **Dague courbée** de **[T4](#t4-tunnel-de-maintenance)** dans la fente.
 - **Fenêtre** : Révèle l'intégralité du contenu de la salle. Verre épais mais cassable.
 - **Poignée** : Ouvre un tiroir, semblable à une fente à courrier. Elle est poisseuse de sang.
 

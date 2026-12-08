@@ -14,11 +14,11 @@ En bordure de la forêt se trouve un vieux moulin à grain, dissimulé derrière
 Une grande **meule** occupe la majeure partie de la pièce, reliée à une **machinerie** métallique. Une petite **sacoche** en cuir est posée contre le mur sud. Le bâtiment **s'enfonce** lentement.
 
 - **Meule** : Une fouille révèle quelque chose de métallique et de lumineux sous la pierre.
-  - L'[Étincelle d'Écho](./15-objets.md#etincelle-decho) est coincé dans une boucle, à la fois par le poids de la meule et par la ou les morts continuelles de Jandy. Sa charge se restaure, puis s'épuise, encore et encore.
+  - L'[Étincelle d'Écho](./15-objets.md#etincelle-decho) est coincée dans une boucle, à la fois par le poids de la meule et par la ou les morts continuelles de Jandy. Sa charge se restaure, puis s'épuise, encore et encore.
 - **Machinerie** : Le levier en bois qui fait tourner la meule a pourri, si bien que la meule ne peut pas être tournée avec ce mécanisme.
 - **Sacoche** : Appartient à Jandy. Contient une dague (d6), un **carnet**, un **registre de la dîme**, des Rations (2 utilisations restantes), une Torche (3 utilisations) et 23 po.
   - **Carnet** : Contient une petite histoire de la région, ainsi que des extraits d'entretiens avec **Giva**. Il y a une section intitulée « Le commerce du bois, une histoire ».
-  - **Registre de la dîme** : Il existe une divergence entre cet exemplaire et son jumeau dans la cave du Stuffed Inn.
+  - **Registre de la dîme** : Il existe une divergence entre cet exemplaire et son jumeau dans la cave de l'Auberge du Ventre Repu.
 - **Enfoncement** : Le côté Sud du bâtiment s'est enfoncé à moitié dans le sol. Si plus de trois personnes (Jandy compris) se trouvent en même temps dans le moulin, il s'enfonce entièrement dans la terre (jet de sauvegarde de DEX pour s'échapper ou pour accomplir quoi que ce soit de notable).
 
 ## 2. La roue à aubes

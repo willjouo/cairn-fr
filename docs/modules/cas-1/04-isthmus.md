@@ -8,9 +8,9 @@ Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce 
 
 Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des rivières et des lacs. Même ceux qui n'en font pas partie connaissent la cérémonie d'initiation du groupe, une noyade rituelle qui tue parfois les participants. Les survivants sont surnommés "Immergés" et adoptent un nouveau nom lié à l'eau (Carpe, Roseau, Tresse, etc.). Seul le clergé est tenu de participer au rituel ; cependant, ces dernières années, la secte a gagné de nombreux adeptes parmi les gens de la campagne, surtout dans les villages proches d'étendues d'eau.
 
-### The Order of Nine
+### L'Ordre des Neuf
 
-Un consortium de marchands, d'érudits et de puissants, l'Ordre s'appuie sur sa fortune considérable et sur un vaste réseau d'espions pour parvenir à ses fins. Il se consacre principalement à la découverte, l'identification et la régulation des Reliques. Ces dernières années, il s'est intéressé aux Roots, qu'il considère comme l'origine de la plupart des Reliques, et il paie grassement toute information concernant les Portails.
+Un consortium de marchands, d'érudits et de puissants, l'Ordre s'appuie sur sa fortune considérable et sur un vaste réseau d'espions pour parvenir à ses fins. Il se consacre principalement à la découverte, l'identification et la régulation des Reliques. Ces dernières années, il s'est intéressé aux Racines, qu'il considère comme l'origine de la plupart des Reliques, et il paie grassement toute information concernant les Portails.
 
 ## The Stuffed Inn
 
@@ -64,7 +64,7 @@ Huit fenêtres (deux dans chaque direction cardinale) sont ornées de beaux ride
   - **Nord** : La maison de Giva et une vue sur la **Forêt-de-Pierre**.
   - **Ouest** : Le Stuffed Inn, y compris la sortie de la cave.
   - **Est** : Une vue sur le Lac Est et, au-delà, sur les Marais de la Tour Blanche.
-  - **Sud** : La place du village et une vue sur le Farming Path.
+  - **Sud** : La place du village et une vue sur le Chemin du Fermier.
 - **Lit** : Un lit ordinaire. En dessous se trouve une petite dague (d6) à la garde en or, valant 20 po.
 - **Bureau** : Quelques papiers et de quoi écrire. Comporte un unique tiroir (verrouillé).
   - Assis au bureau, on a une vue dégagée sur la ruelle entre le Stuffed Inn et la boucherie, y compris sur la sortie de la cave qui s'y trouve.
