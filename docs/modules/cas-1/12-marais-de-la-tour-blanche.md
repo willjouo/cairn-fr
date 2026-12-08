@@ -1,6 +1,6 @@
 Un petit bois, à l'Est des Downs. Il doit son nom à sa tour blanche en ruine, noyée dans les brumes de la tourbière voisine. On y entre par l'**East Lake Pass**, à l'embranchement vers l'**Old Mill Road**.
 
-![[12-white-tower-fens.webp]]
+![Carte](./cas-1/12-white-tower-fens.webp)
 
 ## 1. Whistlewood
 
@@ -38,4 +38,4 @@ Le ruisseau se termine dans une petite tourbière, à quelques minutes de marche
   - Le corps d'Aldra fait partie des cadavres, flottant parmi les roseaux. Il est bien conservé grâce à la chimie singulière de la tourbière. Sa poitrine est déchirée et son cœur a été arraché.
 - **Monticule** : Semble récent. Écarter les débris révèle un escalier qui s'enfonce dans la terre sous la tourbière. C'est l'entrée du **Temple of the Fungal Lizards**. La cage d'escalier sent la terre, avec une légère note florale.
   - Le temple est en réalité un vaisseau de la taille d'un bâtiment, en forme de scarabée. L'entrée en est la « tête ».
-  - Deux appliques sont fixées à hauteur des yeux sur les murs de la cage d'escalier. Des objets en forme de losange sont insérés dans chacune. Ces objets peuvent être retirés et ont de la valeur (150 po, encombrants). Ce sont des lumières, commandées depuis **[T7. Salle des lumières](#t7-salle-des-lumières)**. Elles sont actuellement éteintes.
+  - Deux appliques sont fixées à hauteur des yeux sur les murs de la cage d'escalier. Des objets en forme de losange sont insérés dans chacune. Ces objets peuvent être retirés et ont de la valeur (150 po, encombrants). Ce sont des lumières, commandées depuis **[T7. Salle des lumières](./13-temple-des-lezards-fongiques.md#t7-salle-des-lumieres)**. Elles sont actuellement éteintes.

@@ -4,30 +4,30 @@ Un personnage charismatique, apprécié de tous et d'une beauté rude. Parle ave
 
 - Se tient autant que possible à l'écart des PJ, mais œuvrera contre eux s'ils montrent de l'intérêt pour Aldra.
 - Il sait que Jandy n'est jamais venu récupérer la dîme, mais renverra toute question sur les affaires de l'homme vers Drum, qui travaille à l'auberge où Jandy logeait.
-- Le **registre officiel de la dîme** du bureau du Reeve est un faux. Le véritable registre est conservé dans la **cave** du **Stuffed Inn**. Ses crimes peuvent également être mis au jour en comparant ce livre avec le propre [registre de la dîme](#1-intérieur) de Jandy.
+- Le **registre officiel de la dîme** du bureau du Reeve est un faux. Le véritable registre est conservé dans la **cave** du **Stuffed Inn**. Ses crimes peuvent également être mis au jour en comparant ce livre avec le propre [registre de la dîme](./09-moulin-mort.md#1-interieur) de Jandy.
 - Si sa vie est menacée, il avouera avoir détourné une partie de la dîme, mais n'admettra pas le meurtre d'Aldra.
 
 ## Fasha
 
-Un fermier de Dunston, autrefois faible et malpoli, qui se délecte désormais de la force et de la perspicacité nouvelles qu'il a acquises depuis qu'il porte [The Eye of Vuk](#the-eye-of-vuk).
+Un fermier de Dunston, autrefois faible et malpoli, qui se délecte désormais de la force et de la perspicacité nouvelles qu'il a acquises depuis qu'il porte [l'Œil de Vuk](./15-objets.md#lil-de-vuk).
 
 14 FOR, 13 DEX, 5 VOL, poings (d8+d8), couteau-serpette (d6)
 
 - Si nécessaire, il fuira vers **White Tower Fens**, en espérant que ses poursuivants déclenchent les pièges qu'il y a posés.
-- S'il en a l'occasion, il traînera tout adversaire vaincu jusqu'au [Temple of the Fungal Lizards](#temple-of-the-fungal-lizards) pour qu'il y soit sacrifié.
+- S'il en a l'occasion, il traînera tout adversaire vaincu jusqu'au [Temple of the Fungal Lizards](./13-temple-des-lezards-fongiques.md) pour qu'il y soit sacrifié.
 
 ## Aldra
 
 Un boucher costaud et apprécié, fervent Tideborn et mari de Flavia. Ensemble, ils tenaient la boucherie.
 
-- La nuit de son meurtre, Aldra travaillait à son bureau lorsqu'il a vu le Reeve sortir de grands sacs par la [trappe de la cave](#cave). Il s'est éclipsé sans bruit, en prenant soin de ne pas réveiller sa femme, et a suivi le Reeve. Plus tard dans la nuit, Fasha a traîné le corps inerte d'Aldra jusqu'à Bone Sump et l'a assassiné pour nourrir [Vuk](#vuk).
+- La nuit de son meurtre, Aldra travaillait à son bureau lorsqu'il a vu le Reeve sortir de grands sacs par la [trappe de la cave](./04-isthmus.md#cave). Il s'est éclipsé sans bruit, en prenant soin de ne pas réveiller sa femme, et a suivi le Reeve. Plus tard dans la nuit, Fasha a traîné le corps inerte d'Aldra jusqu'à Bone Sump et l'a assassiné pour nourrir [Vuk](./13-temple-des-lezards-fongiques.md#vuk).
 
 ## Flavia
 
 Épouse d'Aldra et copropriétaire de la boucherie. Visiblement bouleversée, mais elle fait bonne figure.
 
 - Elle précisera que son mari retirait toujours son pendentif (orné de trois traits ondulés en biais) avant de dormir, et qu'elle ne l'a retrouvé nulle part.
-- Elle a vu son mari pour la dernière fois il y a deux semaines. Il comptait des pièces à son bureau quand elle est allée se coucher, comme il le faisait souvent tard dans la nuit. Elle a rangé le registre à moitié rempli sur lequel il travaillait dans le **[tiroir du bureau](#la-boucherie)**. La clé du tiroir est accrochée à une petite chaîne en argent qu'elle porte discrètement autour du cou.
+- Elle a vu son mari pour la dernière fois il y a deux semaines. Il comptait des pièces à son bureau quand elle est allée se coucher, comme il le faisait souvent tard dans la nuit. Elle a rangé le registre à moitié rempli sur lequel il travaillait dans le **[tiroir du bureau](./04-isthmus.md#la-boucherie)**. La clé du tiroir est accrochée à une petite chaîne en argent qu'elle porte discrètement autour du cou.
 - Si on l'interroge sur Fasha, elle dira avoir entendu dire que l'homme fait des promenades nocturnes sur l'**East Lake Pass**. Elle le déteste profondément, le qualifiant de grossier et d'arrogant.
 - Si on l'interroge sur Giva, elle mentionnera qu'en dépit de son caractère de vieille bique grincheuse et superstitieuse, Aldra la trouvait charmante.
 
@@ -57,7 +57,7 @@ Un adolescent sarcastique et dégingandé. Giva est sa grand-tante. Travaille l'
 
 ## Annafranax
 
-Une Demi-Sorcière âgée, qui a élu domicile au plus profond de la Stone Forest. Elle compte sur l'illusion et l'intelligence pour survivre et se moque éperdument de la morale ordinaire. Elle s'intéresse à l'exploration de [The Roots](#the-roots), principalement pour y trouver de nouveaux remèdes et une magie perdue. Elle se nourrit surtout de champignons, ainsi que de l'occasionnel voyageur malpoli.
+Une Demi-Sorcière âgée, qui a élu domicile au plus profond de la Stone Forest. Elle compte sur l'illusion et l'intelligence pour survivre et se moque éperdument de la morale ordinaire. Elle s'intéresse à l'exploration des [Racines](./16-lore.md#les-racines), principalement pour y trouver de nouveaux remèdes et une magie perdue. Elle se nourrit surtout de champignons, ainsi que de l'occasionnel voyageur malpoli.
 
 9 PV, 11 FOR, 14 DEX, 17 VOL
 

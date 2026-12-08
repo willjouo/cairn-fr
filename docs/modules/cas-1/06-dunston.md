@@ -1,6 +1,6 @@
 Un mince cercle de maisons délabrées, bâties loin les unes des autres. C'était à l'origine un village de pêcheurs, avant que l'eau de l'East Lake ne se gâte. Seuls des pêcheurs miséreux et des fermiers malchanceux y vivent désormais. Rejoint l'**East Lake Pass**.
 
-![Dunston](06-dunston.webp)
+![Dunston](./cas-1/06-dunston.webp)
 
 ## La ferme de Fasha
 

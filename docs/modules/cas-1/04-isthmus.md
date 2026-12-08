@@ -1,12 +1,12 @@
 Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce aux profits de la pêche dans le **West Lake**. Moins d'une trentaine de familles y résident. Le marché du village se tient chaque jour de 8 h à 14 h et propose un choix correct de marchandises et de provisions, dont tous les objets à moins de 10 po. (Voir [Marketplace](/second-edition/players-guide/marketplace/) dans le Player's Guide de la 2e.) Parmi les spécialités culinaires locales figurent le cabillaud frit, les cuisses de grenouilles rôties et la tarte chaude aux baies de ragoût. Le matériel de pêche (15 po), les chaussures de tourbière (10 po la paire) et les vêtements imperméables (15 po) sont des articles très demandés.
 
-![Isthmus Town](04-ville-isthmus.webp)
+![Isthmus Town](./cas-1/04-isthmus.webp)
 
 ## Factions
 
-### Tideborn
+### Immergés
 
-Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des rivières et des lacs. Même ceux qui n'en font pas partie connaissent la cérémonie d'initiation du groupe, une noyade rituelle qui tue parfois les participants. Les survivants sont surnommés Tideborn et adoptent un nouveau nom lié à l'eau (Carp, Reed, Oxbow, etc.). Seul le clergé est tenu de participer au rituel ; cependant, ces dernières années, la secte a gagné de nombreux adeptes parmi les gens de la campagne, surtout dans les villages proches d'étendues d'eau.
+Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des rivières et des lacs. Même ceux qui n'en font pas partie connaissent la cérémonie d'initiation du groupe, une noyade rituelle qui tue parfois les participants. Les survivants sont surnommés Tideborn et adoptent un nouveau nom lié à l'eau (Carpe, Roseau, Tresse, etc.). Seul le clergé est tenu de participer au rituel ; cependant, ces dernières années, la secte a gagné de nombreux adeptes parmi les gens de la campagne, surtout dans les villages proches d'étendues d'eau.
 
 ### The Order of Nine
 
@@ -33,7 +33,7 @@ La salle de la taverne est petite, avec seulement trois tables disposées perpen
 
 Une pièce humide et inconfortable au fond du **Stuffed Inn**. Vide, à l'exception d'un **unique bureau** et d'une **porte de cave** verrouillée. Sur le bureau se trouve un petit **livre**.
 
-- **Bureau** : Un seul tiroir. À l'intérieur se trouve un petit livre noir. Il s'agit d'un faux registre de la dîme ; le comparer au véritable registre de la cave ou à son jumeau dans [la sacoche de Jandy](#1-intérieur) permet de prouver que le Reeve détourne une partie de la dîme due aux Cities.
+- **Bureau** : Un seul tiroir. À l'intérieur se trouve un petit livre noir. Il s'agit d'un faux registre de la dîme ; le comparer au véritable registre de la cave ou à son jumeau dans [la sacoche de Jandy](./09-moulin-mort.md#1-interieur) permet de prouver que le Reeve détourne une partie de la dîme due aux Cities.
 - **Porte de la cave** : Verrouillée. Le Reeve Trellis et Drum en ont tous deux la clé.
 
 #### Cave

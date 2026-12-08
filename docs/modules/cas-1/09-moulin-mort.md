@@ -14,7 +14,7 @@ En bordure de la forêt se trouve un vieux moulin à grain, dissimulé derrière
 Une grande **meule** occupe la majeure partie de la pièce, reliée à une **machinerie** métallique. Une petite **sacoche** en cuir est posée contre le mur sud. Le bâtiment **s'enfonce** lentement.
 
 - **Meule** : Une fouille révèle quelque chose de métallique et de lumineux sous la pierre.
-  - L'[Echo Spark](#echo-spark) est coincé dans une boucle, à la fois par le poids de la meule et par la ou les morts continuelles de Jandy. Sa charge se restaure, puis s'épuise, encore et encore.
+  - L'[Étincelle d'Écho](./15-objets.md#etincelle-decho) est coincé dans une boucle, à la fois par le poids de la meule et par la ou les morts continuelles de Jandy. Sa charge se restaure, puis s'épuise, encore et encore.
 - **Machinerie** : Le levier en bois qui fait tourner la meule a pourri, si bien que la meule ne peut pas être tournée avec ce mécanisme.
 - **Sacoche** : Appartient à Jandy. Contient une dague (d6), un **carnet**, un **registre de la dîme**, des Rations (2 utilisations restantes), une Torche (3 utilisations) et 23 po.
   - **Carnet** : Contient une petite histoire de la région, ainsi que des extraits d'entretiens avec **Giva**. Il y a une section intitulée « Le commerce du bois, une histoire ».

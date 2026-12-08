@@ -2,7 +2,7 @@
 
 ## Informations générales
 
-- **Aucune lumière**. Des appliques munies d'objets en forme de losange saillent des angles de chaque salle (voir **[T7. Salle des lumières](#t7-salle-des-lumières)**). Elles sont actuellement éteintes.
+- **Aucune lumière**. Des appliques munies d'objets en forme de losange saillent des angles de chaque salle (voir **[T7. Salle des lumières](#t7-salle-des-lumieres)**). Elles sont actuellement éteintes.
 - Les murs et les sols sont peints d'un bleu-noir et faits d'un alliage étranger. Ils ne peuvent être ni ébréchés ni brisés par des armes ordinaires, bien que le feu et les poudres explosives aient un certain effet.
 - Deux **Surarus** rôdent dans le temple. Ils apparaissent sur les résultats **Rencontre** et **Environnement** de la table des **Événements de donjon** de Cairn 2e.
 
@@ -42,9 +42,9 @@ D'énormes excroissances **fongiques** jaillissent de trois sacs éparpillés su
 
 ## T4. Tunnel de maintenance
 
-Des couloirs gris et dénudés reliant **[T2](#t2-columbarium)** à **[T6](#t6-évacuation-des-déchets)** et **[T7](#t7-salle-des-lumières)**. Des barres en forme de U dépassent à l'extrémité de chaque couloir. En les tournant, on peut ouvrir une trappe vers chacune de ces salles. Dans le couloir central, une longue **étoffe** est recouverte de gravats.
+Des couloirs gris et dénudés reliant **[T2](#t2-columbarium)** à **[T6](#t6-evacuation-des-dechets)** et **[T7](#t7-salle-des-lumieres)**. Des barres en forme de U dépassent à l'extrémité de chaque couloir. En les tournant, on peut ouvrir une trappe vers chacune de ces salles. Dans le couloir central, une longue **étoffe** est recouverte de gravats.
 
-- **Étoffe** : Parmi les débris se trouve le squelette très bien conservé d'un grand humanoïde semblable à un oiseau, portant une petite crête rouge sur la tête. Sa gorge est déchirée, et il est enveloppé dans du **[Moon Cloth](#moon-cloth)**. Il porte une petite **[Dague courbe (d6)](#dague-courbe-d6)** ornée d'un joyau rouge.
+- **Étoffe** : Parmi les débris se trouve le squelette très bien conservé d'un grand humanoïde semblable à un oiseau, portant une petite crête rouge sur la tête. Sa gorge est déchirée, et il est enveloppé dans du **[Moon Cloth](./15-objets.md#etoffe-de-lune)**. Il porte une petite **[Dague courbée (d6)](./15-objets.md#dague-courbee-d6)** ornée d'un joyau rouge.
 
 ## T5. Salle des glyphes
 
@@ -63,14 +63,14 @@ Au centre de cette salle carrée se trouve un **puits** carré, à hauteur de ta
 - **Puits** : Profond de plusieurs dizaines de mètres. Une source de lumière révèle d'antiques détritus flottant dans l'eau au fond.
 - **Buses** : Des douches automatiques qui projettent de l'eau brûlante dès qu'un poids est placé sur leur évacuation. Un unique gazouillis provenant d'une applique d'angle est le seul avertissement.
 - **Évacuations** : Soulever la grille de l'angle **sud-ouest** actionne une trappe dans le mur **ouest**, ouvrant une **porte secrète** vers **[T4](#t4-tunnel-de-maintenance)**.
-- **Jointures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Comme leurs semblables de **[T2](#t2-columbarium)** et **[T7](#t7-salle-des-lumières)**, les jointures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
+- **Jointures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Comme leurs semblables de **[T2](#t2-columbarium)** et **[T7](#t7-salle-des-lumieres)**, les jointures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
 
 ## T7. Salle des lumières
 
-Cette salle **sent** l'ozone. À la sortie est, un petit **pavé** est installé dans le mur à hauteur d'épaule. Un **panneau** en forme de losange est encastré dans le mur **Nord**. Sur le mur ouest, deux grandes **jointures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre. La disposition de la salle offre une vue dégagée sur **[T8](#t8-salle-de-préparation)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
+Cette salle **sent** l'ozone. À la sortie est, un petit **pavé** est installé dans le mur à hauteur d'épaule. Un **panneau** en forme de losange est encastré dans le mur **Nord**. Sur le mur ouest, deux grandes **jointures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre. La disposition de la salle offre une vue dégagée sur **[T8](#t8-salle-de-preparation)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
 
-- **Odeur** : Il y a un champ de force invisible entre **[T7](#t7-salle-des-lumières)** et **[T8](#t8-salle-de-préparation)**. Il ne provoque qu'une légère décharge au contact, mais ne peut être franchi par aucun moyen ordinaire.
-- **Pavé** : Commande le champ de force entre **[T7](#t7-salle-des-lumières)** et **[T8](#t8-salle-de-préparation)**. Il n'existe aucun autre moyen de le désactiver, hormis débrancher le panneau de commande.
+- **Odeur** : Il y a un champ de force invisible entre **[T7](#t7-salle-des-lumieres)** et **[T8](#t8-salle-de-preparation)**. Il ne provoque qu'une légère décharge au contact, mais ne peut être franchi par aucun moyen ordinaire.
+- **Pavé** : Commande le champ de force entre **[T7](#t7-salle-des-lumieres)** et **[T8](#t8-salle-de-preparation)**. Il n'existe aucun autre moyen de le désactiver, hormis débrancher le panneau de commande.
 - **Panneau** : Un cadran sur le panneau commande les appliques lumineuses de chaque salle.
   - S'il est tourné au maximum de luminosité, les ampoules en forme de losange **de toutes les salles** explosent au bout d'**un cycle de donjon** (d4 dégâts de FOR à toute personne à proximité). Trois gazouillis immédiats de chaque applique sont le seul avertissement. Tous les **Surarus** à proximité se rendent directement en T7 immédiatement après.
   - Il peut être retiré, mais toutes les appliques murales ainsi que le **champ de force** seront définitivement désactivés. Le panneau aurait une grande valeur pour un Aurifex ou d'autres professions similaires (500 po).
@@ -79,9 +79,9 @@ Cette salle **sent** l'ozone. À la sortie est, un petit **pavé** est installé
 
 ## T8. Salle de préparation
 
-Cette salle **sent** légèrement l'ozone. Elle est complètement nue, à l'exception d'une grille dans le sol et d'une énorme **buse** au plafond. La disposition de la salle offre une vue dégagée sur **[T7](#t7-salle-des-lumières)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
+Cette salle **sent** légèrement l'ozone. Elle est complètement nue, à l'exception d'une grille dans le sol et d'une énorme **buse** au plafond. La disposition de la salle offre une vue dégagée sur **[T7](#t7-salle-des-lumieres)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
 
-- **Odeur** : Il y a un champ de force invisible dans le couloir entre **[T7](#t7-salle-des-lumières)** et **[T8](#t8-salle-de-préparation)**. Il ne provoque qu'une légère décharge au contact, mais ne peut être franchi par aucun moyen ordinaire. Il ne peut être désactivé que depuis **T7**.
+- **Odeur** : Il y a un champ de force invisible dans le couloir entre **[T7](#t7-salle-des-lumieres)** et **[T8](#t8-salle-de-preparation)**. Il ne provoque qu'une légère décharge au contact, mais ne peut être franchi par aucun moyen ordinaire. Il ne peut être désactivé que depuis **T7**.
 - **Buse** : S'active automatiquement dès qu'un poids est placé sur la grille. Projette un jet massif d'eau surchauffée (3 dégâts de FOR). Un unique gazouillis provenant d'une applique d'angle est le seul avertissement.
 
 ## T9. Chambre de culte
@@ -90,7 +90,7 @@ La salle sent l'abattoir, et des traînées de **sang et de viscères** maculent
 
 - **Carnage** : Les restes de toutes les victimes précédentes de Fasha (à l'exception d'Aldra) sont ici. Il manque le cœur de chaque corps, comme en témoigne une profonde plaie à la poitrine. Selon le jour (voir p. 3), il peut y avoir une victime encore en vie, ligotée et inconsciente.
 - **Surarus** : Ils dorment, mangent et déposent de gros morceaux de chair en tas près de l'**excroissance fongique**. Si l'un d'eux est tué, les autres tenteront de réveiller l'**Imperator** en lacérant le sac.
-- **Excroissance** : Un **Suraru Imperator**. La sortie **Ouest** vers **[T8](#t8-salle-de-préparation)** est entièrement bloquée par l'excroissance.
+- **Excroissance** : Un **Suraru Imperator**. La sortie **Ouest** vers **[T8](#t8-salle-de-preparation)** est entièrement bloquée par l'excroissance.
 
 ### Suraru
 
@@ -124,11 +124,11 @@ Un court couloir relie **[T9](#t9-chambre-de-culte)** à une grande porte métal
 
 ## Vuk
 
-![Vuk](vuk.webp)
+![Vuk](./cas-1/vuk.webp)
 
 Une ancienne Reine, assassinée par les siens lorsque leur civilisation s'est éteinte il y a un millénaire. Maudite et condamnée à hanter la salle même de sa mort, elle compte désormais régner à nouveau sur ces terres. Sous sa forme complète, c'est une Reine-Liche de plus de deux mètres aux traits d'oiseau, arborant une magnifique crête jaune.
 
-- Elle ne peut retrouver sa forme complète qu'après avoir dévoré **trois cœurs** et une fois la porte de **[T10a](#t10a-porte-de-la-salle-dinterrogatoire)** ouverte. Au début de l'aventure, elle a déjà dévoré le cœur d'Aldra ; il ne lui en reste donc que deux. D'ici là, elle est prisonnière de **[T10b](#t10b-salle-dinterrogatoire-intérieur)**. Si le groupe arrive dans les 24 heures suivant sa transformation, elle se sera libérée de sa prison et se trouvera en **[T9](#t9-chambre-de-culte)**.
+- Elle ne peut retrouver sa forme complète qu'après avoir dévoré **trois cœurs** et une fois la porte de **[T10a](#t10a-porte-de-la-salle-dinterrogatoire)** ouverte. Au début de l'aventure, elle a déjà dévoré le cœur d'Aldra ; il ne lui en reste donc que deux. D'ici là, elle est prisonnière de **[T10b](#t10b-salle-dinterrogatoire-interieur)**. Si le groupe arrive dans les 24 heures suivant sa transformation, elle se sera libérée de sa prison et se trouvera en **[T9](#t9-chambre-de-culte)**.
 - Immunisée contre les attaques ordinaires, elle ne peut être détruite qu'en immergeant ses restes dans l'eau ou en détruisant le prisme mémoriel qui la lie à ce monde. Si elle **renaît**, seule la seconde solution sera efficace.
 - **Étreinte suffocante** : Sous forme de Fantôme de cendres, elle enveloppe entièrement sa cible, contrôlant son corps comme une marionnette pendant une action, puis laisse retomber son corps paralysé au sol (d4 dégâts de FOR). La cible meurt asphyxiée si la cendre n'est pas expulsée d'une manière ou d'une autre (jet de sauvegarde de FOR).
 

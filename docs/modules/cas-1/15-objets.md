@@ -1,4 +1,4 @@
-## The Eye of Vuk
+## L'Œil de Vuk
 
 Un lourd médaillon de fer suspendu à une fine chaîne d'argent. Aucun Suraru n'attaquera jamais quelqu'un qui porte cette amulette.
 
@@ -7,22 +7,22 @@ Un lourd médaillon de fer suspendu à une fine chaîne d'argent. Aucun Suraru n
 - Une fois par mois, le porteur peut récupérer entièrement sa FOR en muant.
 - Les effets se dissipent si l'amulette est retirée pendant plus de quelques jours.
 
-## Fletcher's Ire
+## Ire de l'Archer
 
 Une lourde barre de tungstène, gravée de symboles. Lorsqu'on la porte sur soi, toute attaque à distance tirée sur une cible située à moins de dix mètres de la barre est affaiblie. Encombrant, trois charges.
 
 - **Recharge** : Plonger la barre dans un four à plomb en fusion, puis la laisser refroidir.
 
-## Echo Spark
+## Étincelle d'Écho
 
-Une Relique qui ne s'active que lorsque quelqu'un meurt en sa présence, le ramenant dans le temps environ 30 secondes avant sa mort. Il ne conserve aucun souvenir de sa mort mais est par ailleurs inchangé. Une charge.
+Une relique qui ne s'active que lorsque quelqu'un meurt en sa présence, le ramenant dans le temps environ 30 secondes avant sa mort. Il ne conserve aucun souvenir de sa mort mais est par ailleurs inchangé. Une charge.
 
 - **Recharge** : L'écraser sous le poids d'un éléphant.
 
-## Moon Cloth
+## Étoffe de Lune
 
-Très chaud et très résistant aux intempéries. Tenu au clair de lune, il peut être tissé en n'importe quelle forme, grandissant d'une trentaine de centimètres par heure. Insignifiant.
+Très chaud et très résistant aux intempéries. Tenu au clair de lune, il peut être tissé en n'importe quelle forme, grandissant d'une trentaine de centimètres par heure. Petit objet.
 
-## Dague courbe (d6)
+## Dague courbée (d6)
 
 Utilisée par les surveillants pour contrôler leurs « animaux de compagnie » indisciplinés. Utilisée contre un **Suraru Imperator**, ses dégâts sont renforcés. Sert de clé pour ouvrir la porte de **T10a**.

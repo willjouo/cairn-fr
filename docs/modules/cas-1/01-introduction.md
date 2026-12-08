@@ -23,7 +23,7 @@ Il y a deux semaines, **Aldra**, le boucher bien-aimé d'Isthmus Town, a soudain
 
 ## Accroches
 
-- Les [Tideborn](./16_lore.md#Tideborn) ont accepté de verser au groupe la somme de 750 po pour découvrir ce qu'il est advenu d'Aldra. Une prime de 250 po sera versée si le corps de l'homme est retrouvé et rendu à un acolyte Tideborn afin qu'il reçoive une sépulture convenable. Les personnages doivent rencontrer Flavia à la boucherie d'Isthmus Town avant de commencer leurs recherches.
+- Les [Immergés](./16-lore.md#immerges) ont accepté de verser au groupe la somme de 750 po pour découvrir ce qu'il est advenu d'Aldra. Une prime de 250 po sera versée si le corps de l'homme est retrouvé et rendu à un acolyte Tideborn afin qu'il reçoive une sépulture convenable. Les personnages doivent rencontrer Flavia à la boucherie d'Isthmus Town avant de commencer leurs recherches.
 - Les Cities offrent 200 po par personne à quiconque aidera à retrouver Jandy, un collecteur de dîme qui aurait dû revenir il y a plusieurs jours avec la dernière dîme. Le groupe ne sera récompensé que si la dîme est restituée intacte et complète. Les personnages doivent rencontrer le Reeve Trellis au Stuffed Inn avant de commencer leurs recherches.
 
 ## Que se passe-t-il vraiment ?
@@ -42,7 +42,7 @@ Un jour, alors qu'il se promenait près de **Bone Sump**, Fasha entendit une voi
 
 Il y a deux semaines, les activités nocturnes de Fasha et du Reeve ont attiré l'attention du boucher du village, **Aldra**. Il a suivi les deux hommes jusqu'à Dunston, espérant les prendre sur le fait. Mais Fasha était sur ses gardes : il a tendu une embuscade au boucher et l'a traîné jusqu'au **[Temple des Lézards Fongiques](./13-temple-des-lezards-fongiques.md)**. Là, son cœur lui a été arraché de la poitrine et dévoré par Vuk. Et bien que le Reeve Trellis sache que Fasha est responsable de ce qui est arrivé à Aldra, la peur et l'égoïsme le rendent complice.
 
-Des semaines ont passé depuis la disparition d'Aldra. Pendant ce temps, Vuk exige chaque jour davantage de sacrifices pour hâter sa renaissance. Un soir sur deux, Fasha enlève une victime et l'emmène au **Temple of the Fungal Lizards**, où son cœur encore battant sera dévoré par Vuk le lendemain matin.
+Des semaines ont passé depuis la disparition d'Aldra. Pendant ce temps, Vuk exige chaque jour davantage de sacrifices pour hâter sa renaissance. Un soir sur deux, Fasha enlève une victime et l'emmène au **Temple des Lézards Fongiques**, où son cœur encore battant sera dévoré par Vuk le lendemain matin.
 
 ## L'homme englouti
 
@@ -56,9 +56,9 @@ La nuit suivante, **Drum**, un adolescent du coin, a vu la terre engloutir un ho
 
 ### Maintenant
 
-Quelques jours plus tard, **Annafranax**, la Sorcière-Grenouille de la Stone Forest, est venue à Deadmill pour récupérer un appareil à boucle temporelle appelé l'[Echo Spark](#echo-spark), coincé sous la meule.
+Quelques jours plus tard, **Annafranax**, la Sorcière-Grenouille de la Stone Forest, est venue à Deadmill pour récupérer un appareil à boucle temporelle appelé l'[Étincelle d'Écho](./15-objets.md#etincelle-decho), coincé sous la meule.
 
-Comprenant le potentiel d'une boucle de mort, Annafranax a caché une **Wisp Lamp** [à proximité](#2-la-roue-à-aubes), se servant des souffrances infinies de Jandy pour accroître la puissance de la créature qui y est emprisonnée. À la prochaine pleine lune, elle reviendra à Deadmill pour jeter la Wisp Lamp dans les sables mouvants. L'énergie ainsi libérée ouvrira un Portail vers [les Racines](./16-lore.md#the-roots).
+Comprenant le potentiel d'une boucle de mort, Annafranax a caché une **Lanterne à Feu Follet** [à proximité](./09-moulin-mort.md#2-la-roue-a-aubes), se servant des souffrances infinies de Jandy pour accroître la puissance de la créature qui y est emprisonnée. À la prochaine pleine lune, elle reviendra à Deadmill pour jeter la Wisp Lamp dans les sables mouvants. L'énergie ainsi libérée ouvrira un Portail vers [les Racines](./16-lore.md#les-racines).
 
 ## Calendrier des victimes
 
