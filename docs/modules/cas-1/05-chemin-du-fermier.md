@@ -1,0 +1,1 @@
+Un sentier sec et très fréquenté qui s'étend vers le Sud depuis Isthmus Town, traverse les **Humpbacks** et mène aux **Cities** au-delà. De petites fermes et des exploitations indépendantes sont éparpillées le long du chemin. Un petit sentier bifurque vers **Dunston** et l'**East Lake Pass**.

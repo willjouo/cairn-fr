@@ -1,0 +1,1 @@
+Un chemin longeant le lac, envahi d'arbustes et d'herbes humides. Il serpente le long de l'**East Lake** et à travers les **Downs**, puis vers l'Ouest en direction de l'**Old Mill Road**.

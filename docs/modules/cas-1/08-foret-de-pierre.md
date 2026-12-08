@@ -1,0 +1,10 @@
+Une forêt sans fin qui s'étend loin vers le nord, et dont l'immensité n'est arrêtée que par la **Marble Sea**. Pendant des siècles, le bois de cette forêt a répondu aux besoins des Cities, jusqu'à ce que l'attrait des gemmes et du minerai attire leur appétit insatiable vers le Sud. Un petit ruisseau s'écoule depuis la lisière du bois, au Nord-Est de l'East Lake, avant de se terminer à **Bone Sump**. Entrer dans la Stone Forest après la tombée de la nuit, faire beaucoup de bruit ou quitter le sentier déclenche un jet sur la table des Événements en milieu sauvage (voir Player's Guide p. 78). Cette région sera explorée plus en détail dans les prochaines aventures de cette série.
+
+Le Night Cat est un prédateur arboricole courant dans la Stone Forest : un marsupial nocturne qui chasse en meute. Le seul avertissement avant leur attaque est un **tic-tic-tic** provenant des branches au-dessus, tandis qu'ils coordonnent leur assaut, s'en prenant à celui qui ferme la marche. La cible doit réussir un jet de sauvegarde de DEX ou subir des dégâts directement en FOR. Malgré leur nom, les Night Cats attaquent aussi en plein jour.
+
+## Night Cat
+
+6 PV, 9 FOR, 14 DEX, 5 VOL, griffes (d6+d6)
+
+- Marsupiaux nocturnes intelligents qui vivent dans les forêts et les marais. Chassent en meute.
+- **Dégâts critiques** : Le Night Cat commence à dévorer sa cible (d4 dégâts de FOR) alors qu'elle est encore vivante.
