@@ -120,7 +120,7 @@ Un court couloir relie **[T9](#t9-chambre-de-culte)** à une grande porte métal
 
 - **Viscères** : Les cœurs des victimes de Vuk. Ils appartiennent aux victimes de Fasha. Voir [Vuk](#vuk) pour déterminer combien il y en a ici. (Il devrait y en avoir au moins un.) Ils ont été lâchés par le tiroir de **[T10a](#t10a-porte-de-la-salle-dinterrogatoire)**. Si le tiroir à l'extérieur de la salle est ouvert, celui-ci se ferme.
 - **Bloc** : Une petite fissure est visible sur un côté. On peut facilement le briser à cet endroit après quelques minutes de coups. À l'intérieur se trouve un grand **prisme mémoriel** bleu (_encombrant_, valant 1 000 po).
-- **Nuage** : **Vuk**, devenue un **fantôme de cendres**. Ramenée à la non-vie par l'exposition de sa chair en décomposition au **prisme mémoriel**. Elle ne peut pas quitter la salle avant d'avoir dévoré **trois cœurs humains**.
+- **Nuage** : **Vuk**, devenue un **Fantôme de cendres**. Ramenée à la non-vie par l'exposition de sa chair en décomposition au **prisme mémoriel**. Elle ne peut pas quitter la salle avant d'avoir dévoré **trois cœurs humains**.
 
 ## Vuk
 
