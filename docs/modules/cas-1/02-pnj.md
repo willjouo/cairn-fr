@@ -13,7 +13,7 @@ Un fermier de Dunston, autrefois faible et malpoli, qui se délecte désormais d
 
 14 FOR, 13 DEX, 5 VOL, poings (d8+d8), couteau-serpette (d6)
 
-- Si nécessaire, il fuira vers les **marais de la Tour Blanche**, en espérant que ses poursuivants déclenchent les pièges qu'il y a posés.
+- Si nécessaire, il fuira vers les **Marais de la Tour Blanche**, en espérant que ses poursuivants déclenchent les pièges qu'il y a posés.
 - S'il en a l'occasion, il traînera tout adversaire vaincu jusqu'au [Temple des Lézards Fongiques](./13-temple-des-lezards-fongiques.md) pour qu'il y soit sacrifié.
 
 ## Aldra
