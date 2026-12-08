@@ -12,7 +12,7 @@ Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des riv
 
 Un consortium de marchands, d'érudits et de puissants. L'Ordre s'appuie sur sa fortune considérable et sur un vaste réseau d'espions pour parvenir à ses fins. Il se consacre principalement à la découverte, l'identification et la régulation des Reliques. Ces dernières années, il s'est intéressé aux Racines, qu'il considère comme l'origine de la plupart des Reliques, et il paie grassement toute information concernant les Portails.
 
-## Auberge du Ventre Repu
+## L'Auberge du Ventre Repu
 
 La seule taverne d'Isthmus, et le seul endroit où les voyageurs peuvent se reposer en sécurité. Une nuit en chambre commune coûte 10 po, soupe à l'oignon et bière légère comprises. Les écuries attenantes offrent un hébergement sommaire pour 5 po la nuit. L'auberge appartient au bourgmestre Trellis, mais l'essentiel du vrai travail est assuré par Drum et un cuisinier du village.
 
