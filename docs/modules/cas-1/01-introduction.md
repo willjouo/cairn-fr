@@ -1,6 +1,6 @@
 ## Introduction
 
-_Trouble aux Lacs-Jumeaux_ est la première d'une série d'aventures indépendantes pour le jeu d'aventure Cairn 2e. L'aventure s'articule autour de deux mystères centraux que le groupe devra résoudre. Elle comprend divers PNJ et antagonistes, ainsi que plusieurs lieux à explorer. Cette aventure convient aussi bien aux joueurs débutants qu'aux vétérans, et fonctionne particulièrement bien avec des personnages qui cherchent encore leur place dans un monde sauvage et potentiellement dangereux. Bien que la région et ses habitants fassent partie de l'univers plus vaste de **Vald**, ils peuvent facilement être intégrés à n'importe quel univers de low fantasy de votre choix.
+_Problèmes aux Lacs-Jumeaux_ est la première d'une série d'aventures indépendantes pour le jeu d'aventure Cairn 2e. L'aventure s'articule autour de deux mystères centraux que le groupe devra résoudre. Elle comprend divers PNJ et antagonistes, ainsi que plusieurs lieux à explorer. Cette aventure convient aussi bien aux joueurs débutants qu'aux vétérans, et fonctionne particulièrement bien avec des personnages qui cherchent encore leur place dans un monde sauvage et potentiellement dangereux. Bien que la région et ses habitants fassent partie de l'univers plus vaste de **Vald**, ils peuvent facilement être intégrés à n'importe quel univers de low fantasy de votre choix.
 
 **Série d'Aventures de Cairn 1**
 Un module d'aventure pour Cairn 2e par Yochai Gal
@@ -34,7 +34,7 @@ Ce qui ressemble au premier abord à une série d'événements liés n'est en r�
 
 La majeure partie de sa vie, Fasha a été un fermier timoré et égoïste qui gagnait chichement sa vie à **Dunston**. Depuis un certain temps, il était le bras droit du bourgmestre Trellis, l'aidant régulièrement à détourner une partie de la dîme due aux Cités et à cacher une part des marchandises dans la **maison abandonnée** de **Dunston**, au cœur de la nuit.
 
-Un jour, alors qu'il se promenait près du **Puisard aux Os**, Fasha entendit une voix de femme l'appeler depuis le fond des eaux. Se présentant sous le nom de Vuk, la voix le supplia de la libérer. Fasha accepta, et reçut en échange l'**Œil du Vuk**.
+Un jour, alors qu'il se promenait près du **Puisard aux Os**, Fasha entendit une voix de femme l'appeler depuis le fond des eaux. Se présentant sous le nom de Vuk, la voix le supplia de la libérer. Fasha accepta, et reçut en échange l'**Œil de Vuk**.
 
 ### Maintenant
 
@@ -62,19 +62,19 @@ Comprenant le potentiel d'une boucle de mort, Annafranax a caché une **Lanterne
 
 Chaque jour, lancez 1d8 pour déterminer quelle victime est choisie.
 
-**Jour 1 :** Personne.
-**Jour 2 :** Lancez sur la table des victimes.
-**Jour 3 :** Personne.
-**Jour 4 :** Lancez sur la table des victimes.
-**Jour 5 :** Vuk s'éveille au coucher du soleil.
+- **Jour 1 :** Personne.
+- **Jour 2 :** Lancez sur la table des victimes.
+- **Jour 3 :** Personne.
+- **Jour 4 :** Lancez sur la table des victimes.
+- **Jour 5 :** Vuk s'éveille au coucher du soleil.
 
-| d8  | Victimes                  |
-| --- | ------------------------- |
-| 1   | Corsetta (une tisserande) |
-| 2   | Giva                      |
-| 3   | Franz (un chandelier)     |
-| 4   | Drum                      |
-| 5   | Beju (un veuf)            |
-| 6   | Bourgmestre Trellis       |
-| 7   | Nicolas (un voyageur)     |
-| 8   | Flavia                    |
+| d8  | Victimes                            |
+| --- | ----------------------------------- |
+| 1   | Corsetta (une tisserande)           |
+| 2   | Giva                                |
+| 3   | Franz (un fabriquant de chandelier) |
+| 4   | Drum                                |
+| 5   | Beju (un veuf)                      |
+| 6   | Bourgmestre Trellis                 |
+| 7   | Nicolas (un voyageur)               |
+| 8   | Flavia                              |

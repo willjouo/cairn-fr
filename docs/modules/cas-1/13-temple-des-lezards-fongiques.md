@@ -3,7 +3,7 @@
 ## Informations générales
 
 - **Aucune lumière**. Des appliques munies d'objets en forme de losange saillent des angles de chaque salle (voir **[T7. Salle des lumières](#t7-salle-des-lumieres)**). Elles sont actuellement éteintes.
-- Les murs et les sols sont peints d'un bleu-noir et faits d'un alliage étranger. Ils ne peuvent être ni ébréchés ni brisés par des armes ordinaires, bien que le feu et les poudres explosives aient un certain effet.
+- Les murs et les sols sont peints d'un bleu-noir et faits d'un alliage d'origine inconnue. Ils ne peuvent être ni ébréchés ni brisés par des armes ordinaires, bien que le feu et les poudres explosives aient un certain effet.
 - Deux **Surarus** rôdent dans le temple. Ils apparaissent sur les résultats **Rencontre** et **Environnement** de la table des **Événements de donjon** de Cairn 2e.
 
 ## T1. Antichambre
@@ -18,14 +18,14 @@ De petites alcôves ont été creusées dans les murs **est** et **ouest**, chac
 
 ## T2. Columbarium
 
-Un couloir étroit divise la salle, avec des alcôves aménagées de chaque côté. Côté nord s'empilent des **papiers**, et côté sud des rangées de **poteries** ébréchées. Sur le mur sud-ouest, deux grandes **jointures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre.
+Un couloir étroit divise la salle, avec des alcôves aménagées de chaque côté. Côté nord s'empilent des **papiers**, et côté sud des rangées de **poteries** ébréchées. Sur le mur sud-ouest, deux grandes **rainures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre.
 
 - **Papiers** : Des parchemins flétris et inutilisables et des fragments de coquilles d'œufs sont entassés pêle-mêle.
   - Enfoui sous les débris se trouve un petit tube en cuir écailleux. À l'intérieur est fourré un **Attrape-Eau**.
 - **Poteries** : D'anciennes urnes sont empilées. Il faut au moins deux tours pour toutes les fouiller. (Les personnages peuvent se répartir le travail.)
   - Un pot de la première rangée contient les restes momifiés d'une créature fragile ressemblant à un oiseau. Il n'a de valeur que pour des acheteurs spécialisés (150 po).
   - Au fond se trouve une urne quelconque, solidement fixée à l'alcôve. Dévisser son couvercle ouvre la **trappe vers [T4](#t4-tunnel-de-maintenance)**, mais produit un bruit très fort. (Lancez sur la table des Événements de donjon.)
-- **Jointures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Les jointures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
+- **Rainures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Les rainures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
 
 ### Attrape-Eau
 
@@ -52,30 +52,30 @@ Le mur Est déborde de **gravures** complexes.
 
 - **Gravures** (dans l'ordre, de haut en bas) :
   - Des silhouettes humanoïdes se tiennent sur une tour et désignent un objet qui tombe du ciel. Il ressemble à un énorme scarabée.
-  - De grandes silhouettes ailées, coiffées d'énormes coiffes, sortent en masse d'un trou à l'avant du « scarabée ». Elles sont suivies d'une paire de créatures accroupies ressemblant à des lézards.
-  - Les créatures lézardes mettent en pièces les spectateurs humanoïdes et submergent la tour.
+  - De grandes silhouettes ailées, portant d'énormes coiffes, sortent en masse d'un trou à l'avant du « scarabée ». Elles sont suivies d'une paire de créatures accroupies ressemblant à des lézards.
+  - Les créatures reptiliennes mettent en pièces les spectateurs humanoïdes et submergent la tour.
   - Les silhouettes ailées dominent une foule d'humanoïdes agenouillés, leurs « animaux de compagnie » lézards se tenant à l'écart.
 
 ## T6. Évacuation des déchets
 
-Au centre de cette salle carrée se trouve un **puits** carré, à hauteur de taille. Trois **buses** dépassent du mur sud, sans aucune commande visible. Une **évacuation** munie d'une grille est installée sous chacune. Sur le mur ouest, deux grandes **jointures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre.
+Au centre de cette salle carrée se trouve un **puits** carré, à hauteur de taille. Trois **buses** dépassent du mur sud, sans aucune commande visible. Une **évacuation** munie d'une grille est installée sous chacune. Sur le mur ouest, deux grandes **rainures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre.
 
 - **Puits** : Profond de plusieurs dizaines de mètres. Une source de lumière révèle d'antiques détritus flottant dans l'eau au fond.
 - **Buses** : Des douches automatiques qui projettent de l'eau brûlante dès qu'un poids est placé sur leur évacuation. Un unique gazouillis provenant d'une applique d'angle est le seul avertissement.
 - **Évacuations** : Soulever la grille de l'angle **sud-ouest** actionne une trappe dans le mur **ouest**, ouvrant une **porte secrète** vers **[T4](#t4-tunnel-de-maintenance)**.
-- **Jointures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Comme leurs semblables de **[T2](#t2-columbarium)** et **[T7](#t7-salle-des-lumieres)**, les jointures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
+- **Rainures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Comme leurs semblables de **[T2](#t2-columbarium)** et **[T7](#t7-salle-des-lumieres)**, les rainures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
 
 ## T7. Salle des lumières
 
-Cette salle **sent** l'ozone. À la sortie est, un petit **pavé** est installé dans le mur à hauteur d'épaule. Un **panneau** en forme de losange est encastré dans le mur **Nord**. Sur le mur ouest, deux grandes **jointures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre. La disposition de la salle offre une vue dégagée sur **[T8](#t8-salle-de-preparation)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
+Cette salle **sent** l'ozone. À la sortie est, un petit **pavé** est installé dans le mur à hauteur d'épaule. Un **panneau** en forme de losange est encastré dans le mur **Nord**. Sur le mur ouest, deux grandes **rainures** horizontales sont disposées parallèlement, à quelques dizaines de centimètres l'une de l'autre. La disposition de la salle offre une vue dégagée sur **[T8](#t8-salle-de-preparation)** et sur l'excroissance fongique de **[T9](#t9-chambre-de-culte)**.
 
 - **Odeur** : Il y a un champ de force invisible entre **[T7](#t7-salle-des-lumieres)** et **[T8](#t8-salle-de-preparation)**. Il ne provoque qu'une légère décharge au contact, mais ne peut être franchi par aucun moyen ordinaire.
 - **Pavé** : Commande le champ de force entre **[T7](#t7-salle-des-lumieres)** et **[T8](#t8-salle-de-preparation)**. Il n'existe aucun autre moyen de le désactiver, hormis débrancher le panneau de commande.
 - **Panneau** : Un cadran sur le panneau commande les appliques lumineuses de chaque salle.
   - S'il est tourné au maximum de luminosité, les ampoules en forme de losange **de toutes les salles** explosent au bout d'**un cycle de donjon** (d4 dégâts de FOR à toute personne à proximité). Trois gazouillis immédiats de chaque applique sont le seul avertissement. Tous les **Surarus** à proximité se rendent directement en T7 immédiatement après.
-  - Il peut être retiré, mais toutes les appliques murales ainsi que le **champ de force** seront définitivement désactivés. Le panneau aurait une grande valeur pour un Aurifex ou d'autres professions similaires (500 po).
+  - Il peut être retiré, mais toutes les appliques murales ainsi que le **champ de force** seront définitivement désactivés. Le panneau aurait une grande valeur pour un Aurifex ou d'autres historiques similaires (500 po).
   - Un petit interrupteur situé sous le panneau active une **porte secrète vers [T4](#t4-tunnel-de-maintenance)** dans le mur **Ouest**.
-- **Jointures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Comme leurs semblables de **T2** et **T4**, les jointures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
+- **Rainures** : Une trappe vers **[T4](#t4-tunnel-de-maintenance)**. Comme leurs semblables de **T2** et **T6**, les rainures sont trop étroites pour un pied-de-biche ou une lame, et aucune poignée, aucun bouton ni aucun levier n'est visible.
 
 ## T8. Salle de préparation
 
@@ -88,7 +88,7 @@ Cette salle **sent** légèrement l'ozone. Elle est complètement nue, à l'exce
 
 La salle sent l'abattoir, et des traînées de **sang et de viscères** maculent le sol. Une énorme **chambre fongique** pousse dans l'angle **sud-ouest**. Il y a deux **Surarus** ici.
 
-- **Carnage** : Les restes de toutes les victimes précédentes de Fasha (à l'exception d'Aldra) sont ici. Il manque le cœur de chaque corps, comme en témoigne une profonde plaie à la poitrine. Selon le jour (voir p. 3), il peut y avoir une victime encore en vie, ligotée et inconsciente.
+- **Carnage** : Les restes de toutes les victimes précédentes de Fasha (à l'exception d'Aldra) sont ici. Il manque le cœur de chaque corps, comme en témoigne une profonde plaie à la poitrine. Selon le jour (voir le [Calendrier](./01-introduction.md#calendrier-des-victimes)), il peut y avoir une victime encore en vie, ligotée et inconsciente.
 - **Surarus** : Ils dorment, mangent et déposent de gros morceaux de chair en tas près de l'**excroissance fongique**. Si l'un d'eux est tué, les autres tenteront de réveiller l'**Impérateur** en lacérant le sac.
 - **Excroissance** : Un **Impérateur Suraru**. La sortie **Ouest** vers **[T8](#t8-salle-de-preparation)** est entièrement bloquée par l'excroissance.
 

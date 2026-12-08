@@ -9,7 +9,7 @@ Un lourd médaillon de fer suspendu à une fine chaîne d'argent. Aucun Suraru n
 
 ## Ire de l'Archer
 
-Une lourde barre de tungstène, gravée de symboles. Lorsqu'on la porte sur soi, toute attaque à distance tirée sur une cible située à moins de dix mètres de la barre est affaiblie. Encombrant, trois charges.
+Une lourde barre de tungstène, gravée de symboles. Lorsqu'on la porte sur soi, toute attaque à distance tirée sur une cible située à moins de dix mètres de la barre est affaiblie. Encombrante, trois charges.
 
 - **Recharge** : Plonger la barre dans un four à plomb en fusion, puis la laisser refroidir.
 
@@ -21,8 +21,8 @@ Une relique qui ne s'active que lorsque quelqu'un meurt en sa présence, le rame
 
 ## Étoffe de Lune
 
-Très chaude et très résistante aux intempéries. Tenu au clair de lune, elle peut être tissée en n'importe quelle forme, grandissant d'une trentaine de centimètres par heure. Petit objet.
+Très chaude et très résistante aux intempéries. Tenue au clair de lune, elle peut être tissée en n'importe quelle forme, grandissant d'une trentaine de centimètres par heure. Petit objet.
 
 ## Dague courbée (d6)
 
-Utilisée par les surveillants pour contrôler leurs « animaux de compagnie » indisciplinés. Utilisée contre un **Impérateur Suraru**, ses dégâts sont renforcés. Sert de clé pour ouvrir la porte de **T10a**.
+Utilisée par les surveillants pour contrôler leurs « animaux de compagnie » indisciplinés. Ses dégâts sont _Renforcés_ quand elle est utilisée contre un **Impérateur Suraru**. Sert de clé pour ouvrir la porte de **T10a**.

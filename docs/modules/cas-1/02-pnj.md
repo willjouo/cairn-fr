@@ -57,7 +57,7 @@ Un adolescent sarcastique et dégingandé. Giva est sa grand-tante. Travaille l'
 
 ## Annafranax
 
-Une demi-sorcière âgée, qui a élu domicile au plus profond de la Forêt-de-Pierre. Elle compte sur l'illusion et l'intelligence pour survivre et se moque éperdument de la morale ordinaire. Elle s'intéresse à l'exploration des [Racines](./16-lore.md#les-racines), principalement pour y trouver de nouveaux remèdes et une magie perdue. Elle se nourrit surtout de champignons, ainsi que de l'occasionnel voyageur malpoli.
+Une demi-sorcière âgée, qui a élu domicile au plus profond de la Forêt-de-Pierre. Elle compte sur l'illusion et l'intelligence pour survivre et se moque éperdument de la morale ordinaire. Elle s'intéresse à l'exploration des [Racines](./16-lore.md#les-racines), principalement pour y trouver de nouveaux remèdes et une magie perdue. Elle se nourrit surtout de champignons, ainsi que d'occasionnels voyageurs malpolis.
 
 9 PV, 11 FOR, 14 DEX, 17 VOL
 

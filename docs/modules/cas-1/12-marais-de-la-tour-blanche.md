@@ -12,7 +12,7 @@ Cachée sous un tapis de feuilles et de débris se trouve une petite fosse, dont
 
 ## 3. Rondin piégé
 
-Un petit rondin enjambe un petit ruisseau, offrant un passage facile. Lorsqu'un poids est appliqué en son centre, le rondin pivote et précipite bruyamment la victime dans le ruisseau en contrebas, qui grouille de **Mousse-épines**.
+Un mince rondin enjambe un petit ruisseau, offrant un passage facile. Lorsqu'un poids est appliqué en son centre, le rondin pivote et précipite bruyamment la victime dans le ruisseau en contrebas, qui grouille de **mousses-épines**.
 
 - **Mousse-épine** : Contient une toxine engourdissante. Au contact de la peau, la victime devient privée et ses attaques sont affaiblies pendant 1d4-1 heures.
 

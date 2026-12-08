@@ -1,4 +1,4 @@
-Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce aux profits de la pêche dans le **Lac Ouest**. Moins d'une trentaine de familles y résident. Le marché du village se tient chaque jour de 8 h à 14 h et propose un choix correct de marchandises et de provisions, dont tous les objets à moins de 10 po. (Voir [Marché](/second-edition/players-guide/marketplace/) dans le Guide du Joueur de la 2e.) Parmi les spécialités culinaires locales figurent le cabillaud frit, les cuisses de grenouilles rôties et la tarte chaude aux baies de ragoût. Le matériel de pêche (15 po), les chaussures de tourbière (10 po la paire) et les vêtements imperméables (15 po) sont des articles très demandés.
+Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce aux profits de la pêche dans le **Lac Ouest**. Moins d'une trentaine de familles y résident. Le marché du village se tient chaque jour de 8 h à 14 h et propose un choix correct de marchandises et de provisions, dont tous les objets à moins de 10 po. (Voir [Marché](/second-edition/players-guide/marketplace/) dans le Guide du Joueur de la 2e.) Parmi les spécialités culinaires locales figurent le cabillaud frit, les cuisses de grenouilles rôties et la tarte aux fraises chaude. Le matériel de pêche (15 po), les chaussures de tourbière (10 po la paire) et les vêtements imperméables (15 po) sont des articles très demandés.
 
 ![Carte Isthmus](./cas-1/04-isthmus.webp)
 
@@ -10,7 +10,7 @@ Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des riv
 
 ### L'Ordre des Neuf
 
-Un consortium de marchands, d'érudits et de puissants, l'Ordre s'appuie sur sa fortune considérable et sur un vaste réseau d'espions pour parvenir à ses fins. Il se consacre principalement à la découverte, l'identification et la régulation des Reliques. Ces dernières années, il s'est intéressé aux Racines, qu'il considère comme l'origine de la plupart des Reliques, et il paie grassement toute information concernant les Portails.
+Un consortium de marchands, d'érudits et de puissants. L'Ordre s'appuie sur sa fortune considérable et sur un vaste réseau d'espions pour parvenir à ses fins. Il se consacre principalement à la découverte, l'identification et la régulation des Reliques. Ces dernières années, il s'est intéressé aux Racines, qu'il considère comme l'origine de la plupart des Reliques, et il paie grassement toute information concernant les Portails.
 
 ## Auberge du Ventre Repu
 
