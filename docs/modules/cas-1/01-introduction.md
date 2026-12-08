@@ -26,7 +26,7 @@ Il y a deux semaines, **Aldra**, le boucher bien-aimé d'Isthmus, a soudainement
 
 ## Que se passe-t-il vraiment ?
 
-Ce qui ressemble au premier abord à une série d'événements liés n'est en réalité qu'une _simple coïncidence_. Le sort d'Aldra et celui de l'homme du Moulin-Mort n'ont en fait absolument rien à voir. Bien que _Le retour de Vuk_ et _L'homme englouti_ partagent certains personnages et lieux, les événements qui les ont précédés sont totalement indépendants.
+Ce qui ressemble au premier abord à une série d'événements liés n'est en réalité qu'une _simple coïncidence_. Le sort d'Aldra et celui de l'homme de Moulin-Mort n'ont en fait absolument rien à voir. Bien que _Le retour de Vuk_ et _L'homme englouti_ partagent certains personnages et lieux, les événements qui les ont précédés sont totalement indépendants.
 
 ## Le retour de Vuk
 
@@ -50,13 +50,13 @@ Des semaines ont passé depuis la disparition d'Aldra. Pendant ce temps, Vuk exi
 
 Ignorant le danger, Jandy est tombé dans les sables mouvants et y est mort. Mais du fait de sa proximité avec l'**Étincelle d'Écho**, il a été ramené à la vie, sans aucun souvenir de sa mort. Il s'est alors de nouveau avancé dans les sables mouvants, perpétuant une boucle de mort sans fin.
 
-La nuit suivante, **Drum**, un adolescent du coin, a vu la terre engloutir un homme tout entier au Moulin-Mort. La pleine lune n'étant plus qu'à deux jours, les rumeurs selon lesquelles quelque chose de néfaste se trame se répandent comme une traînée de poudre.
+La nuit suivante, **Drum**, un adolescent du coin, a vu la terre engloutir un homme tout entier à Moulin-Mort. La pleine lune n'étant plus qu'à deux jours, les rumeurs selon lesquelles quelque chose de néfaste se trame se répandent comme une traînée de poudre.
 
 ### Maintenant
 
-Quelques jours plus tard, **Annafranax**, la Sorcière-Grenouille de la Forêt-de-Pierre, est venue au Moulin-Mort pour récupérer un appareil à boucle temporelle appelé l'[Étincelle d'Écho](./15-objets.md#etincelle-decho), coincé sous la meule.
+Quelques jours plus tard, **Annafranax**, la Sorcière-Grenouille de la Forêt-de-Pierre, est venue à Moulin-Mort pour récupérer un appareil à boucle temporelle appelé l'[Étincelle d'Écho](./15-objets.md#etincelle-decho), coincé sous la meule.
 
-Comprenant le potentiel d'une boucle de mort, Annafranax a caché une **Lanterne à Feu Follet** [à proximité](./09-moulin-mort.md#2-la-roue-a-aubes), se servant des souffrances infinies de Jandy pour accroître la puissance de la créature qui y est emprisonnée. À la prochaine pleine lune, elle reviendra au Moulin-Mort pour jeter la Lanterne à Feu Follet dans les sables mouvants. L'énergie ainsi libérée ouvrira un Portail vers [les Racines](./16-lore.md#les-racines).
+Comprenant le potentiel d'une boucle de mort, Annafranax a caché une **Lanterne à Feu Follet** [à proximité](./09-moulin-mort.md#2-la-roue-a-aubes), se servant des souffrances infinies de Jandy pour accroître la puissance de la créature qui y est emprisonnée. À la prochaine pleine lune, elle reviendra à Moulin-Mort pour jeter la Lanterne à Feu Follet dans les sables mouvants. L'énergie ainsi libérée ouvrira un Portail vers [les Racines](./16-lore.md#les-racines).
 
 ## Calendrier des victimes
 

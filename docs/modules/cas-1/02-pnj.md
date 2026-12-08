@@ -35,7 +35,7 @@ Un boucher costaud et apprécié, fervent Immergé et mari de Flavia. Ensemble, 
 
 Un Scribe d'âge mûr, à l'allure négligée, et collecteur de dîme pour les Cités. Il se rendait régulièrement à Isthmus pour collecter la dîme auprès du bourgmestre Trellis. Il voyage librement avec son cheval et sa charrette, car aucun bandit n'oserait s'en prendre à quelqu'un portant la livrée des Cités.
 
-- Il loue toujours la même chambre à l'Auberge du Ventre Repu, mais devait partir le jour même de sa visite au Moulin-Mort. Son cheval et sa charrette sont pourtant toujours aux écuries du village.
+- Il loue toujours la même chambre à l'Auberge du Ventre Repu, mais devait partir le jour même de sa visite à Moulin-Mort. Son cheval et sa charrette sont pourtant toujours aux écuries du village.
 - Ami de Giva, qu'il a interrogée pour un ouvrage sur le passé de la région.
 - S'il est sauvé, il dira que ses derniers souvenirs sont d'être entré dans le bâtiment par l'entrée Ouest. Remarquant les belles pales du moulin par la fenêtre Est, il est sorti par la porte Sud pour aller voir de plus près. Sans remarquer les sables mouvants, il y est tombé, est mort, puis est revenu à la vie à l'intérieur du moulin.
 - Conserve un registre des dîmes dans sa sacoche.
@@ -52,7 +52,7 @@ Un adolescent sarcastique et dégingandé. Giva est sa grand-tante. Travaille l'
 
 - Il pense que son seul moyen de quitter Isthmus est d'économiser autant d'or que possible. Il trouve que le bourgmestre Trellis est un imposteur.
 - Si on l'interroge sur Jandy, il fera remarquer que le cheval et la charrette de l'homme sont toujours aux écuries.
-- Il a été témoin de quelque chose d'étrange au Moulin-Mort et est prêt à en parler, moyennant finance (15 po).
+- Il a été témoin de quelque chose d'étrange à Moulin-Mort et est prêt à en parler, moyennant finance (15 po).
   - Il racontera aux PJ qu'il y a quelques nuits, il a participé à un jeu où les adolescents du coin rivalisent pour savoir qui restera le plus longtemps sur la Route du Vieux Moulin, dos tourné à l'entrée Ouest du moulin. Il a été le dernier à tenir, n'abandonnant que lorsqu'il a entendu un « pop » derrière lui. Il s'est retourné et a vu un homme sortir par l'entrée Sud du moulin, juste avant d'être englouti par le sol devant lui. L'homme lui semblait vaguement familier, et n'était certainement pas du coin.
 
 ## Annafranax
@@ -62,7 +62,7 @@ Une demi-sorcière âgée, qui a élu domicile au plus profond de la Forêt-de-P
 9 PV, 11 FOR, 14 DEX, 17 VOL
 
 - Elle peut changer d'apparence selon son public et ses intentions. Elle est parfois une jeune femme aux longs cheveux auburn, et parfois une créature trapue à l'allure presque batracienne.
-- Elle revient au Moulin-Mort deux jours après le début de l'aventure, dans la soirée. Bien qu'elle soit un être immensément puissant, elle est aussi très âgée et cherchera autant que possible à éviter le combat.
+- Elle revient à Moulin-Mort deux jours après le début de l'aventure, dans la soirée. Bien qu'elle soit un être immensément puissant, elle est aussi très âgée et cherchera autant que possible à éviter le combat.
 - Elle connaît presque parfaitement la forêt et son histoire, et peut proposer au groupe des remèdes à presque tous les maux. Elle tient toujours parole.
 - Elle porte quatre des [Livres de sorts](/second-edition/wardens-guide/spellbooks/) suivants : _Animate Object, Arcane Eye, Auditory Illusion, Beast Form, Befuddle, Haste, Pacify, Push/Pull, Read Mind, Thicket, True Sight, Visual Illusion._
 - Si elle est tuée, tous les oiseaux de la Forêt-de-Pierre attaqueront son meurtrier jusqu'à ce qu'il meure ou qu'il ait fui la forêt.
