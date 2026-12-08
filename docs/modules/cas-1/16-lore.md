@@ -4,4 +4,4 @@ Des cavités labyrinthiques s'étendant sur des distances incommensurables, prof
 
 ## Immergés
 
-Une secte religieuse qui vénère Rivulus, dieu des Rivières et des Lacs. Même ceux qui n'en font pas partie connaissent la cérémonie d'initiation du groupe, une noyade rituelle qui tue parfois les participants. Les survivants sont surnommés « Immergés » et adoptent un nouveau nom lié à l'eau (Carpe, Roseau, Tresse, etc.). Seul le clergé est tenu de participer au rituel, et ces dernières années, la secte a gagné de nombreux adeptes parmi les gens de la campagne, surtout dans les villages proches d'étendues d'eau.
+Une secte religieuse qui vénère Rivulus, un dieu mineur des rivières et des lacs. Même ceux qui n'en font pas partie connaissent la cérémonie d'initiation du groupe, une noyade rituelle qui tue parfois les participants. Les survivants sont surnommés « Immergés » et adoptent un nouveau nom lié à l'eau (Carpe, Roseau, Tresse, etc.). Seul le clergé est tenu de participer au rituel, et ces dernières années, la secte a gagné de nombreux adeptes parmi les gens de la campagne, surtout dans les villages proches d'étendues d'eau.
