@@ -54,7 +54,7 @@ Un bâtiment rustique à un étage, attenant à l'Auberge du Ventre Repu. Un pou
 
 Le sol est jonché de copeaux de bois et de plumes. Un grand **billot** ensanglanté divise l'espace. Dans l'angle sud-ouest, un escalier mène à l'étage. **Flavia** est ici toute la journée.
 
-**Billot** : Un compartiment secret (actionné par un loquet situé en dessous) contient la recette du jour (1d20 x l'heure de la journée). L'argent est retiré chaque soir et enfermé dans le bureau à l'étage.
+**Billot** : Un compartiment secret (actionné par un loquet situé en dessous) contient la recette du jour (1d20 × l'heure de la journée). L'argent est retiré chaque soir et enfermé dans le bureau à l'étage.
 
 ### Étage
 
