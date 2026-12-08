@@ -1,4 +1,4 @@
-Un petit bois, à l'Est des Downs. Il doit son nom à sa tour blanche en ruine, noyée dans les brumes de la tourbière voisine. On y entre par l'**East Lake Pass**, à l'embranchement vers l'**Old Mill Road**.
+Un petit bois, à l'Est des Bas-Fonds. Il doit son nom à sa tour blanche en ruine, noyée dans les brumes de la tourbière voisine. On y entre par le **Chemin du Lac Est**, à l'embranchement vers la **Route du Vieux Moulin**.
 
 ![Carte](./cas-1/12-white-tower-fens.webp)
 

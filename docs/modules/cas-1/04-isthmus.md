@@ -1,12 +1,12 @@
-Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce aux profits de la pêche dans le **West Lake**. Moins d'une trentaine de familles y résident. Le marché du village se tient chaque jour de 8 h à 14 h et propose un choix correct de marchandises et de provisions, dont tous les objets à moins de 10 po. (Voir [Marketplace](/second-edition/players-guide/marketplace/) dans le Player's Guide de la 2e.) Parmi les spécialités culinaires locales figurent le cabillaud frit, les cuisses de grenouilles rôties et la tarte chaude aux baies de ragoût. Le matériel de pêche (15 po), les chaussures de tourbière (10 po la paire) et les vêtements imperméables (15 po) sont des articles très demandés.
+Une ancienne ville forestière, qui survit aujourd'hui tant bien que mal grâce aux profits de la pêche dans le **Lac Ouest**. Moins d'une trentaine de familles y résident. Le marché du village se tient chaque jour de 8 h à 14 h et propose un choix correct de marchandises et de provisions, dont tous les objets à moins de 10 po. (Voir [Marketplace](/second-edition/players-guide/marketplace/) dans le Player's Guide de la 2e.) Parmi les spécialités culinaires locales figurent le cabillaud frit, les cuisses de grenouilles rôties et la tarte chaude aux baies de ragoût. Le matériel de pêche (15 po), les chaussures de tourbière (10 po la paire) et les vêtements imperméables (15 po) sont des articles très demandés.
 
-![Isthmus Town](./cas-1/04-isthmus.webp)
+![Carte Isthmus](./cas-1/04-isthmus.webp)
 
 ## Factions
 
 ### Immergés
 
-Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des rivières et des lacs. Même ceux qui n'en font pas partie connaissent la cérémonie d'initiation du groupe, une noyade rituelle qui tue parfois les participants. Les survivants sont surnommés Tideborn et adoptent un nouveau nom lié à l'eau (Carpe, Roseau, Tresse, etc.). Seul le clergé est tenu de participer au rituel ; cependant, ces dernières années, la secte a gagné de nombreux adeptes parmi les gens de la campagne, surtout dans les villages proches d'étendues d'eau.
+Une secte religieuse hiérarchisée qui vénère Rivulus, un dieu mineur des rivières et des lacs. Même ceux qui n'en font pas partie connaissent la cérémonie d'initiation du groupe, une noyade rituelle qui tue parfois les participants. Les survivants sont surnommés "Immergés" et adoptent un nouveau nom lié à l'eau (Carpe, Roseau, Tresse, etc.). Seul le clergé est tenu de participer au rituel ; cependant, ces dernières années, la secte a gagné de nombreux adeptes parmi les gens de la campagne, surtout dans les villages proches d'étendues d'eau.
 
 ### The Order of Nine
 
@@ -14,7 +14,7 @@ Un consortium de marchands, d'érudits et de puissants, l'Ordre s'appuie sur sa 
 
 ## The Stuffed Inn
 
-La seule taverne d'Isthmus Town, et le seul endroit où les voyageurs peuvent se reposer en sécurité. Une nuit en chambre commune coûte 10 po, soupe à l'oignon et bière légère comprises. Les écuries attenantes offrent un hébergement sommaire pour 5 po la nuit. L'auberge appartient au Reeve Trellis, mais l'essentiel du vrai travail est assuré par Drum et un cuisinier du village.
+La seule taverne d'Isthmus, et le seul endroit où les voyageurs peuvent se reposer en sécurité. Une nuit en chambre commune coûte 10 po, soupe à l'oignon et bière légère comprises. Les écuries attenantes offrent un hébergement sommaire pour 5 po la nuit. L'auberge appartient au bourgmestre Trellis, mais l'essentiel du vrai travail est assuré par Drum et un cuisinier du village.
 
 ### Extérieur
 
@@ -23,18 +23,18 @@ Le bâtiment est en forme de H, avec une entrée principale à l'angle nord-est.
 - **Trappe** : Directement visible depuis la fenêtre du premier étage de la boucherie. La trappe est enchaînée au sol et ne peut être ouverte que de l'intérieur, à moins de briser la chaîne. Il y a des traces de pas dans la terre à proximité.
 - **Écurie** : Quatre stalles ouvertes, toutes vides sauf une, qui abrite un cheval et une charrette.
 - Drum s'occupe des écuries, mais ne passe voir les pensionnaires qu'une fois par jour.
-- Le cheval et la charrette appartiennent à Jandy. Tous deux portent la livrée des Cities.
+- Le cheval et la charrette appartiennent à Jandy. Tous deux portent la livrée des Cités.
 
 ### Intérieur
 
-La salle de la taverne est petite, avec seulement trois tables disposées perpendiculairement au comptoir. Les chambres sont toutes à l'étage, accessibles par un unique escalier côté sud. Un petit bureau est niché dans un coin. Sa porte est presque toujours verrouillée (seul le Reeve Trellis en a la clé), mais la serrure se crochète facilement. La taverne est pour ainsi dire fermée jusqu'à 15 h, heure à laquelle Drum et le cuisinier arrivent pour faire le ménage et préparer à manger.
+La salle de la taverne est petite, avec seulement trois tables disposées perpendiculairement au comptoir. Les chambres sont toutes à l'étage, accessibles par un unique escalier côté sud. Un petit bureau est niché dans un coin. Sa porte est presque toujours verrouillée (seul le bourgmestre Trellis en a la clé), mais la serrure se crochète facilement. La taverne est pour ainsi dire fermée jusqu'à 15 h, heure à laquelle Drum et le cuisinier arrivent pour faire le ménage et préparer à manger.
 
-#### Le bureau du Reeve
+#### Le bureau du bourgmestre
 
 Une pièce humide et inconfortable au fond du **Stuffed Inn**. Vide, à l'exception d'un **unique bureau** et d'une **porte de cave** verrouillée. Sur le bureau se trouve un petit **livre**.
 
-- **Bureau** : Un seul tiroir. À l'intérieur se trouve un petit livre noir. Il s'agit d'un faux registre de la dîme ; le comparer au véritable registre de la cave ou à son jumeau dans [la sacoche de Jandy](./09-moulin-mort.md#1-interieur) permet de prouver que le Reeve détourne une partie de la dîme due aux Cities.
-- **Porte de la cave** : Verrouillée. Le Reeve Trellis et Drum en ont tous deux la clé.
+- **Bureau** : Un seul tiroir. À l'intérieur se trouve un petit livre noir. Il s'agit d'un faux registre de la dîme ; le comparer au véritable registre de la cave ou à son jumeau dans [la sacoche de Jandy](./09-moulin-mort.md#1-interieur) permet de prouver que le bourgmestre détourne une partie de la dîme due aux Cités.
+- **Porte de la cave** : Verrouillée. Le bourgmestre Trellis et Drum en ont tous deux la clé.
 
 #### Cave
 
@@ -43,8 +43,8 @@ Un petit espace humide rempli de diverses **caisses**. L'air est chargé d'une o
 - **Caisses** : Vêtements, objets ménagers, nourriture. Elles portent la marque de la dîme de l'une des grandes cités.
   - Elles étaient destinées à Jandy, qui n'est pas venu les récupérer il y a une semaine.
 - **Établi** : Des outils ménagers sont éparpillés sur l'établi.
-  - L'établi comporte un faux tiroir dissimulé en dessous. À l'intérieur se trouve le véritable **registre de la dîme** du village. Comparer ce livre au faux registre du bureau à l'étage ou à son jumeau dans la **sacoche** de Jandy permet de prouver que le Reeve détourne une partie de la dîme due aux Cities.
-- **Trappe** : Donne sur la ruelle entre l'auberge et la boucherie. Une épaisse chaîne y est passée et fermée par un gros cadenas en laiton. Seul le Reeve Trellis en a la clé.
+  - L'établi comporte un faux tiroir dissimulé en dessous. À l'intérieur se trouve le véritable **registre de la dîme** du village. Comparer ce livre au faux registre du bureau à l'étage ou à son jumeau dans la **sacoche** de Jandy permet de prouver que le bourgmestre détourne une partie de la dîme due aux Cités.
+- **Trappe** : Donne sur la ruelle entre l'auberge et la boucherie. Une épaisse chaîne y est passée et fermée par un gros cadenas en laiton. Seul le bourgmestre Trellis en a la clé.
 
 ## La boucherie
 
@@ -63,7 +63,7 @@ Huit fenêtres (deux dans chaque direction cardinale) sont ornées de beaux ride
 - **Vues depuis les fenêtres** :
   - **Nord** : La maison de Giva et une vue sur la **Stone Forest**.
   - **Ouest** : Le Stuffed Inn, y compris la sortie de la cave.
-  - **Est** : Une vue sur l'East Lake et, au-delà, White Tower Fens.
+  - **Est** : Une vue sur le Lac Est et, au-delà, White Tower Fens.
   - **Sud** : La place du village et une vue sur le Farming Path.
 - **Lit** : Un lit ordinaire. En dessous se trouve une petite dague (d6) à la garde en or, valant 20 po.
 - **Bureau** : Quelques papiers et de quoi écrire. Comporte un unique tiroir (verrouillé).
