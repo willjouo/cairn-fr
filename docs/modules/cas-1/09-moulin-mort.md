@@ -23,7 +23,7 @@ Une grande **meule** occupe la majeure partie de la pièce, reliée à une **mac
 
 ## 2. La roue à aubes
 
-Une paire de solides **pales** de roue à aubes est immobile. Le lit de la rivière est complètement à sec et rempli de **feuilles** **mortes** et d'autres débris.
+Une paire de solides **pales** de roue à aubes est immobile. Le lit de la rivière est complètement à sec et rempli de **feuilles mortes** et d'autres débris.
 
 - **Pales** : Ne montrent aucun signe de pourriture, leur peinture est aussi blanche qu'au premier jour. Un examen attentif révèle qu'une **écriture inhabituelle** est gravée sur les deux pales.
   - Pousser les pales à la main fait tourner la **meule** à l'intérieur, juste assez pour dégager la **Relique** coincée dessous. L'opération nécessite au moins deux personnes valides.
