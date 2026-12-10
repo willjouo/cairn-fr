@@ -1,0 +1,1 @@
+Cairn est un jeu d'aventure où l'on explore des Bois sombres et mystérieux remplis de créatures étranges, de trésors cachés et de monstruosités inexplicablezs. La génération de personnages et rapide et aléatoire, les aventures sont stressantes et récompensent la prudence dans l'exploration, et les combats sont frénétiques et mortels.
