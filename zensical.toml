@@ -15,11 +15,13 @@ nav = [
   { "Règles" = [
     { "Guide du Joueur" = [
       { "Introduction" = "regles/01-introduction.md" },
-      { "Principes" = "regle/05-principe.md" },
-      { "Création de personnages" = "regles/02-creation-de-personnages.md" },
-      { "Règles principales" = "regles/03-regles.md" },
-      { "Marché" = "regle/04-marche.md" },
-      { "Procédures" = "regle/06-procedures.md" },
+      { "Aperçu" = "regle/02-apercu.md" },
+      { "Principes" = "regle/03-principes.md" },
+      { "Création de personnages" = "regles/04-creation-de-personnages.md" },
+      { "Marché" = "regles/05-marche.md" },
+      { "Règles principales" = "regle/06-regles.md" },
+      { "Procédures" = "regle/07-procedures.md" },
+      { "Vald" = "regle/08-vald.md" },
     ] },
   ] },
   { "Modules" = [
