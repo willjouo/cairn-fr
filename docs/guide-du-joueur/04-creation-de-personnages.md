@@ -8,21 +8,21 @@
 
 | **d20** | **Historique**                                                    |        |                                                                 |
 | :------ | :---------------------------------------------------------------- | :----- | :-------------------------------------------------------------- |
-| **1**   | [Aurifex](/second-edition/backgrounds/aurifex)                    | **11** | [Demi-sorcière](/second-edition/backgrounds/half-witch)         |
-| **2**   | [Barbier-chirurgien](/second-edition/backgrounds/barber-surgeon)  | **12** | [Fléau-des-sorcières](/second-edition/backgrounds/hexenbane)    |
-| **3**   | [Dresseur de bêtes](/second-edition/backgrounds/beast-handler)    | **13** | [Jongleur](/second-edition/backgrounds/jongleur/)               |
-| **4**   | [Garde-ossements](/second-edition/backgrounds/bonekeeper/)        | **14** | [Chaudronnier](/second-edition/backgrounds/kettlewright)        |
-| **5**   | [Coupe-bourse](/second-edition/backgrounds/cutpurse)              | **15** | [Garde-marche](/second-edition/backgrounds/marchguard/)         |
-| **6**   | [Garde-champêtre](/second-edition/backgrounds/fieldwarden/)       | **16** | [Charlatan](/second-edition/backgrounds/mountebank)             |
-| **7**   | [Empenneur](/second-edition/backgrounds/fletchwind)               | **17** | [Éclaireur](/second-edition/backgrounds/outrider)               |
-| **8**   | [Enfant trouvé](/second-edition/backgrounds/foundling)            | **18** | [Rôdeur](/second-edition/backgrounds/prowler)                   |
-| **9**   | [Cueilleur fongique](/second-edition/backgrounds/fungal-forager)  | **19** | [Coureur de ruisseaux](/second-edition/backgrounds/rill-runner) |
-| **10**  | [Sage-vert](/second-edition/backgrounds/greenwise/)               | **20** | [Scribe](/second-edition/backgrounds/scrivener)                 |
+| **1**   | [Aurifex](historiques/aurifex.md)                    | **11** | [Demi-sorcière](historiques/demi-sorciere.md)         |
+| **2**   | [Barbier-chirurgien](historiques/barbier-chirurgien.md)  | **12** | [Fléau-des-sorcières](historiques/fleau-des-sorcieres.md)    |
+| **3**   | [Dresseur de bêtes](historiques/dresseur-de-betes.md)    | **13** | [Jongleur](historiques/jongleur.md)               |
+| **4**   | [Garde-ossements](historiques/garde-ossements.md)        | **14** | [Chaudronnier](historiques/chaudronnier.md)        |
+| **5**   | [Coupe-bourse](historiques/coupe-bourse.md)              | **15** | [Garde-marche](historiques/garde-marche.md)         |
+| **6**   | [Garde-champêtre](historiques/garde-champetre.md)       | **16** | [Charlatan](historiques/charlatan.md)             |
+| **7**   | [Empenneur](historiques/empenneur.md)               | **17** | [Éclaireur](historiques/eclaireur.md)               |
+| **8**   | [Enfant trouvé](historiques/enfant-trouve.md)            | **18** | [Rôdeur](historiques/rodeur.md)                   |
+| **9**   | [Cueilleur fongique](historiques/cueilleur-fongique.md)  | **19** | [Coureur de ruisseaux](historiques/coureur-de-ruisseaux.md) |
+| **10**  | [Sage-vert](historiques/sage-vert.md)               | **20** | [Scribe](historiques/scribe.md)                 |
 
 ## Caractéristiques, Points de Vie et Traits
 
 - Tirez les **Caractéristiques** et les **Points de Vie** de votre personnage.
-- Tirez le reste des [Traits](#personange_traits_d10) de votre personnage, puis faites un jet sur la table des [Liens](#liens).
+- Tirez le reste des [Traits](#traits-du-personnage-d10) de votre personnage, puis faites un jet sur la table des [Liens](#liens).
 - Enfin, tirez l'**Âge** de votre personnage (2d20+10). Si vous êtes _le plus jeune_ personnage, faites un jet sur la table des [Présages](#presages). Le résultat doit être lu à voix haute aux autres joueurs. Le Gardien intègre les Présages au cadre de jeu comme il l'entend.
 
 ## Caractéristiques
