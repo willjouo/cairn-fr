@@ -1,46 +1,46 @@
 ---
 title: Jongleur
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
 # Jongleur
 
-> What inspires the soul more than song, words, and spectacle? Why practice for years to master the arcane when you've already got real magic inside? 
+> Qu'est-ce qui inspire l'âme plus que les chansons, les mots et le spectacle ? Pourquoi s'exercer des années à maîtriser les arcanes quand on a déjà une vraie magie en soi ?
 
-## Names
+## Noms
 
-Jax, Selene, Baladria, Ada, Mort, Saylor, Tripp, Lantos, Echo, Jubilo   
+Jax, Selene, Baladria, Ada, Mort, Saylor, Tripp, Lantos, Echo, Jubilo
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
 - Costume
-- Simple Instrument (Pipes, Lute, etc.)
-- Lucky Jerkin (+1 Armor)
-- Sling (d6)
+- Instrument simple (flûte, luth, etc.)
+- Pourpoint porte-bonheur (+1 Armure)
+- Fronde (d6)
 
-## What happened at your final performance? Roll 1d6:
+## Que s'est-il passé lors de votre dernière représentation ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | Despite your training in the deadly arts, an actor died and you were blamed. Take a light-weight **Rapier** (d6) and a false identity.                                                                                                                 |
-| **2** | The crowd loved your catchy tune about a noble and his romantic failings. The noble in question, not so much. Take the _Read Mind_ **Spellbook** and a warrant for your arrest. Read Mind: You can hear the surface thoughts of nearby creatures. _Long-term possession can cause the reader to mistake the thoughts of others as their own._                                                                        |
-| **3** | Your debut composition reduced the audience to a gibbering mess, murmuring of bright creatures descending from the night sky. Later you noticed that the notes resembled stellar constellations. Take a **Book On Astronomy**, and a lot of questions. |
-| **4** | You mocked a forgotten trickster god and were cursed for it. You speak only in perfect rhyme. Ironically, this has only made you more popular among your peers. Take a **Thesaurus** (20gp). Without it, you are _deprived_.               |
-| **5** | You were scarred in an on-stage accident. The crowd cheered, thinking it was part of the act. Take well-worn **Stage Mail** (1 Armor), a memorable scar, and a fear of applause.                                                                       |
-| **6** | Your respectable puppeteering skills were matched only by your mimicry. You were so good you were branded a witch (literally) and banished. Take an **Uncanny Hand-Puppet** and a **Rabbit Skull** (_petty_) that protects against charms.     |
+| **1** | Malgré votre formation aux arts mortels, un acteur est mort et on vous en a rendu responsable. Prenez une **Rapière** légère (d6) et une fausse identité. |
+| **2** | Le public a adoré votre ritournelle entraînante sur un noble et ses déboires amoureux. Le noble en question, un peu moins. Prenez le **Grimoire** _Lecture des pensées_ et un mandat d'arrêt à votre nom. Lecture des pensées : vous entendez les pensées superficielles des créatures proches. _À force de le posséder, le lecteur risque de prendre les pensées des autres pour les siennes._ |
+| **3** | Votre première composition a réduit le public à un tas de gens bredouillants, qui marmonnaient au sujet de créatures lumineuses descendues du ciel nocturne. Plus tard, vous avez remarqué que les notes ressemblaient à des constellations. Prenez un **Livre d'astronomie**, et beaucoup de questions. |
+| **4** | Vous vous êtes moqué d'un dieu farceur oublié, qui vous a maudit en retour. Vous ne parlez plus qu'en rimes parfaites. Ironiquement, cela n'a fait qu'accroître votre popularité auprès de vos pairs. Prenez un **Dictionnaire de rimes** (20 po). Sans lui, vous êtes en _Privation_. |
+| **5** | Vous avez été défiguré lors d'un accident sur scène. Le public a applaudi, croyant que cela faisait partie du numéro. Prenez une **Cotte de scène** usée (1 Armure), une cicatrice mémorable et une peur des applaudissements. |
+| **6** | Vos talents respectables de marionnettiste n'avaient d'égal que vos dons d'imitation. Vous étiez si doué qu'on vous a marqué au fer (au sens propre) comme sorcier, puis banni. Prenez une **Marionnette à main troublante** et un **Crâne de lapin** (_insignifiant_) qui protège des charmes. |
 
-## What trinket were you unable to leave behind? Roll 1d6:
+## De quel bibelot n'avez-vous pas pu vous séparer ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **False Cuffs**    | Comfortable, realistic-looking cuffs. Only you know the trick to get out of them.                           |
-| **2** | **Pocket Theatre** | A set of small puppets and a folding stage. Good for quick distractions.                                    |
-| **3** | **Ghost Violin**   | A dark-gray violin that plays a haunting tune, mirrored by an invisible, distant twin.                      |
-| **4** | **Tragic Tales**   | Banned in proper company, this book becomes less bawdy and more harrowing towards the end. Worth **100gp**. |
-| **5** | **Mythos Mask**    | A plaster mask that allows one to take on a monster's countenance. Once it comes off, add a **Fatigue**.    |
-| **6** | **Rebreak Glass**  | A wine flute that can be broken multiple times, reforming after 24 hours. Makes a really loud noise.        |
+| **1** | **Fausses menottes** | Des menottes confortables et réalistes. Vous seul connaissez le truc pour vous en libérer. |
+| **2** | **Théâtre de poche** | Un ensemble de petites marionnettes et une scène pliante. Idéal pour faire diversion rapidement. |
+| **3** | **Violon fantôme** | Un violon gris foncé qui joue un air obsédant, repris en écho par un jumeau invisible et lointain. |
+| **4** | **Contes tragiques** | Interdit en bonne compagnie, ce livre devient de moins en moins grivois et de plus en plus déchirant vers la fin. Vaut **100 po**. |
+| **5** | **Masque mythique** | Un masque en plâtre qui permet de prendre les traits d'un monstre. Une fois qu'on le retire, ajoutez une **Fatigue**. |
+| **6** | **Verre incassable** | Une flûte à vin qui peut être brisée encore et encore, et se reforme au bout de 24 heures. Fait un bruit vraiment fort. |

@@ -1,45 +1,45 @@
 ---
-title: Marchguard
+title: Garde-marche
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Marchguard
+# Garde-marche
 
-> Bound by blood Oath to patrol the border and protect the realm. Once sworn, the Oath cannot be broken. The Guard always finds their own.
+> Lié par un Serment de sang à patrouiller la frontière et à protéger le royaume. Une fois prêté, le Serment ne peut être rompu. La Garde retrouve toujours les siens.
 
-## Names
+## Noms
 
 Gann, Light, Saoirse, Frost, Thorn, Reed, Dirk, Ragnar, Brie, Aasim
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Lantern
-- Oil Can (6 uses)
-- Long Sword (d10, _bulky_)
-- Boiled Leather (1 Armor)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Lanterne
+- Burette d'huile (6 utilisations)
+- Épée longue (d10, _encombrante_)
+- Cuir bouilli (1 Armure)
 
-## Why did you take the Oath?
+## Pourquoi avez-vous prêté le Serment ?
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | Your family has a long tradition of serving, and you were trained from an early age on how to survive in the wild. When taking the Supply action, your yield increases by one step (e.g. 1d4 > 1d6). |
-| **2** | As a convict, the Oath was simply a means of avoiding punishment. Take a set of **Lockpicks** and the **Key** (_petty_) to a safehouse.                                                                                                                                          |
-| **3** | Noble-born, you joined to escape family trouble. Take a **Goosefelt Tarp** (fits two) that you stole before leaving home.                                                                                                                                           |
-| **4** | When your family lost everything, you took the Oath to avoid becoming a burden. Take extra **Rations** (3 uses) and a brace of **Throwing Knives** (d6).                                                                                                               |
-| **5** | Your life was saved by a member of the **Marchguard**, and you were inspired to join their ranks. Take a **Snare Trap** and a **Sketchbook** filled with detailed drawings.                                                                                         |
-| **6** | You were in a dark place and decided that your life needed a little direction. You're still not so sure it was the right choice. Take an **Oilskin Coat** and **Mapping Paper**.                                                                                   |
+| **1** | Votre famille a une longue tradition de service, et vous avez appris très jeune à survivre en pleine nature. Quand vous effectuez l'action Se ravitailler, votre récolte augmente d'un cran (par ex. 1d4 > 1d6). |
+| **2** | Pour le condamné que vous étiez, le Serment n'était qu'un moyen d'échapper à la sanction. Prenez des **Crochets** et la **Clé** (_insignifiante_) d'une planque. |
+| **3** | De naissance noble, vous vous êtes engagé pour fuir des problèmes de famille. Prenez une **Bâche en feutre d'oie** (pour deux personnes) que vous avez volée avant de quitter la maison. |
+| **4** | Quand votre famille a tout perdu, vous avez prêté le Serment pour ne pas devenir un fardeau. Prenez des **Rations** supplémentaires (3 utilisations) et une paire de **Couteaux de lancer** (d6). |
+| **5** | Un membre des **Gardes-marche** vous a sauvé la vie, et cela vous a donné envie de rejoindre leurs rangs. Prenez un **Piège à collet** et un **Carnet de croquis** rempli de dessins détaillés. |
+| **6** | Vous traversiez une mauvaise passe et avez décidé que votre vie avait besoin d'un peu de direction. Vous n'êtes toujours pas sûr que c'était le bon choix. Prenez un **Manteau en toile cirée** et du **Papier de cartographie**. |
 
-## What do you carry as proof of your Oath?
+## Que portez-vous comme preuve de votre Serment ?
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Impressive Pin** | A metal badge of honor from the Guard. It can open doors but leaves a trail. _Petty_.                                                                                            |
-| **2** | **Oath Compass**   | Points not towards North, but instead to the nearest member of the Guard. It also lets you know when they're getting close.                                              |
-| **3** | **Pullstones**     | Two jet-black stones. When separated, the stones will always roll toward one another.                                                                         |
-| **4** | **Fireflask**      | Highly alcoholic, yet strangely delicious. When thrown, it creates a wall of flames 10ft high that burns out after a few minutes. 1 use.                                                                    |
-| **5** | **Pain Band**      | Touch an injured creature to transfer their wounds to you. (Exchange their lost STR with your own.) **Recharge**: Wear the ring while in perfect health. You will lose 1 STR, permanently. _Petty_. |
-| **6** | **Poacher's Woe**  | Strongly-scented arrows (3 uses). The scent is powerful enough to track with ease.                                                                                       |
+| **1** | **Insigne impressionnant** | Un insigne d'honneur en métal de la Garde. Il ouvre des portes, mais laisse une trace. _Insignifiant_. |
+| **2** | **Boussole du Serment** | Elle n'indique pas le nord, mais le membre de la Garde le plus proche. Elle vous indique aussi quand il se rapproche. |
+| **3** | **Pierres d'attraction** | Deux pierres d'un noir de jais. Une fois séparées, elles roulent toujours l'une vers l'autre. |
+| **4** | **Flasque de feu** | Très alcoolisée, mais étrangement délicieuse. Une fois lancée, elle crée un mur de flammes de 3 m de haut qui s'éteint au bout de quelques minutes. 1 utilisation. |
+| **5** | **Anneau de douleur** | Touchez une créature blessée pour transférer ses blessures sur vous. (Échangez sa FOR perdue avec la vôtre.) **Recharge** : portez l'anneau en parfaite santé. Vous perdez 1 FOR, définitivement. _Insignifiant_. |
+| **6** | **Malheur du braconnier** | Des flèches à l'odeur forte (3 utilisations). L'odeur est assez puissante pour suivre une piste sans difficulté. |

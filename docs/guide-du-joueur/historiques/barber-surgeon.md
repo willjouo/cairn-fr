@@ -1,46 +1,46 @@
 ---
-title: Barber-Surgeon
+title: Barbier-chirurgien
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Barber-Surgeon
+# Barbier-chirurgien
 
-> You walk the line between healer and harrower, knowing the frailty of the flesh but also the secrets that lie within. With the right tools, life and death are merely words.
+> Vous marchez sur la ligne qui sépare le guérisseur du bourreau : vous connaissez la fragilité de la chair, mais aussi les secrets qu'elle renferme. Avec les bons outils, la vie et la mort ne sont que des mots.
 
-## Names
+## Noms
 
-Wilmot, Patch, Lancet, Sawbones, Theo, Cutwell, Humor, Landsford, Goodeye, Johanna  
+Wilmot, Patch, Lancet, Sawbones, Theo, Cutwell, Humor, Landsford, Goodeye, Johanna
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Bonesaw (d6)
-- Bandages (3 uses)
-- Leech (restores 1 STR, 3 uses)
-- Stained Medical Finery (_petty_)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
+- Scie à os (d6)
+- Bandages (3 utilisations)
+- Sangsue (rend 1 FOR, 3 utilisations)
+- Belle tenue de médecin tachée (_insignifiante_)
 
-## How have you "improved" yourself? Roll 1d6:
+## Comment vous êtes-vous « amélioré » ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | You have a replacement **eye** that can magnify objects, act as a telescope, and provide minimal night vision. You cannot wear anything metal on your head, and the presence of strong magnets make you _deprived_.                                                |
-| **2** | One **foot** is mostly metal (kick, d6), and you treat some Tough terrain as **Easy**. Carry a **Oil Can** (6 uses). Without a daily application, you are _deprived_ and noisy.    |
-| **3** | One of your fingers has been swapped, the bone replaced by gold and iron. Take a **Hook** and a **Screwdriver** that can attach to the fingertip.                                                                                                            |
-| **4** | Both **ears** have been surgically enhanced, tripling your hearing. You can focus on a specific sound, such as a conversation, at a great distance. You wear an ear flap to protect against sudden loud noises (WIL save to avoid temporary paralysis). |
-| **5** | Your **chest** is lined with alchemical sigils, _toughening the skin_ (1 Armor). Wearing other metallic armor nullifies the effect.                                                                                                                              |
-| **6** | One **arm** is fully metal and comes off at the shoulder. It can be used as a weapon (d8, _bulky_ when not attached) and can move independently if you are within sight of it.                                                                                 |
+| **1** | Vous avez un **œil** de remplacement qui peut grossir les objets, servir de longue-vue et offrir une vision nocturne limitée. Vous ne pouvez rien porter de métallique sur la tête, et la présence d'aimants puissants vous met en _Privation_. |
+| **2** | L'un de vos **pieds** est presque entièrement en métal (coup de pied, d6), et vous traitez certains terrains Difficiles comme **Faciles**. Portez une **Burette d'huile** (6 utilisations). Sans application quotidienne, vous êtes en _Privation_ et bruyant. |
+| **3** | L'un de vos doigts a été remplacé : l'os est désormais d'or et de fer. Prenez un **Crochet** et un **Tournevis** qui peuvent se fixer au bout du doigt. |
+| **4** | Vos deux **oreilles** ont été améliorées chirurgicalement, ce qui triple votre ouïe. Vous pouvez vous concentrer sur un son précis, comme une conversation, à grande distance. Vous portez des cache-oreilles pour vous protéger des bruits forts et soudains (sauvegarde de VOL pour éviter une paralysie temporaire). |
+| **5** | Votre **torse** est couvert de sceaux alchimiques qui _durcissent la peau_ (1 Armure). Porter une autre armure métallique annule cet effet. |
+| **6** | L'un de vos **bras** est entièrement en métal et se détache à l'épaule. Il peut servir d'arme (d8, _encombrant_ quand il n'est pas attaché) et peut se mouvoir de lui-même tant que vous l'avez en vue. |
 
-## What rare tool is essential to your work? Roll 1d6:
+## Quel outil rare est indispensable à votre travail ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Regrowth Salve** | Regrows a body part over the course of a day. 1 use.                                                                                                                    |
-| **2** | **Graftgrub**      | A small worm that can fuse inanimate objects with parts of the body.  1 use.                                                                                      |
-| **3** | **Woundwax**       | Heals wounds from fire or chemicals (restoring full STR) but nothing else. 2 uses.                                                                               |
-| **4** | **Quicksilver**    | A stimulant. Go first in combat, and automatically pass any WIL saves for one hour. _Addictive_: Save STR or become _deprived_ after 24 hours without it. 4 uses. |
-| **5** | **Pneuma Pump**    | Portable iron lungs (_bulky_). Enables life-saving surgery or underwater breathing.                                                                               |
-| **6** | **Lodestone**      | Draws out dangerous elements from the body and acts as a powerful magnetic force.                                                                                 |
+| **1** | **Onguent de repousse** | Fait repousser une partie du corps en une journée. 1 utilisation. |
+| **2** | **Ver greffeur** | Un petit ver qui peut fusionner des objets inanimés avec des parties du corps. 1 utilisation. |
+| **3** | **Cire à plaies** | Soigne les blessures dues au feu ou aux produits chimiques (rend toute la FOR), mais rien d'autre. 2 utilisations. |
+| **4** | **Vif-argent** | Un stimulant. Vous agissez en premier au combat et réussissez automatiquement toutes vos sauvegardes de VOL pendant une heure. _Addictif_ : après 24 heures sans en prendre, faites une sauvegarde de FOR ou passez en _Privation_. 4 utilisations. |
+| **5** | **Pompe à pneuma** | Des poumons de fer portatifs (_encombrants_). Permettent une chirurgie salvatrice ou de respirer sous l'eau. |
+| **6** | **Magnétite** | Extrait les éléments dangereux du corps et agit comme une puissante force magnétique. |

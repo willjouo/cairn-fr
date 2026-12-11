@@ -1,46 +1,46 @@
 ---
-title: Fieldwarden
+title: Garde-champêtre
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Fieldwarden
+# Garde-champêtre
 
-> Protectors of the harvest, defense against pests, thieves, and beasts. A position of great honor, while it lasts: many guardians do not live out their natural lives. Roll a second time on the **Bonds** table. 
+> Protecteurs des récoltes, rempart contre les nuisibles, les voleurs et les bêtes. Une fonction très honorable, tant qu'elle dure : beaucoup de ces gardiens ne meurent pas de vieillesse. Faites un second jet sur la table des **Liens**.
 
-## Names
+## Noms
 
-Seed, Thresh, Dibber, Sow, Stalk, Harrow, Cobb, Flax, Briar, Rye 
+Seed, Thresh, Dibber, Sow, Stalk, Harrow, Cobb, Flax, Briar, Rye
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Brigandine (1 Armor, _bulky_)
-- Sling (d6)
-- Hand Axe (d6)
-- Repellent (pick the type, 3 uses)
- 
-## What got the better of you? Roll 1d6:
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
+- Brigandine (1 Armure, _encombrante_)
+- Fronde (d6)
+- Hachette (d6)
+- Répulsif (choisissez le type, 3 utilisations)
 
-| **d6** | **Result** |
+## Qu'est-ce qui a eu raison de vous ? Lancez 1d6 :
+
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | A voracious swarm of pests that swallowed crops and animals alike. With nothing to defend, you left. Take **Gale Seed Extract** (3 uses).  Ingesting it lets you sprint with a speed four times your regular rate. Afterward you add two **Fatigue**.        |
-| **2** | A crop spirit, angered by a poor tithing. The fires consumed nearly everything, and afterward you were able to gather a pouch of **Fireseeds** (d8, _blast_, 4 uses).        |
-| **3** | An antlered, toothy demon that nearly ended you. Take a blood-stained **Bone Knife** (d6). On **Critical Damage**, its next attack becomes _enhanced_ from contact with blood. |
-| **4** | _The Withering_, a type of stem rot from the **Roots**. Take a **Diseased Crop** (6 uses) that quickly decays any plant it touches.                        |
-| **5** | Wolves, or so you thought. You are now a **Werewolf** [8 HP, 15 STR, 14 DEX, claws (d6+d6), bite (d8)]. Your WIL remains the same. You can _turn_ at will (once per day) but must make a WIL save to revert. Anyone left alive from your attacks must make a WIL save to avoid infection. |
-| **6** | Crop thieves. Not all of them survived, but you were outnumbered. Start with +d4 HP and a **Cusped Falchion** (d8).  |
+| **1** | Une nuée vorace de nuisibles qui a dévoré cultures et animaux. N'ayant plus rien à défendre, vous êtes parti. Prenez de l'**Extrait de graine-bourrasque** (3 utilisations). L'ingérer vous permet de sprinter à quatre fois votre vitesse normale. Ensuite, ajoutez deux **Fatigues**. |
+| **2** | Un esprit des cultures, courroucé par une dîme insuffisante. Les flammes ont presque tout consumé, et vous avez ensuite pu récolter une bourse de **Graines de feu** (d8, _zone_, 4 utilisations). |
+| **3** | Un démon cornu et plein de crocs qui a failli vous achever. Prenez un **Couteau en os** taché de sang (d6). Quand il inflige des **Dégâts critiques**, sa prochaine attaque est _renforcée_ par le contact du sang. |
+| **4** | _Le Flétrissement_, une sorte de pourriture des tiges venue des **Racines**. Prenez une **Plante malade** (6 utilisations) qui fait rapidement pourrir toute plante qu'elle touche. |
+| **5** | Des loups, du moins le pensiez-vous. Vous êtes désormais un **Loup-garou** [8 PV, 15 FOR, 14 DEX, griffes (d6+d6), morsure (d8)]. Votre VOL reste la même. Vous pouvez vous _transformer_ à volonté (une fois par jour), mais devez réussir une sauvegarde de VOL pour reprendre forme humaine. Quiconque survit à vos attaques doit réussir une sauvegarde de VOL pour éviter d'être contaminé. |
+| **6** | Des voleurs de récoltes. Ils n'ont pas tous survécu, mais vous étiez en infériorité numérique. Commencez avec +1d4 PV et un **Fauchon cornu** (d8). |
 
-## What tool saved your life? Roll 1d6:
+## Quel outil vous a sauvé la vie ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Bloodvine Whip** | d8 damage. On **Critical Damage**, it drains the target's blood, granting the weapon's next attack the _blast_ quality             |
-| **2** | **Clatter Keeper** | A hand-cranked device that emits a loud noise, frightening away most creatures.                                                               |
-| **3** | **Sun Stick**      | Provides ample warmth and light for up to one hour. **Recharge**: Leave in heavy sunlight for a full day. 1 use. |
-| **4** | **Root Tether**    | When thrown, binds a creature as large as a wolf to the soil for a short time.                                                                        |
-| **5** | **Greenwhistle**   | A small flute that calms plants, making passage through areas heavy with plant life a bit easier.                                                   |
-| **6** | **Everbloom Band** | A circlet adorned with flowers that never wilt. On **Critical Damage**, the flowers dissolve into dust, but you act as if your save succeeded (STR loss still occurs). |
+| **1** | **Fouet de sangvigne** | d8 dégâts. Quand il inflige des **Dégâts critiques**, il draine le sang de la cible, ce qui donne la propriété _zone_ à la prochaine attaque de l'arme. |
+| **2** | **Crécelle-gardienne** | Un appareil à manivelle qui émet un bruit puissant et fait fuir la plupart des créatures. |
+| **3** | **Bâton-soleil** | Procure chaleur et lumière en abondance pendant une heure au maximum. **Recharge** : laissez-le une journée entière en plein soleil. 1 utilisation. |
+| **4** | **Lien-racine** | Une fois lancé, il attache au sol pour un court moment une créature de la taille d'un loup au maximum. |
+| **5** | **Sifflet vert** | Une petite flûte qui apaise les plantes, ce qui facilite un peu le passage dans les zones à la végétation dense. |
+| **6** | **Bandeau d'immortelles** | Un diadème orné de fleurs qui ne fanent jamais. Quand vous subissez des **Dégâts critiques**, les fleurs tombent en poussière, mais vous agissez comme si vous aviez réussi votre sauvegarde (vous perdez quand même la FOR). |

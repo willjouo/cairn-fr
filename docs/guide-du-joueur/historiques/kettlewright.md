@@ -1,47 +1,46 @@
 ---
-title: Kettlewright
+title: Chaudronnier
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Kettlewright
+# Chaudronnier
 
-> You are known by the smell of molten metal and the jingle of tin. You are no mere merchant but an artisan of fire and metal. 
+> On vous reconnaît à l'odeur du métal en fusion et au tintement de l'étain. Vous n'êtes pas un simple marchand, mais un artisan du feu et du métal.
 
-## Names
+## Noms
 
 Fergus, Eon, Bram, Idris, Hester, Darragh, Seren, Rónán, Berek, Lorenz
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Pincers
-- Roll of Tin
-- Gloves (_petty_)
-- Hammer (d6)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
+- Tenailles
+- Rouleau d'étain
+- Gants (_insignifiants_)
+- Marteau (d6)
 
-## What is your trade? Roll 1d6:
+## Quel est votre métier ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | You build small contraptions for local guilds (and don't ask too many questions). Take an extra 40gp and a wanted poster with your face on it. Given time and materials, you can open almost any door or vault. |
-| **2** | You deal in home goods and tools, hawking your wares to townspeople across the lands. Take 20gp worth of items from the [gear](/second-edition/players-guide/marketplace#gear) table. You are fluent in the _Traveler's Cant_.       |
-| **3** | You were a military smelter, before peace destroyed your livelihood. Take a **smelting hammer** (d10, _bulky_) and a **tin helm** (+1 Armor). Given time and adequate materials, you can repair armor.          |
-| **4** | You sell rare and quality items to monasteries and nobles alike. Take a **Spyglass**, a **Necklace** (_petty_) worth 20gp, and a **Scroll** of Mirrorwalk (_petty_).                      |
-| **5** | You offer protection as a service, quietly watching for threats as money exchanges hands. You start with **+d4 HP**, and carry a **Long Sword** (d10, _bulky_) and a **Gambeson** (+1 Armor).         |
-| **6** | You scavenge raw tin and iron from battlefields, pulling teeth from still-twitching corpses. Start with a young **Donkey** (+4 slots, slow), a **Crossbow** (d8 damage, _bulky_), and a **Saw** (d6).           |
+| **1** | Vous fabriquez de petits mécanismes pour les guildes locales (sans poser trop de questions). Prenez 40 po supplémentaires et un avis de recherche à votre effigie. Avec du temps et du matériel, vous pouvez ouvrir presque n'importe quelle porte ou chambre forte. |
+| **2** | Vous vendez des articles ménagers et des outils, colportant votre marchandise auprès des gens de tout le pays. Prenez pour 20 po d'objets dans la table d'[équipement](../05-marche.md#equipement). Vous parlez couramment l'_Argot des voyageurs_. |
+| **3** | Vous étiez fondeur pour l'armée, avant que la paix ne ruine votre gagne-pain. Prenez un **Marteau de fondeur** (d10, _encombrant_) et un **Casque en étain** (+1 Armure). Avec du temps et le matériel adéquat, vous pouvez réparer les armures. |
+| **4** | Vous vendez des objets rares et de qualité aux monastères comme aux nobles. Prenez une **Longue-vue**, un **Collier** (_insignifiant_) valant 20 po et un **Parchemin** de Marche-miroir (_insignifiant_). |
+| **5** | Vous proposez vos services de protection, surveillant discrètement les menaces pendant que l'argent change de mains. Vous commencez avec **+1d4 PV**, et portez une **Épée longue** (d10, _encombrante_) et un **Gambison** (+1 Armure). |
+| **6** | Vous récupérez l'étain et le fer bruts sur les champs de bataille, arrachant les dents de cadavres encore agités de soubresauts. Commencez avec un jeune **Âne** (+4 emplacements, lent), une **Arbalète** (d8 dégâts, _encombrante_) et une **Scie** (d6). |
 
-## What never fails to get you out of trouble? Roll 1d6:
+## Qu'est-ce qui vous tire toujours d'affaire ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| 1   | **Fire Eggs**      | Six small pellets made of sea salt, wood, and crockery-dust. They explode at low heat (d8, _blast_) but the flames dissipate quickly.                            |
-| 2   | **Black Tar**      | Versatile: both sticky and highly flammable. 3 uses.                                                                                                             |
-| 3   | **Spiked Boots**   | Cracks heads (d8) as easily as it does ice and muck. Travel is also a bit slower, but easier.                                                                    |
-| 4   | **Tinker's Paste** | Seals shut any fist-sized opening. 3 uses.                                                                                                                       |
-| 5   | **Fireworks**      | A dazzling albeit dangerous display. Enough explosive material to blow off a finger or three. 2 uses remain.                                                    |
-| 6   | **Carrion Cat**    | A clever pet, small enough to hide in your pack (_bulky_), but strong enough to scare off smaller predators. Requires one **Ration** a day, and it must be meat. |
-
+| **1** | **Œufs de feu** | Six petites boulettes de sel marin, de bois et de poussière de faïence. Elles explosent à faible chaleur (d8, _zone_), mais les flammes se dissipent vite. |
+| **2** | **Goudron noir** | Polyvalent : à la fois collant et très inflammable. 3 utilisations. |
+| **3** | **Bottes à crampons** | Fendent les crânes (d8) aussi facilement que la glace et la boue. Le voyage est un peu plus lent, mais plus facile. |
+| **4** | **Pâte de rétameur** | Scelle n'importe quelle ouverture de la taille d'un poing. 3 utilisations. |
+| **5** | **Feux d'artifice** | Un spectacle éblouissant, quoique dangereux. Assez d'explosifs pour arracher un doigt, voire trois. Il reste 2 utilisations. |
+| **6** | **Chat charognard** | Un animal malin, assez petit pour se cacher dans votre sac (_encombrant_), mais assez fort pour faire fuir les petits prédateurs. Il lui faut une **Ration** par jour, et ce doit être de la viande. |

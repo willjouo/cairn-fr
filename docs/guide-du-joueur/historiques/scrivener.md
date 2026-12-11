@@ -1,46 +1,46 @@
 ---
-title: Scrivener
+title: Scribe
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Scrivener
+# Scribe
 
-> You copy ancient texts and illuminate manuscripts, recording the voices of the clever, the great, and the powerful. You will prove that the pen truly is mightier than the sword.
+> Vous copiez des textes anciens et enluminez des manuscrits, consignant les voix des habiles, des grands et des puissants. Vous prouverez que la plume est vraiment plus forte que l'épée.
 
-## Names
+## Noms
 
 Lazlo, Stilo, Akshara, Pisa, Ji-Yun, Kalamos, Hugo, Shui, Kalam, Julius
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Quill & Ink
-- Blank Book
-- Awl (d6)
-- Badge (_petty_)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
+- Plume et encre
+- Livre vierge
+- Alène (d6)
+- Insigne (_insignifiant_)
 
-## What work did you keep for yourself? Roll 1d6:
+## Quel ouvrage avez-vous gardé pour vous ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | **The Wild Tongue**. A bundle of leather-bound scrolls. A seminal work, cataloging the hidden languages of beasts and how to understand them.                                                            |
-| **2** | **The Silent Symphony**. Bound in fluorescent wrap. Very rare, it chronicles the subtle signs used by those employing invisibility magic.                                                                 |
-| **3** | **A Treatise on the Abyss**. A nondescript black book. An in-depth, largely theoretical text describing the **Roots**, as well as information about the location of a nearby **Gate**.                  |
-| **4** | **The Star Waltz**. A comet-shaped clasp bound in a fine leather cover. Detailed astronomical charts, celestial movements, and stellar festivals. Highly valued (100gp) for its usefulness to travelers. |
-| **5** | **The Cathedral and the Canopy**. Large-leaf binding over vellum. Nominally a children's storybook, the margins detail information about traveling, eating, and sleeping in the cloud forests.            |
-| **6** | **Garden of Glass**. Bound in the cover of another book. A heretical work, it describes the materials, procedures, and optimal locations required to open a **Gate**.                                     |
+| **1** | **La Langue sauvage**. Une liasse de rouleaux reliés de cuir. Un ouvrage fondateur, qui répertorie les langages cachés des bêtes et la façon de les comprendre. |
+| **2** | **La Symphonie silencieuse**. Relié dans une couverture fluorescente. Très rare, il recense les signes subtils qui trahissent ceux qui usent de magie d'invisibilité. |
+| **3** | **Traité de l'Abîme**. Un livre noir sans signe distinctif. Un texte approfondi, largement théorique, qui décrit les **Racines**, avec des informations sur l'emplacement d'un **Portail** proche. |
+| **4** | **La Valse des étoiles**. Un fermoir en forme de comète sur une fine reliure de cuir. Cartes astronomiques détaillées, mouvements célestes et fêtes stellaires. Très prisé (100 po) pour son utilité auprès des voyageurs. |
+| **5** | **La Cathédrale et la Canopée**. Reliure de grandes feuilles sur vélin. En apparence un livre de contes pour enfants, mais ses marges détaillent comment voyager, se nourrir et dormir dans les forêts de nuages. |
+| **6** | **Le Jardin de verre**. Relié dans la couverture d'un autre livre. Un ouvrage hérétique qui décrit les matériaux, les procédures et les lieux les plus propices pour ouvrir un **Portail**. |
 
-## How do you transcribe sensitive information? Roll 1d6:
+## Comment transcrivez-vous les informations sensibles ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Fib Ink**       | Glows when used to write true statements but fades if used to write false ones.                                           |
-| **2** | **Cipher Stone**  | A pair of sharp black stones. Each one decrypts any message written by the other.                                         |
-| **3** | **Everquill**     | A quill that writes on any surface. You still need ink. _Petty_.                                                          |
-| **4** | **Whisper Vial**  | Whisper a message into the vial, and it will play it back to whoever opens it next.                                      |
-| **5** | **Sanguine Lens** | Extracts blood from a target without their knowledge. A stolen drop placed on the eye reveals memories from the past day. |
-| **6** | **Echo Leaf**     | A blank parchment. Whomever unfurls it sees their actions of the day slowly revealed in a tight scrawl. _Petty_.          |
+| **1** | **Encre à mensonges** | Luit quand on s'en sert pour écrire une vérité, mais s'efface quand on écrit un mensonge. |
+| **2** | **Pierres à chiffrer** | Une paire de pierres noires et tranchantes. Chacune déchiffre n'importe quel message écrit avec l'autre. |
+| **3** | **Plume éternelle** | Une plume qui écrit sur n'importe quelle surface. Il faut quand même de l'encre. _Insignifiante_. |
+| **4** | **Fiole à murmures** | Murmurez un message dans la fiole, et elle le répétera à la prochaine personne qui l'ouvrira. |
+| **5** | **Lentille sanguine** | Prélève du sang sur une cible à son insu. Une goutte volée, déposée sur l'œil, révèle les souvenirs de la veille. |
+| **6** | **Feuille d'écho** | Un parchemin vierge. Quiconque le déroule voit ses actions de la journée se révéler lentement, d'une écriture serrée. _Insignifiante_. |

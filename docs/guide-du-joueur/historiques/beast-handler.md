@@ -1,47 +1,46 @@
 ---
-title: Beast Handler
+title: Dresseur de bêtes
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Beast Handler
+# Dresseur de bêtes
 
-> You alone can walk among the creatures of the wild, fearless and in control. You share a connection with animals that others can only dream of... so long as you don't become their snack.
+> Vous seul pouvez marcher parmi les créatures sauvages, sans peur et maître de la situation. Vous partagez avec les animaux un lien dont les autres ne peuvent que rêver... tant que vous ne finissez pas en casse-croûte.
 
-## Names
+## Noms
 
 Amara, Wulf, Mireille, Soren, Freki, Aster, Gerrik, Boreas, Veda, Matheus
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses)   
-- Leather Whip (d6)
-- Soporific Darts (STR save or fall asleep, 6 uses)
-- Lure
-- Rope (25ft)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
+- Fouet en cuir (d6)
+- Fléchettes soporifiques (sauvegarde de FOR ou s'endormir, 6 utilisations)
+- Leurre
+- Corde (7,5 m)
 
-## What creature is your specialty? Roll 1d6:
+## Quelle est votre spécialité ? Lancez 1d6 :
 
-| **d6** | **Specialty** | **Description** |
+| **d6** | **Spécialité** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Arachnids** | Take a **Quick-Flame Rod** and an **Oil Can** (6 uses). It can destroy a large spider nest in seconds.                                                                            |
-| **2** | **Felines**   | Take a sack of **Whiskerwort**. Its odor can calm and control even the largest of cats.                                                                                           |
-| **3** | **Canines**   | Take a wreath of **Wolfsbane** and a **Large Net**. Effective against werewolves as well.                                                                                         |
-| **4** | **Birds**     | Take a **Warble-Whistle** (3 charges). It can imitate any bird call and can even be used to send simple messages. **Recharge**: Feed a baby bird as its mother would, then blow. |
-| **5** | **Rodents**   | Take a **Pan Flute** that emits a high-pitched sound that only rodents can hear. So long as you play, they will follow, even to their deaths.                                     |
-| **6** | **Serpents**  | Take a **Warming Stone** that generates an irresistible heat and a vial of **Antitoxin** (2 uses).                                                                               |
+| **1** | **Arachnides** | Prenez un **Bâton à flamme vive** et une **Burette d'huile** (6 utilisations). Il peut détruire un grand nid d'araignées en quelques secondes. |
+| **2** | **Félins** | Prenez un sac d'**Herbe-à-moustaches**. Son odeur peut calmer et contrôler même les plus grands félins. |
+| **3** | **Canidés** | Prenez une couronne d'**Aconit** et un **Grand filet**. Efficace aussi contre les loups-garous. |
+| **4** | **Oiseaux** | Prenez un **Sifflet-gazouilleur** (3 charges). Il peut imiter n'importe quel chant d'oiseau, et même servir à envoyer des messages simples. **Recharge** : nourrissez un oisillon comme le ferait sa mère, puis soufflez. |
+| **5** | **Rongeurs** | Prenez une **Flûte de Pan** qui émet un son aigu que seuls les rongeurs entendent. Tant que vous jouez, ils vous suivent, jusqu'à la mort s'il le faut. |
+| **6** | **Serpents** | Prenez une **Pierre chauffante** qui dégage une chaleur irrésistible, et une fiole d'**Antidote** (2 utilisations). |
 
+## Qu'avez-vous appris des créatures sauvages ? Lancez 1d6 :
 
-## What have you learned from the creatures of the wild? Roll 1d6: 
-
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | That there is far more to the world than meets the eye. With quiet concentration, you can borrow the senses of a nearby creature of your **specialty**.                                       |
-| **2** | That the behavior of beasts is a language in itself. When observing beasts of your **specialty** you gain insight into weather patterns and impending disasters.                             |
-| **3** | That the pulse of the hunt is a powerful impulse. You have a sense for when predators, even those **not of your specialty** are near.                                                        |
-| **4** | That the land is a language unto itself. Your chance of becoming lost in a terrain dominated by the beasts of your **specialty** is reduced by one step (e.g. 4-in-6 becomes 3-in-6).             |
-| **5** | That nature's symphony can be heard if you attune to its rhythm. When surrounded by creatures of your **specialty**, they can alert you to approaching danger before it arrives.               |
-| **6** | That survival is all about adaptability. Once per day, you may take on a simple feature from a creature of your **specialty** (webbed fingers, night vision, etc.). Add a **Fatigue** each time. |
+| **1** | Que le monde ne se limite pas à ce que l'on voit. En vous concentrant en silence, vous pouvez emprunter les sens d'une créature proche de votre **spécialité**. |
+| **2** | Que le comportement des bêtes est un langage à part entière. En observant les bêtes de votre **spécialité**, vous devinez l'évolution de la météo et les catastrophes imminentes. |
+| **3** | Que l'appel de la chasse est une pulsion puissante. Vous sentez quand des prédateurs sont proches, même ceux qui **ne relèvent pas de votre spécialité**. |
+| **4** | Que la terre est un langage en soi. Votre risque de vous perdre dans un terrain dominé par les bêtes de votre **spécialité** diminue d'un cran (par ex. 4 sur 6 devient 3 sur 6). |
+| **5** | Que l'on peut entendre la symphonie de la nature si l'on s'accorde à son rythme. Quand vous êtes entouré de créatures de votre **spécialité**, elles peuvent vous avertir d'un danger avant qu'il n'arrive. |
+| **6** | Que survivre, c'est s'adapter. Une fois par jour, vous pouvez adopter un trait simple d'une créature de votre **spécialité** (doigts palmés, vision nocturne, etc.). Ajoutez une **Fatigue** à chaque fois. |

@@ -1,46 +1,46 @@
 ---
-title: Mountebank
+title: Charlatan
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Mountebank
+# Charlatan
 
-> Wits are your sharpest weapon, a facade your strongest shield. But when you do lose, you lose badly. 
+> L'esprit est votre arme la plus affûtée, les apparences votre bouclier le plus solide. Mais quand vous perdez, vous perdez gros.
 
-## Names
+## Noms
 
 Ambrose, Lucius, Beauregard, Cornelius, Aria, Toph, Indigo, Delphine, Solene, Noa
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Cart (+4 slots, _bulky_ when pulled)
-- Trick Playing Cards 
-- Fancy Hat (_petty_)
-- Cane Sword (d6)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
+- Charrette (+4 emplacements, _encombrante_ quand on la tire)
+- Cartes à jouer truquées
+- Chapeau élégant (_insignifiant_)
+- Canne-épée (d6)
 
-## How was your fraud exposed? Roll 1d6:
+## Comment votre escroquerie a-t-elle été découverte ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | Your "patients" kept reporting miraculous recoveries, despite your lack of training. Start with **Bandages** (3 uses) and a knack for healing.                                                                                                                                                                                                                                                                 |
-| **2** | After seducing a wealthy patron, their family hired a criminal gang to retrieve you. You got away and need to lay low. Start with **Beauty Cream**, 2 uses. Apply to appear irresistibly beautiful for the next 12 hours.                                                                                                                                                                                      |
-| **3** | You were a peddler of fake prophesies, but when one turned out to be true, it drew unwanted attention. Roll on the **Omens** table, but keep the result to yourself. Start with a concealable **Knife** (d6, _petty_).                                                                                                                                                                                         |
-| **4** | Your latest stunt destroyed a priceless artifact and injured a dozen bystanders. Start with a **Captain's Uniform** (_petty_), a **Ceremonial Sword** (harmless, 60gp), and a **Bouquet of Flowers**.                                                                                                                                                                                                          |
-| **5** | You were cursed by a hedgewitch for fooling some innocent village folk. Magic acts unpredictably in your hands (_WIL save to avoid disaster_). If you are the target of magic, the same applies to its wielder.                                                                                                                                                                                                |
-| **6** | Your "seances" with the dead were in actuality a ruse involving a cleverly hidden spellbook of Auditory Illusion. Inevitably, a patron discovered your secret. Start with the **Spellbook** and a bundle of scarves. Auditory Illusion: You create illusory sounds that seem to come from a direction of your choice. _Produces random and occasionally inopportune sounds throughout the day_. |
+| **1** | Vos « patients » ne cessaient de signaler des guérisons miraculeuses, malgré votre absence de formation. Commencez avec des **Bandages** (3 utilisations) et un don pour soigner. |
+| **2** | Après que vous avez séduit un riche mécène, sa famille a engagé une bande de criminels pour vous récupérer. Vous vous êtes enfui et devez vous faire discret. Commencez avec de la **Crème de beauté** (2 utilisations). Appliquez-la pour paraître d'une beauté irrésistible pendant les 12 heures suivantes. |
+| **3** | Vous vendiez de fausses prophéties, mais quand l'une d'elles s'est révélée vraie, elle a attiré une attention malvenue. Faites un jet sur la table des **Présages**, mais gardez le résultat pour vous. Commencez avec un **Couteau** facile à dissimuler (d6, _insignifiant_). |
+| **4** | Votre dernier coup d'éclat a détruit un artefact inestimable et blessé une douzaine de badauds. Commencez avec un **Uniforme de capitaine** (_insignifiant_), une **Épée de cérémonie** (inoffensive, 60 po) et un **Bouquet de fleurs**. |
+| **5** | Une sorcière des haies vous a maudit pour avoir dupé d'innocents villageois. La magie se comporte de façon imprévisible entre vos mains (_sauvegarde de VOL pour éviter le désastre_). Si vous êtes la cible d'une magie, il en va de même pour celui qui la manie. |
+| **6** | Vos « séances » avec les morts n'étaient en réalité qu'une supercherie reposant sur un grimoire d'Illusion auditive habilement caché. Inévitablement, un client a découvert votre secret. Commencez avec le **Grimoire** et une poignée de foulards. Illusion auditive : vous créez des sons illusoires qui semblent venir de la direction de votre choix. _Produit tout au long de la journée des sons aléatoires, parfois inopportuns._ |
 
-## What keepsake could always identify you? Roll 1d6:
+## Quel souvenir pourrait toujours trahir votre identité ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Royal Crest**       | Born into royalty, you chose a different life. The crest grants you access but also alerts your family of your whereabouts. _Petty_.                                            |
-| **2** | **Miracle Oil**       | A smelly, slippery concoction. 2 uses.                                                                                                                                           |
-| **3** | **Surgeon's Soap**    | A lye and ash block that makes skin temporarily transparent, revealing the anatomy within. 4 uses.                                                                               |
-| **4** | **Goat Powder**       | Derived from the placenta of a baby goat.  Temporarily cures any affliction, but symptoms return within hours.                                                                   |
-| **5** | **Cursed Sapphire**   | Worth **200gp**, it noticeably returns to your pocket shortly after you spend it. You can't seem to get rid of it.                                                             |
-| **6** | **Alchemical Tattoo** | A dog, cat, or bird that can leave your body on demand. It follows your commands to the best of its abilities and can pass its injuries (_as STR loss_) back onto you. _Petty_. |
+| **1** | **Blason royal** | Né dans une famille royale, vous avez choisi une autre vie. Le blason vous ouvre des portes, mais révèle aussi à votre famille où vous vous trouvez. _Insignifiant_. |
+| **2** | **Huile miracle** | Une mixture malodorante et glissante. 2 utilisations. |
+| **3** | **Savon de chirurgien** | Un pain de soude et de cendre qui rend temporairement la peau transparente, révélant l'anatomie en dessous. 4 utilisations. |
+| **4** | **Poudre de chèvre** | Tirée du placenta d'un chevreau. Guérit temporairement n'importe quel mal, mais les symptômes reviennent en quelques heures. |
+| **5** | **Saphir maudit** | Il vaut **200 po**, et revient ostensiblement dans votre poche peu après que vous l'avez dépensé. Vous ne semblez pas pouvoir vous en débarrasser. |
+| **6** | **Tatouage alchimique** | Un chien, un chat ou un oiseau qui peut quitter votre corps sur commande. Il obéit à vos ordres du mieux qu'il peut, et peut vous transmettre ses blessures (_sous forme de perte de FOR_). _Insignifiant_. |

@@ -1,46 +1,45 @@
 ---
-title: Fungal Forager
+title: Cueilleur fongique
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Fungal Forager
+# Cueilleur fongique
 
-> You follow the whisperings of the deep earth, the rhythmic pulse of the mycelium forest that grows beneath the surface. The dark holds no terror for you. Also, you really love mushrooms.
+> Vous suivez les murmures des profondeurs de la terre, le pouls rythmé de la forêt de mycélium qui pousse sous la surface. L'obscurité ne vous fait pas peur. Et puis, vous adorez vraiment les champignons.
 
-## Names
+## Noms
 
 Unther, Woozy, Hilda, Current, Leif, Ratan, Mourella, Lal, Per, Madrigal
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Sharpened Trowel (d6)
-- Candle Helmet (+1 Armor, dim, 6 uses)
-- Rope (25ft)
-- Metal Pail
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Truelle aiguisée (d6)
+- Casque à bougie (+1 Armure, faible lumière, 6 utilisations)
+- Corde (7,5 m)
+- Seau en métal
 
-## What strange fungus did you discover? Roll 1d6:
+## Quel étrange champignon avez-vous découvert ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | **Shrieking Trumpet**. When exposed to light, it screams so loudly that all nearby attacks (including your own) are _impaired_. 2 uses.                                        |
-| **2** | **Torch Fungus**. When crushed, it creates a cold blue light for a short while. 2 uses.                                                                                        |
-| **3** | **Murderous Truffle**. Pungent, highly toxic, and very rare (worth 50gp to assassins).  Illegal pretty much everywhere. 1 use.                                                 |
-| **4** | **Hellcap**. Exposure to its aroma causes intense nausea and vomiting. Either way, it clears the room. Bottled (1 use).                                                        |
-| **5** | **Sproutcup**. Ingest to shrink down to the size of a mouse. (Your belongings stay the same size.) You return to normal size within the hour, often in fits and starts. 1 use. |
-| **6** | **Rootflower**. A white fungus found only on corpses deep underground. Ingest to restore d6 WIL. You will dream of the dead and their stories. 1 use.                          |
- 
+| **1** | **Trompette hurlante**. Exposée à la lumière, elle hurle si fort que toutes les attaques à proximité (y compris les vôtres) sont _entravées_. 2 utilisations. |
+| **2** | **Champignon-torche**. Une fois écrasé, il produit une froide lumière bleue pendant un court moment. 2 utilisations. |
+| **3** | **Truffe meurtrière**. Odorante, extrêmement toxique et très rare (vaut 50 po auprès des assassins). Illégale à peu près partout. 1 utilisation. |
+| **4** | **Chapeau-d'enfer**. Son arôme provoque des nausées et des vomissements violents. Dans tous les cas, il vide la pièce. En bocal (1 utilisation). |
+| **5** | **Coupe-pousse**. Ingérez-le pour rétrécir jusqu'à la taille d'une souris. (Vos affaires gardent leur taille.) Vous retrouvez votre taille normale dans l'heure, souvent par à-coups. 1 utilisation. |
+| **6** | **Fleur-racine**. Un champignon blanc qu'on ne trouve que sur les cadavres, profondément sous terre. Ingérez-le pour récupérer 1d6 VOL. Vous rêverez des morts et de leurs histoires. 1 utilisation. |
 
-## What keeps you sane, even in utter darkness? Roll 1d6:
+## Qu'est-ce qui vous garde sain d'esprit, même dans l'obscurité totale ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Glowsnail**       | Casts a soft, bioluminescent light. Feeds on one ration every two days.                        |
-| **2** | **Silk Moth Shawl** | A weatherproof blanket, it can also douse a fire without being damaged.                        |
-| **3** | **Milkflower**      | A gentle stimulant. Chewing it makes you immune to _panic_ for the next hour. 3 uses.          |
-| **4** | **Luxcompass**      | Hums softly as it moves closer to the Sun. Eventually the noise becomes unbearably loud.       |
-| **5** | **Sloth-Tarp**      | A tough and weatherproof fabric, useful for hanging off trees. When inside, you have +1 Armor. |
-| **6** | **Miner's Grease**  | Great for dislodging a gem, tool, or limb from a tight crack. Highly explosive. 3 uses.        |
+| **1** | **Escargot luisant** | Diffuse une douce lumière bioluminescente. Se nourrit d'une ration tous les deux jours. |
+| **2** | **Châle de bombyx** | Une couverture imperméable, qui peut aussi étouffer un feu sans être abîmée. |
+| **3** | **Fleur de lait** | Un stimulant léger. La mâcher vous immunise contre la _panique_ pendant l'heure qui suit. 3 utilisations. |
+| **4** | **Luxboussole** | Bourdonne doucement à mesure qu'elle se rapproche du Soleil. À la longue, le bruit devient insupportable. |
+| **5** | **Bâche-paresseux** | Un tissu solide et imperméable, pratique pour se suspendre aux arbres. Quand vous êtes dedans, vous avez +1 Armure. |
+| **6** | **Graisse de mineur** | Idéale pour dégager une gemme, un outil ou un membre d'une fissure étroite. Hautement explosive. 3 utilisations. |

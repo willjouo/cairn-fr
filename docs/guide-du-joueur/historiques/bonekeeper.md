@@ -1,46 +1,45 @@
 ---
-title: Bonekeeper
+title: Garde-ossements
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Bonekeeper
+# Garde-ossements
 
-> You are a shepherd to the departed. You listen to the final whispers of the dead as they descend into the cold, unyielding earth. You know that to fully celebrate the gift of life, we must honor its finale as well. 
+> Vous êtes le berger des défunts. Vous écoutez les derniers murmures des morts tandis qu'ils descendent dans la terre froide et implacable. Vous savez que pour célébrer pleinement le don de la vie, il faut aussi en honorer la fin.
 
-## Names
+## Noms
 
 Rook, Ebon, Moro, Yew, Pall, Leth, Bea, Barnaby, Vesper, Leder
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Lantern
-- Oil Can (6 uses)
-- Stake (d6)
-- Chains (10ft)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Lanterne
+- Burette d'huile (6 utilisations)
+- Pieu (d6)
+- Chaînes (3 m)
 
-## What did you take from the dead? Roll 1d6:
+## Qu'avez-vous pris aux morts ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | A **crow-shaped amulet**. You can ask a question of the dead but must add a **Fatigue** each time. They do not always speak truthfully.                                                                                                                                                                                              |
-| **2** | A **mortal wound** from a freed _revenant_. You were healed, but the disfigurement has made you a pariah. You require neither air nor sustenance but are still subject to pain and death. Trapped between worlds, the dead see you as one of their own.                                                                              |
-| **3** | A **Blood Pail** (_bulky_) from a local death-cult. Empty it to raise a servant built from whatever is buried below, with 6 HP, 1 Armor, 13 STR, 11 DEX, 4 WIL, and shard fists (d8+d8). Only one servant can be raised at a time. If destroyed, you permanently lose 1d4 STR. **Recharge**: Fill with the blood of a dying warrior. |
-| **4** | A **burial wagon** (+6 slots, _slow_) from your last job. It came with a stubborn old **donkey** (+4 slots, only +2 slots if pulling wagon).                                                                                                                                                                                         |
-| **5** | The **Detect Magic** Spellbook, stolen from an ancient library. Your family worked in service to an obscure underworld deity, but you lost your faith. Though exiled, you continue to serve, even as an apostate. Detect Magic: You can see or hear nearby magical auras. _Becomes warm to the touch when magic is used nearby._     |
-| **6** | A **plague doctor's mask**, after its owner succumbed to the disease that wiped out everyone you once knew. They should have kept it on.                                                                                                                                                                                             |
+| **1** | Une **amulette en forme de corbeau**. Vous pouvez poser une question aux morts, mais devez ajouter une **Fatigue** à chaque fois. Ils ne disent pas toujours la vérité. |
+| **2** | Une **blessure mortelle** infligée par un _revenant_ libéré. Vous avez été soigné, mais la défiguration a fait de vous un paria. Vous n'avez besoin ni d'air ni de nourriture, mais restez sujet à la douleur et à la mort. Coincé entre deux mondes, vous êtes considéré par les morts comme l'un des leurs. |
+| **3** | Un **Seau de sang** (_encombrant_) pris à une secte de la mort locale. Videz-le pour relever un serviteur fait de tout ce qui est enterré dessous : 6 PV, 1 Armure, 13 FOR, 11 DEX, 4 VOL, poings d'éclats (d8+d8). Un seul serviteur peut être relevé à la fois. S'il est détruit, vous perdez définitivement 1d4 FOR. **Recharge** : remplissez-le du sang d'un guerrier mourant. |
+| **4** | Un **corbillard** (+6 emplacements, _lent_) de votre dernier travail. Il est venu avec un vieil **âne** têtu (+4 emplacements, seulement +2 s'il tire le corbillard). |
+| **5** | Le Grimoire **Détection de la magie**, volé dans une ancienne bibliothèque. Votre famille servait une obscure divinité des enfers, mais vous avez perdu la foi. Bien qu'exilé, vous continuez à la servir, même en apostat. Détection de la magie : vous pouvez voir ou entendre les auras magiques proches. _Devient chaud au toucher quand de la magie est utilisée à proximité._ |
+| **6** | Un **masque de médecin de peste**, récupéré après que son propriétaire a succombé à la maladie qui a emporté tous ceux que vous connaissiez. Il aurait dû le garder sur le visage. |
 
-## What tool was invaluable in your work? Roll 1d6:
+## Quel outil vous a été le plus précieux dans votre travail ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| 1   | **Manacles**  | Though old, it's still effective even against the very strong. You don't have the key.                                     |
-| 2   | **Sponge**    | Supposedly made from the remains of a rare sea creature. It never seems to dry out.                                        |
-| 3   | **Pulley**    | Great for moving gravestones, rocks, or even bodies.                                                                       |
-| 4   | **Incense**   | Perfect for rituals or to keep the flies at bay. Cools the blood.                                                         |
-| 5   | **Crowbar**   | d6 damage. Sometimes you just need to get the damn thing open!                                                             |
-| 6   | **Repellent** | Powerful stuff. Its faded label makes it unclear what it is actually _meant_ to repel, though. Perhaps everything. 3 uses. |
-
+| **1** | **Menottes** | Bien que vieilles, elles restent efficaces, même contre les plus costauds. Vous n'avez pas la clé. |
+| **2** | **Éponge** | Faite, paraît-il, des restes d'une rare créature marine. Elle ne semble jamais sécher. |
+| **3** | **Poulie** | Idéale pour déplacer des pierres tombales, des rochers, ou même des corps. |
+| **4** | **Encens** | Parfait pour les rituels ou pour tenir les mouches à distance. Refroidit le sang. |
+| **5** | **Pied-de-biche** | d6 dégâts. Parfois, il faut juste ouvrir ce fichu truc ! |
+| **6** | **Répulsif** | Un produit puissant. Son étiquette délavée ne permet pas de savoir ce qu'il est _censé_ repousser. Peut-être tout. 3 utilisations. |

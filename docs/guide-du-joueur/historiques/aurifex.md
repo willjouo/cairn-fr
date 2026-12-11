@@ -1,45 +1,45 @@
 ---
 title: Aurifex
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
 # Aurifex
 
-> You are an artisan of the arcane, a smith of subtle forces. In the crucible of your workshop, the laws that govern this world are warped to suit your needs. 
+> Vous êtes un artisan des arcanes, un forgeron des forces subtiles. Dans le creuset de votre atelier, les lois qui régissent ce monde se plient à vos besoins.
 
-## Names
+## Noms
 
 Hestia, Basil, Rune, Prism, Ember, Quintess, Aludel, Mordant, Salaman, Jazia
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Lantern
-- Oil Can (6 uses)
-- Needle-knife (d6)
-- Protective Gloves (_petty_)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Lanterne
+- Burette d'huile (6 utilisations)
+- Couteau-aiguille (d6)
+- Gants de protection (_insignifiants_)
 
-## What went horribly wrong? Roll 1d6:
+## Qu'est-ce qui a horriblement mal tourné ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | There was an explosion, and you lost your sense of smell. Well, almost: you can sniff out gold as a pig does truffles. Take a **Tin of Snuff** (6 uses) to dampen the impact. Use it every day or become _deprived_.                                  |
-| **2** | You dematerialized a beloved pet. Now it follows you around, invisible but always present. Although it cannot interact with the physical realm, you are able to share its senses. (Add a **Fatigue** each time.) It follows basic commands. |
-| **3** | You were exposed to a long-acting truth serum whose effects have yet to wear off. The disorder has its advantages: you cannot repeat lies you've heard, either.                                                                     |
-| **4** | You were adept at creating _fake_ gold, which is almost as good. Eventually, your ruse was discovered, and you had to make a hasty retreat. Take a heavy **Metal Ingot** and **Gold Powder** (3 uses).                                                    |
-| **5** | Your alchemical recipe worked, but a rival stole the blueprint before your claims could be proven. Take a prototype **Blunderbuss** (d12, _blast_, _bulky_) that takes one round to reload, and a taste for revenge.                                                      |
-| **6** | Ridiculed for discovering how to turn gold into _lead_, you were a laughing stock. Take a bottle of **Universal Solvent** (2 uses) that dissolves anything it touches into its constituent parts.                                   |
+| **1** | Il y a eu une explosion, et vous avez perdu l'odorat. Enfin, presque : vous flairez l'or comme un cochon les truffes. Prenez une **Tabatière** (6 utilisations) pour atténuer l'effet. Utilisez-la chaque jour, ou vous serez en _Privation_. |
+| **2** | Vous avez dématérialisé un animal de compagnie adoré. Désormais, il vous suit partout, invisible mais toujours présent. Il ne peut pas interagir avec le monde physique, mais vous pouvez partager ses sens (ajoutez une **Fatigue** à chaque fois). Il obéit à des ordres simples. |
+| **3** | Vous avez été exposé à un sérum de vérité à effet prolongé, qui ne s'est toujours pas dissipé. Ce trouble a ses avantages : vous ne pouvez pas non plus répéter les mensonges que vous avez entendus. |
+| **4** | Vous excelliez dans la fabrication de _faux_ or, ce qui est presque aussi bien. Votre supercherie a fini par être découverte, et vous avez dû battre en retraite précipitamment. Prenez un lourd **Lingot de métal** et de la **Poudre d'or** (3 utilisations). |
+| **5** | Votre recette alchimique a fonctionné, mais un rival en a volé les plans avant que vous puissiez prouver vos dires. Prenez un prototype de **Tromblon** (d12, _zone_, _encombrant_) qui demande un round pour être rechargé, et un goût de vengeance. |
+| **6** | Ridiculisé pour avoir découvert comment changer l'or en _plomb_, vous étiez la risée de tous. Prenez une fiole de **Solvant universel** (2 utilisations) qui décompose tout ce qu'il touche en ses éléments constitutifs. |
 
-## What alchemical marvel is the product of your latest ingenuity? Roll 1d6:
+## Quelle merveille alchimique est le fruit de votre dernière trouvaille ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Pyrophoric Gel** | A sticky green fluid that catches fire when exposed to air, then burns for 8 hours. Cannot be extinguished (1 use).                                                                                                |
-| **2** | **Blast Sphere**   | A head-sized iron ball filled with explosive powder that detonates on impact (d12, _blast_, _bulky_, 1 use).                                                                                                             |
-| **3** | **Aqua Vita**      | Purifies any liquid, converting it to pure water. Drinking it cures 1d6 STR (1 use).                                                                                                                                         |
-| **4** | **Mimic Stone**    | Records a short phrase that can later be played back.                                                                                                                                                     |
-| **5** | **Spark Dust**     | Ignites easily and quickly. Useful for starting a fire or as an incendiary device (3 uses).                                                                                                                           |
-| **6** | **Homunculus**     | A miniature clay replica of yourself that follows your every command. It hates being enthralled to you and complains bitterly whenever possible. Any damage done to the homunculus is also done to you. 3 HP, 4 STR, 13 DEX, 5 WIL |
+| **1** | **Gel pyrophorique** | Un fluide vert et collant qui s'enflamme au contact de l'air, puis brûle pendant 8 heures. Impossible à éteindre (1 utilisation). |
+| **2** | **Sphère explosive** | Une boule de fer de la taille d'une tête, remplie de poudre explosive, qui détone à l'impact (d12, _zone_, _encombrante_, 1 utilisation). |
+| **3** | **Aqua Vita** | Purifie n'importe quel liquide en le changeant en eau pure. La boire rend 1d6 FOR (1 utilisation). |
+| **4** | **Pierre imitatrice** | Enregistre une courte phrase qui peut être rejouée plus tard. |
+| **5** | **Poudre d'étincelles** | S'enflamme facilement et rapidement. Utile pour allumer un feu ou comme engin incendiaire (3 utilisations). |
+| **6** | **Homoncule** | Une réplique miniature de vous-même en argile, qui obéit à tous vos ordres. Il déteste vous être asservi et s'en plaint amèrement dès qu'il le peut. Tous les dégâts infligés à l'homoncule vous sont aussi infligés. 3 PV, 4 FOR, 13 DEX, 5 VOL |

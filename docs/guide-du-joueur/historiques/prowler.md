@@ -1,46 +1,46 @@
 ---
-title: Prowler
+title: Rôdeur
 layout: default
-parent: Backgrounds
-grand_parent: Second Edition
+parent: Historiques
+grand_parent: Seconde édition
 ---
 
-# Prowler
+# Rôdeur
 
-> You are a specter in the night, a fleeting shadow that slips by its prey, unseen. Each kill is a test of cunning and animal determination, a contest between life and death. You know that one day you will lose. You look forward to it. 
+> Vous êtes un spectre dans la nuit, une ombre fugace qui frôle sa proie sans être vue. Chaque mise à mort est une épreuve de ruse et de détermination animale, un duel entre la vie et la mort. Vous savez qu'un jour, vous perdrez. Vous l'attendez avec impatience.
 
-## Names
+## Noms
 
 Winda, Brielle, Theron, Chayse, Nuja, Dev, Raven, Arawan, Sable, Baruani
 
-## Starting Gear
+## Équipement de départ
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Tarp
-- Boiled Leather (1 Armor)
-- Short Sword (d6)
-- Spring-Loaded trap (4 STR damage)
+- 3d6 pièces d'or
+- Rations (3 utilisations)
+- Torche (3 utilisations)
+- Bâche
+- Cuir bouilli (1 Armure)
+- Épée courte (d6)
+- Piège à ressort (4 dégâts de FOR)
 
-## What did you last hunt? Roll 1d6:
+## Quelle a été votre dernière chasse ? Lancez 1d6 :
 
-| **d6** | **Result** |
+| **d6** | **Résultat** |
 | :--- | :--- |
-| **1** | A _mock firefly_, baiting water carriers with its glowing lure. Take an **Alchemical Limb** (d8, _petty_ when worn) to replace the one it tore off and an **Oil Can** (6 uses). The limb is immune to heat and poison. Needs to be oiled daily. |
-| **2** | An _ice nettle_, trapping and draining sheep. You lost your commission when the fungus you introduced killed half the flock. Take a **Rime Seed** (1 use). It freezes any body of water, no matter the size. Don't eat it.                |
-| **3** | A _silver marsh crawler_ that killed someone close to you. You now carry its **Tooth** (_petty_) on a chain around your neck as a warning to others of its kind. _The tooth hums softly when something is stalking you_.                  |
-| **4** | A malicious _forest spirit_ that poisoned a homestead. You saved a **Heartseed** from the roots of a dying tree. (Plant it to create a new forest.) Also, take **Iron Bracers** (+1 Armor, _bulky_).                                        |
-| **5** | A _hollow wolf_ that had been frightening travelers. You took pity on the half-starved creature and nursed it back to health. Now it is loyal to you unto death. It is also a great tunneler. 5 HP, 11 STR, 13 DEX, 8 WIL, teeth (d6).  |
-| **6** | An _azure warbler_. The gametes attract a sizeable profit, if properly extracted. You succeeded but left its nest to the wolves. Take a **Paring Knife** (d6), **an extra 20gp**, and a pang of regret.                                  |                                                               |
+| **1** | Une _fausse luciole_, qui attirait les porteurs d'eau avec son leurre lumineux. Prenez un **Membre alchimique** (d8, _insignifiant_ quand il est porté) pour remplacer celui qu'elle vous a arraché, et une **Burette d'huile** (6 utilisations). Le membre est insensible à la chaleur et au poison. Il doit être huilé chaque jour. |
+| **2** | Une _ortie de glace_, qui piégeait et vidait les moutons. Vous avez perdu votre commission quand le champignon que vous avez introduit a tué la moitié du troupeau. Prenez une **Graine de givre** (1 utilisation). Elle gèle n'importe quelle étendue d'eau, quelle que soit sa taille. Ne la mangez pas. |
+| **3** | Un _rampant argenté des marais_ qui a tué l'un de vos proches. Vous portez désormais sa **Dent** (_insignifiante_) à une chaîne autour du cou, en avertissement pour ceux de son espèce. _La dent bourdonne doucement quand quelque chose vous traque._ |
+| **4** | Un _esprit de la forêt_ malveillant qui avait empoisonné une ferme. Vous avez sauvé une **Graine-cœur** des racines d'un arbre mourant. (Plantez-la pour faire naître une nouvelle forêt.) Prenez aussi des **Brassards de fer** (+1 Armure, _encombrants_). |
+| **5** | Un _loup creux_ qui terrorisait les voyageurs. Vous avez eu pitié de la créature à moitié affamée et l'avez soignée. Désormais, elle vous est fidèle jusqu'à la mort. C'est aussi une excellente fouisseuse. 5 PV, 11 FOR, 13 DEX, 8 VOL, crocs (d6). |
+| **6** | Une _fauvette azurée_. Ses gamètes rapportent un joli profit, s'ils sont correctement prélevés. Vous avez réussi, mais avez abandonné son nid aux loups. Prenez un **Couteau d'office** (d6), **20 po supplémentaires** et un pincement de regret. |
 
-## What tool is always in your pack? Roll 1d6:
+## Quel outil est toujours dans votre sac ? Lancez 1d6 :
 
-| **d6** | **Item** | **Description** |
+| **d6** | **Objet** | **Description** |
 | :--- | :--- | :--- |
-| **1** | **Fermented Spirits** | Keeps you warm at the best of times and as an explosive at the worst. 3 Uses.                       |
-| **2** | **Trail Shaker**      | A noisy instrument that reveals nearby trails, even when deeply hidden.                             |
-| **3** | **Drowse Balm**       | A wax bar. If boiled in water, the steam acts as a soporific agent.                                 |
-| **4** | **Spike and Cord**    | For traversing difficult terrain or for creating makeshift traps and structures.      |
-| **5** | **Iron Rattle**       | A noisemaker for distracting or scaring your quarry. Sounds convincingly like a snake.              |
-| **6** | **Hardening Glue**    | Makes any flat material (cloth, leather, sand) as hard as stone. Expensive (20gp a bottle, 3 uses). |
+| **1** | **Eau-de-vie fermentée** | Vous réchauffe dans le meilleur des cas, sert d'explosif dans le pire. 3 utilisations. |
+| **2** | **Hochet-pisteur** | Un instrument bruyant qui révèle les pistes proches, même bien cachées. |
+| **3** | **Baume somnolent** | Une barre de cire. Si on la fait bouillir dans l'eau, la vapeur agit comme un soporifique. |
+| **4** | **Piton et cordelette** | Pour franchir les terrains difficiles, ou fabriquer des pièges et des structures de fortune. |
+| **5** | **Crécelle en fer** | Un instrument bruyant pour distraire ou effrayer votre proie. Imite un serpent de façon convaincante. |
+| **6** | **Colle durcissante** | Rend n'importe quel matériau plat (tissu, cuir, sable) aussi dur que la pierre. Chère (20 po la fiole, 3 utilisations). |
