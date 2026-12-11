@@ -12,6 +12,16 @@ repo_name = "willjouo/cairn-fr"
 
 nav = [
   { "Accueil" = "index.md" },
+  { "Règles" = [
+    { "Guide du Joueur" = [
+      { "Introduction" = "regles/01-introduction.md" },
+      { "Principes" = "regle/05-principe.md" },
+      { "Création de personnages" = "regles/02-creation-de-personnages.md" },
+      { "Règles principales" = "regles/03-regles.md" },
+      { "Marché" = "regle/04-marche.md" },
+      { "Procédures" = "regle/06-procedures.md" },
+    ] },
+  ] },
   { "Modules" = [
     { "CAS-1 Les Lacs-Jumeaux" = [
       { "Introduction" = "modules/cas-1/01-introduction.md" },
