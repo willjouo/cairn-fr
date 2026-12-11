@@ -2,7 +2,7 @@
 
 - Commencez par tirer ou choisir un historique dans la table des [Historiques](#historiques) ci-dessous et notez le numéro de page. Vous vous référerez à cette page pour les étapes suivantes.
 - Choisissez un nom dans la liste proposée, puis notez chacun des objets de départ de votre personnage. Consultez [Inventaire](#inventaire) et [Emplacements d'inventaire](#emplacements-dinventaire) pour savoir comment noter les objets.
-- Faites un jet sur chacune des tables de l'historique. Notez les objets, compétences ou capacités de chaque résultat à votre personnage. Certains historiques peuvent aussi vous renvoyer aux tables du [Marché](./marche).
+- Faites un jet sur chacune des tables de l'historique. Notez les objets, compétences ou capacités de chaque résultat à votre personnage. Certains historiques peuvent aussi vous renvoyer aux tables du [Marché](05-marche.md).
 
 ## Historiques
 
@@ -33,8 +33,8 @@
 
 ## Points de Vie 
 
-- Lancez 1d6 pour déterminer la **Points de Vie** (PV) de départ de votre PJ, qui reflète sa capacité à éviter les dégâts en combat. Ils n'indiquent ni la santé ni la résistance du personnage, et celui-ci ne la perd jamais très longtemps. Voir [Soins et récupération](/second-edition/players-guide/core-rules#sante).
-- Si une attaque fait tomber les PV d'un PJ à exactement 0, le joueur doit faire un jet sur la table des [**Cicatrices**](/second-edition/players-guide/core-rules#scars).
+- Lancez 1d6 pour déterminer la **Points de Vie** (PV) de départ de votre PJ, qui reflète sa capacité à éviter les dégâts en combat. Ils n'indiquent ni la santé ni la résistance du personnage, et celui-ci ne la perd jamais très longtemps. Voir [Soins et récupération](06-regles.md#sante-et-soins).
+- Si une attaque fait tomber les PV d'un PJ à exactement 0, le joueur doit faire un jet sur la table des [**Cicatrices**](06-regles.md#cicatrices).
 
 ## Inventaire
 

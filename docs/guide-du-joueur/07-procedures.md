@@ -30,7 +30,7 @@ Quand le groupe :
 
 | **d6** | **Événement**     | **Description**                                                                                                                           |
 | :----- | :---------------- | :---------------------------------------------------------------------------------------------------------------------------------------- |
-| **1**  | **Rencontre**     | Lancez un dé sur une table de rencontres. Peut-être **hostile**. (Voir [Réactions](/second-edition/players-guide/core-rules/#reactions).) |
+| **1**  | **Rencontre**     | Lancez un dé sur une table de rencontres. Peut-être **hostile**. (Voir [Réactions](06-regles.md#reactions).) |
 | **2**  | **Signe**         | Le groupe découvre un indice, des excréments, des traces, un repaire abandonné, une odeur, une victime, etc.                              |
 | **3**  | **Environnement** | Les environs changent ou s'aggravent. L'eau monte, des plafonds s'effondrent, un rituel touche à sa fin, etc.                             |
 | **4**  | **Perte**         | Les torches s'éteignent, un sort en cours se dissipe, etc. Le groupe doit régler le problème avant de continuer.                          |
@@ -161,7 +161,7 @@ Chaque jour, le Gardien fait un jet sur la table de météo de la saison en cour
 
 | **d6** | **Événement**     | **Description**                                                                                                                                                                                                                                                                |
 | :----- | :---------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1**  | **Rencontre**     | Lancez un dé sur une table de rencontres propre à ce type de terrain ou à ce lieu. N'oubliez pas de tirer la [réaction](/second-edition/players-guide/core-rules/#reactions) des PNJ s'il y a lieu.                                                                            |
+| **1**  | **Rencontre**     | Lancez un dé sur une table de rencontres propre à ce type de terrain ou à ce lieu. N'oubliez pas de tirer la [réaction](06-regles.md#reactions) des PNJ s'il y a lieu.                                                                            |
 | **2**  | **Signe**         | Le groupe découvre un indice, des excréments, ou un signe d'une rencontre, d'un lieu ou d'un élément caché à proximité, ou encore des informations sur une zone voisine.                                                                                                       |
 | **3**  | **Environnement** | Un changement de météo ou de terrain.                                                                                                                                                                                                                                          |
 | **4**  | **Perte**         | Le groupe fait face à un choix qui lui coûte une ressource (rations, outils, etc.), du temps ou des efforts.                                                                                                                                                                   |

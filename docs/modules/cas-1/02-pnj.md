@@ -64,5 +64,5 @@ Une demi-sorcière âgée, qui a élu domicile au plus profond de la Forêt-de-P
 - Elle peut changer d'apparence selon son public et ses intentions. Elle est parfois une jeune femme aux longs cheveux auburn, et parfois une créature trapue à l'allure presque batracienne.
 - Elle revient à Moulin-Mort deux jours après le début de l'aventure, dans la soirée. Bien qu'elle soit un être immensément puissant, elle est aussi très âgée et cherchera autant que possible à éviter le combat.
 - Elle connaît presque parfaitement la forêt et son histoire, et peut proposer au groupe des remèdes à presque tous les maux. Elle tient toujours parole.
-- Elle porte quatre des [Livres de sorts](/second-edition/wardens-guide/spellbooks/) suivants : _Animate Object, Arcane Eye, Auditory Illusion, Beast Form, Befuddle, Haste, Pacify, Push/Pull, Read Mind, Thicket, True Sight, Visual Illusion._
+- Elle porte quatre des [Livres de sorts](https://cairnrpg.com/second-edition/wardens-guide/spellbooks/) suivants : _Animate Object, Arcane Eye, Auditory Illusion, Beast Form, Befuddle, Haste, Pacify, Push/Pull, Read Mind, Thicket, True Sight, Visual Illusion._
 - Si elle est tuée, tous les oiseaux de la Forêt-de-Pierre attaqueront son meurtrier jusqu'à ce qu'il meure ou qu'il ait fui la forêt.

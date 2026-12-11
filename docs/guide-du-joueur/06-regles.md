@@ -49,8 +49,8 @@ Quand les PJ rencontre un PNJ dont la réaction n'est pas évidente, le Gardien 
 ## Employés
 
 - Les groupes d'aventuriers peuvent recruter des employés, et utiliser leurs capacités uniques, leurs connaissances et leurs entraînements pour les aider dans les expéditions.
-- Pour créer un employé, choisissez une rôle approprié dans la table des [Employés](/second-edition/players-guide/marketplace#hirelings-per-day) du marché. Lancez 3d6 pour chaque caractéristiques et 1d6 pour leurs PV. Donnez-leur l'**équipement** approprié à leur station, et faites aussi les jets dans la table des Traits de personnages pour les rendre plus vivants.
-- Vous pouvez aussi choisir un [**historique**](/second-edition/players-guide/character-creation#backgrounds) et un **nom** appropriés dans le guide de [Création de personnages](/second-edition/players-guide/character-creation). Tirez (ou choisissez) dans les tables de cet historique. Puis tirez les Rations, les Pièces d'or, les Caractéristiques, les PV et l'âge.
+- Pour créer un employé, choisissez une rôle approprié dans la table des [Employés](05-marche.md#employes-par-jour) du marché. Lancez 3d6 pour chaque caractéristiques et 1d6 pour leurs PV. Donnez-leur l'**équipement** approprié à leur station, et faites aussi les jets dans la table des Traits de personnages pour les rendre plus vivants.
+- Vous pouvez aussi choisir un [**historique**](04-creation-de-personnages.md#historiques) et un **nom** appropriés dans le guide de [Création de personnages](04-creation-de-personnages.md). Tirez (ou choisissez) dans les tables de cet historique. Puis tirez les Rations, les Pièces d'or, les Caractéristiques, les PV et l'âge.
 
 ## Dé du Destin
 
